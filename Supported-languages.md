@@ -8,6 +8,7 @@ OptiKey currently includes support for the following languages:
 * Greek
 * Turkish
 * Spanish
+* Croatian
 
 Up next/coming soon:
 
