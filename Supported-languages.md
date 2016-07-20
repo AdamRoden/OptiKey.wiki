@@ -9,6 +9,7 @@ OptiKey currently includes support for the following languages:
 * Turkish
 * Spanish
 * Croatian
+* Italian
 
 Up next/coming soon:
 
@@ -16,6 +17,5 @@ Up next/coming soon:
 * Slovenian
 * Polish
 * Portuguese
-* Italian
 
 Work is ongoing to translate and localise OptiKey into as many languages as possible. If you would like to help please head over to the [localisation thread](https://github.com/JuliusSweetland/OptiKey/issues/148) and join us.
