@@ -32,3 +32,4 @@ I would like to say a big thank you to my patrons:
 * David Rowland
 * Simon Evans
 * Mu Qiao
+* Jo Thompson
