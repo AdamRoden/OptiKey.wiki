@@ -12,10 +12,10 @@ OptiKey currently includes support for the following languages:
 * Italian
 * Slovenian
 * Danish
+* Portuguese
 
 Up next/coming soon:
 
-* Portuguese
 * Catalan
 * Polish
 
