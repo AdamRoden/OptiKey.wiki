@@ -17,6 +17,7 @@ OptiKey currently includes support for the following languages:
 Up next/coming soon:
 
 * Catalan
+* Slovak
 * Polish
 
 
