@@ -16,6 +16,8 @@
 
 OptiKey supports Microsoft SAPI voices, which can be found by installing various Windows languages packs, or by installing any 3rd party SAPI compatible voices. Voices can be selected in the Management Console (with OptiKey focussed press ALT + M). Please google for instructions on how to add new voices as the method varies for each version of Windows.
 
+---
+
 **Specific instructions for difficult to find languages:**
 
 *Slovak, Czeck and German*
