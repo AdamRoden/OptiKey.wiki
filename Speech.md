@@ -20,9 +20,11 @@ OptiKey supports Microsoft SAPI voices, which can be found by installing various
 
 *Slovak, Czeck and German*
 
-Microsoft doesn't seem to have released a Slovak voice for Windows, and trying to use the English voice to read Slovak is pointless. I have found one such software that's free for use: http://epos.ufe.cz/
-You can download the latest verison here: http://epos.ufe.cz/download/bin/win32/EposSetup-2.4.85p.exe
-Once you've downloaded the file, install it. Then in OptiKey Management Console, you can select a voice under Sounds->Speech->Voice. There are voices for Czech, English, German, and Slovak.
+Microsoft doesn't seem to have released a Slovak voice for Windows, and trying to use the English voice to read Slovak is pointless. There is a free piece of software called EPOS which comes with a selection of Czech, English, German, and Slovak voices: http://epos.ufe.cz/
+
+Once you've downloaded and installed EPOS open the OptiKey Management Console and select one of the new voices under Sounds -> Speech -> Voice.
+
 Several Czech voices are available (male: machac, bob, and female: violka). There is only one Slovak voice (male: igor).
 You can either stick with igor, or try one of the Czech voices. The pronunciation is similar enough, and the Czech voices are generally better quality. However, they can have problems with certain letters that are not present in Czech, such as ľ or ô, so you may want to avoid them when speaking. You'll also be speaking Slovak with a Czech accent.
+
  -- info courtesy of @TheGreenAirplane
