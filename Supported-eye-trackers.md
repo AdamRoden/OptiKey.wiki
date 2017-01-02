@@ -2,7 +2,7 @@ OptiKey supports the following eye trackers...
 
 **Low cost:**
 
-* [**Tobii Eye Tracker 4C ¹**](https://tobiigaming.com/eye-tracker-4c/) - listed price (as at 17-Nov-2016) **€159** - THIS TRACKER IS ASSUMED TO RUN ON THE EYEX SERVICE AND BE SUPPORTED, BUT I HAVE NOT CONFIRMED THIS 100% YET!
+* [**Tobii Eye Tracker 4C ¹**](https://tobiigaming.com/eye-tracker-4c/) - listed price (as at 17-Nov-2016) **€159**
 * [**Tobii EyeX ¹**](http://tobiigaming.com/product/tobii-eyex/) - listed price (as at 17-Nov-2016) **€109**
 * [**Steelseries Sentry Eye Tracker (this is actually a re-branded EyeX) ¹**](https://steelseries.com/gaming-controllers/sentry-gaming-eye-tracker) - listed price (as at 17-Nov-2016) **$139.99**
 * [**TheEyeTribe PRO**](https://theeyetribe.com/order/) - listed price (as at 17-Nov-2016) **$199**
