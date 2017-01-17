@@ -78,4 +78,4 @@ The currency keyboards look like this:
 ![Currency keyboard 1 of 2](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_Currencies_1of2.png)
 ![Currency keyboard 2 of 2](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_Currencies_2of2.png)
 
-You can toggle between the diacritic keyboard screens by selecting the keyboard number key. As always, the Alpha key takes you back to the letters keyboard.
+You can toggle between the currency keyboard screens by selecting the keyboard number key. As always, the Alpha key takes you back to the letters keyboard.
