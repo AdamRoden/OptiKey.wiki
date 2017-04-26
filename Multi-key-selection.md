@@ -34,6 +34,11 @@ The process of capturing a word using fixation selection then works like this;
 Multikey selection learns which words you use frequently and will improve its suggestions over time.
 
 ---
+**Typing single letters with multi-key selection enabled**
+
+To type individual letters with multi-key selection enabled, just select the same key twice, without focusing on any other keys in between, e.g. to type "I" select the "I" key to start the word capture, then stay on the "I" key to select it again; this will stop the capture and output a single "I".
+
+---
 
 **Typing whole phrases**
 
