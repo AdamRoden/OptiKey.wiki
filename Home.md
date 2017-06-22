@@ -1,7 +1,8 @@
 ![OptiKey logo](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/OptiKey-logo-600x200.png)
 
 
-**[![Vote for me in the Tech4Good awards](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/AbilityNet-Tech4Good-Finalist-Vote-for-me.jpg)](https://www.tech4goodawards.com/vote-now)**
+**[![Vote for me in the Tech4Good awards](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/AbilityNet-Tech4Good-Finalist-vote-for-me2.jpg)](https://www.tech4goodawards.com/vote-now)**
+
 **OPTIKEY IS A FINALIST IN THE 2017 TECH4GOOD AWARDS, BUT I NEED YOUR HELP! PLEASE CLICK THE IMAGE ABOVE TO VOTE AND TWEET WITH THE HASHTAG #T4GOptikey - Thank you!**
 
 
