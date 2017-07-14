@@ -1,11 +1,5 @@
 ![OptiKey logo](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/OptiKey-logo-600x200.png)
 
-
-**[![Vote for me in the Tech4Good awards](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/AbilityNet-Tech4Good-Finalist-vote-for-me2.jpg)](https://www.tech4goodawards.com/vote-now)**
-
-**OPTIKEY IS A FINALIST IN THE 2017 TECH4GOOD AWARDS, BUT I NEED YOUR HELP! PLEASE CLICK THE IMAGE ABOVE TO VOTE AND TWEET WITH THE HASHTAG #T4GOptikey - Thank you!**
-
-
 OptiKey is an assistive on-screen keyboard which runs on Windows. It is designed to be used with a low cost eye-tracking device to bring keyboard control, mouse control and speech to people with motor and speech limitations, such as people living with Amyotrophic Lateral Sclerosis (ALS) / Motor Neuron Disease (MND).
 
 OptiKey was written to challenge the outrageously expensive, unreliable and difficult to use AAC (alternative and augmentative communication) products on the market. It is, therefore, fully open-source and free. Forever.
