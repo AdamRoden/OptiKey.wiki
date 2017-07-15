@@ -18,6 +18,8 @@ OptiKey can replace your mouse, allowing you to click, scroll and drag with prec
 
 ![OptiKey being used to control a mouse click](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Clicking_On_Magnified_Folder.png)
 
-To communicate naturally with those around you select the 'Speak' key and OptiKey will convert what you have typed into speech.
+To communicate naturally with those around you select the 'Speak' key and OptiKey will convert what you have typed into speech...even if you find it difficult to select keys...
+
+![Simplified conversation keyboard](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Simplified_Alpha_small.png)
 
 [**Click here to get started...**](https://github.com/JuliusSweetland/OptiKey/wiki/Get-Started)
