@@ -16,7 +16,7 @@
 
 OptiKey supports Microsoft SAPI voices, which can be found by installing various Windows languages packs, or by installing any 3rd party SAPI compatible voices. Voices can be selected in the Management Console (with OptiKey focussed press ALT + M). Please google for instructions on how to add new voices as the method varies for each version of Windows.
 
-There is a free male English voice "Rich" which has been very kindly donated by a voice actor available here: [https://github.com/OptiKey/OptiKey/wiki/Free-TTS-Voices](https://github.com/OptiKey/OptiKey/wiki/Free-TTS-Voices)
+There is a free male English voice "Rich" which has been very kindly donated by a voice actor. See below on this page for details.
 
 ---
 
