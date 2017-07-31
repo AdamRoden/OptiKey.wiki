@@ -24,6 +24,7 @@
 * [Simulate a mouse](https://github.com/OptiKey/OptiKey/wiki/Simulate-a-mouse)
 * [Multi-key selection](https://github.com/OptiKey/OptiKey/wiki/Multi-key-selection)
 * [Suggestions](https://github.com/OptiKey/OptiKey/wiki/Suggestions)
+* [Next word prediction](https://github.com/OptiKey/OptiKey/wiki/Next-word-prediction)
 * [Auto-capitalisation & auto-spacing](https://github.com/OptiKey/OptiKey/wiki/Auto-capitalisation-&-auto-spacing)
 * [The dictionary](https://github.com/OptiKey/OptiKey/wiki/The-dictionary)
 * [Size & position](https://github.com/OptiKey/OptiKey/wiki/Size-&-position)
