@@ -38,7 +38,7 @@ You can find out more about Presage here https://sourceforge.net/projects/presag
 
 ---
 
-Using Presage in other languages:
+**Using Presage in other languages:**
 
 Presage supports a few languages by default. The language files are in C:\Program Files (x86)\presage\share\presage (available are en, es and it). The setting is in the config file under:
 
