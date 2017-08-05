@@ -35,3 +35,13 @@ OptiKey supports the Presage engine, a 3rd party application you can install and
 ```
 
 You can find out more about Presage here https://sourceforge.net/projects/presage/files/presage/
+
+---
+
+Using Presage in other languages:
+
+Presage supports a few languages by default. The language files are in C:\Program Files (x86)\presage\share\presage (available are en, es and it). The setting is in the config file under:
+
+    <Predictors>
+        <DefaultSmoothedNgramPredictor>
+            <DBFILENAME>C:\Program Files (x86)\presage\share\presage\database_en.db</DBFILENAME>
