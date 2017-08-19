@@ -33,7 +33,7 @@
 * [Conversation only mode](https://github.com/OptiKey/OptiKey/wiki/Conversation-only-mode)
 * [Sleep](https://github.com/OptiKey/OptiKey/wiki/Sleep)
 * [Speed up & slow down](https://github.com/OptiKey/OptiKey/wiki/Speed-up-&-slow-down)
-* [Shut down]
+* [Shut down](https://github.com/OptiKey/OptiKey/wiki/Shut-down)
 * [Support for CommuniKate boards](https://github.com/OptiKey/OptiKey/wiki/Support-for-CommuniKate-boards)
 
 **Management console screens:**
