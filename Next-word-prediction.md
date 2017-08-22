@@ -36,6 +36,8 @@ OptiKey supports the Presage engine, a 3rd party application you can install and
 
 You can find out more about Presage here https://sourceforge.net/projects/presage/files/presage/
 
+N.B. Presage 0.9.1 is also supported.
+
 ---
 
 **Using Presage in other languages:**
