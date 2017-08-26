@@ -53,4 +53,6 @@ To use MaryTTS with OptiKey download marytts-5.2.zip (or later) from [http://mar
 
 To install more MaryTTS voices run marytts-component-installer.bat ("C:\MaryTTS\marytts-5.2\bin\marytts-component-installer.bat" in the example).
 
+N.B. some users have reported problems where OptiKey cannot automatically start/stop MaryTTS. If you experience this please ensure you have an up to date version of Java installed.
+
  -- Thank you to William for adding MaryTTS support
