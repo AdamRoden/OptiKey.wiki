@@ -4,9 +4,11 @@ OptiKey supports the Presage engine, a 3rd party application you can install and
 
 2. Ensure Presage is running (by default it runs automatically and can be seen in the taskbar in the bottom right as "Presage WCF Service"). If Presage is not running then start it manually; on my machine you would run _C:\Program Files (x86)\presage\bin\presage_wcf_service_system_tray.exe_).
 
-3. Start OptiKey and open the Management Studio. Select the  Words tab and then change the 'Suggestion Mode' to 'Presage'.
+3. If you are using a standard user account, you must run OptiKey as an administrator for presage to work. You may do this by right clicking the shortcut and then clicking 'Run As Administrator'. Alternatively to save the setting, right click the shortcut, click the button "Advanced Properties", and then check 'Run As Administrator'.
 
-4. For best performance we recommend that you then edit two of the default Presage settings. You can do this by manually editting the presage.xml setting file (on my machine this is located at _C:\Program Files (x86)\presage\etc\presage.xml_). Find the "<Selector>" section and change suggestions to 12 and repeat suggestions to yes, i.e.
+4. Start OptiKey and open the Management Studio. Select the  Words tab and then change the 'Suggestion Mode' to 'Presage'.
+
+5. For best performance we recommend that you then edit two of the default Presage settings. You can do this by manually editting the presage.xml setting file (on my machine this is located at _C:\Program Files (x86)\presage\etc\presage.xml_). Find the "<Selector>" section and change suggestions to 12 and repeat suggestions to yes, i.e.
 
 ```
     <Selector>
