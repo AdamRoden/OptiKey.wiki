@@ -1,4 +1,4 @@
-A large number of AAC users are also pre-literate.  Opikey has supported symbol-based boards for those users since version 2.8.0.    
+A large number of AAC users are pre-literate.  Opikey has supported symbol-based boards for those users since version 2.8.0.    
 
 The pageset Opikey uses is CommuniKate, is a socially focused page set designed for people who rely heavily on the environment or context in order to communicate effectively but understand concepts and language used in conversation and during everyday activities. CommuniKate was the first Creative Commons Licensed  pages and it’s supporting document’s and guides are available at the [project homepage](http://communikate.equalitytime.co.uk/). 
  
