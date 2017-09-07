@@ -14,7 +14,7 @@ OptiKey supports the following eye trackers...
 * [Alienware 17](http://www.tobii.com/group/news-media/press-releases/2016/9/alienware-creates-worlds-first-intelligent-notebook-with-tobii-eye-tracking/) - Unknown price, but includes an EyeX compatible eye tracker - THIS TRACKER IS ASSUMED TO RUN ON THE EYEX SERVICE AND BE SUPPORTED, BUT I HAVE NOT CONFIRMED THIS 100% YET!
 * [Tobii PCEyeMini](https://www.tobiidynavox.co.uk/devices/Eye-Gaze-Devices/PCEye-Mini-with-Windows-Control/) - listed price (as at 12-Sep-2016) £2,168.75
 * [Tobii REX ¹](http://www.tobii.com/en/eye-experience/buy/buy-rex/) - listed price (as at 15-Jul-2015) $795 / €595
-* [Tobii Dynavox PCEye Plus ¹](https://www.tobiidynavox.com/devices/Eye-Gaze-Devices/pceye-plus/) - listed price €1599
+* [Tobii PCEye Plus ¹](https://www.tobiidynavox.com/devices/Eye-Gaze-Devices/pceye-plus/) - listed price €1599
 * [Tobii PCEye Go ¹ ²](http://www.tobiiati-webshop.com/products/tobii-pceye-go) - listed price $1,995
 * [Tobii X2-30 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-30-eye-tracker/) - prices are difficult to find, but an article from 2013 lists the price as $20,000 AUD (roughly $15,000 USD) + TAX
 * [Tobii X2-60 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-60-eye-tracker/) - prices are difficult to find, but an article from 2013 lists the price as $40,000 AUD (roughly $30,000 USD) + TAX
