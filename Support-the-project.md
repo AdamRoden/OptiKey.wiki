@@ -41,5 +41,7 @@ I would like to say a big thank you to my patrons:
 * Alan Dickson
 * Independent Living Centre Tasmania Inc
 * Sam Meier
+* Peter Evans
+* SuJin Lee
 
 I would also like to say a huge thank you to JetBrains for supplying me with free Open Source licenses for their fantastic product ReSharper (R#). In my opinion R# *completes* Visual Studio and I'm a huge fan and advocate of using it - check it out!
