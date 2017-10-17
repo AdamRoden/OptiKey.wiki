@@ -8,7 +8,7 @@ You can switch between OptiKey's full keyboards and CommuniKate's keyboards, or 
 
 To use CommuniKate boards in OptiKey turn on 'Enable CommuniKate Keyboard Layout' setting on the Words tab of the Management Console. You should then see a "CK" key on the Alpha and ConversationAlpha keyboards:
 
-![Enabling CommuniKate keyboard](Management_Console_Words_Enabling_CommuniKate_As_Alpha_Keyboard.png)
+![Enabling CommuniKate keyboard](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Management_Console_Words_Enabling_CommuniKate_As_Alpha_Keyboard.png)
 
 Optionally, if you only want to use CommuniKate, you can turn on the 'Replace Alpha Keyboard with CommuniKate' setting (pre version 2.11.0), or by setting the "Keyboard style for typing" to "Use CommuniKate keyboard layout" (version 2.11.0 onwards), both on the Words tab of the Management Console:
 
