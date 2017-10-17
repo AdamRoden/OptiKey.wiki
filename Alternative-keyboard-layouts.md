@@ -5,7 +5,8 @@ OptiKey has support for users who may not have the accuracy, or desire, to use f
 ![Simplified alpha keyboard](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Simplified_Alpha.png)
 
 This makes the main alpha (letters) keyboard look as above. You can choose from groups of 3 letters, which then expand to let you type letter by letter. This layout can be enabled from the Management Console:
-Management_Console_Words_Enabling_Simplified_Keyboard.png
+
+![How to enable the simplified alpha keyboard](Management_Console_Words_Enabling_Simplified_Keyboard.png)
 
 ---
 
