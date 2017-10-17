@@ -1,4 +1,4 @@
-OptiKey has support for users who may not have the accuracy, or desire, to use full keyboard layouts. OptiKey offers a number of alternative keyboard styles:
+OptiKey has support for users who may not have the accuracy, or desire, to use full keyboard layouts. OptiKey offers a number of alternative keyboard layouts/styles:
 
 **Simplified Keyboard layout**
 
