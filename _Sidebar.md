@@ -34,6 +34,7 @@
 * [Sleep](https://github.com/OptiKey/OptiKey/wiki/Sleep)
 * [Speed up & slow down](https://github.com/OptiKey/OptiKey/wiki/Speed-up-&-slow-down)
 * [Shut down](https://github.com/OptiKey/OptiKey/wiki/Shut-down)
+* [Alternative keyboard layouts](https://github.com/OptiKey/OptiKey/wiki/Alternative-keyboard-layouts)
 * [Support for CommuniKate boards](https://github.com/OptiKey/OptiKey/wiki/Support-for-CommuniKate-boards)
 
 **Management console screens:**
