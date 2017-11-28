@@ -56,3 +56,11 @@ To install more MaryTTS voices run marytts-component-installer.bat ("C:\MaryTTS\
 N.B. some users have reported problems where OptiKey cannot automatically start/stop MaryTTS. If you experience this please ensure you have an up to date version of Java installed.
 
  -- Thank you to William for adding MaryTTS support
+
+---
+
+**eSpeak and MBROLA**
+
+[eSpeak](http://espeak.sourceforge.net/) and MBOLA include a number of reasonable SAPI5 voices which can be used with OptiKey. Check out the list of eSpeak voices here: http://espeak.sourceforge.net/languages.html. You need to find the code(s) of the language you wish to use (look for the language code in the espeak-data/voices directory where espeak is installed, e.g. C:\Program Files (x86)\eSpeak\espeak-data\voices) and include them in the list of voices during the installation of eSpeak (which can be done multiple times if you wish to add more voices). These voices should immediately be available in the OptiKey Management Console.
+
+MBROLA voices can be used via eSpeak by following these instructions: http://espeak.sourceforge.net/mbrola.html. The language code to specify during the eSpeak installation will be "mb-" followed by one of the country codes listed here: http://www.tcts.fpms.ac.be/synthesis/mbrola/mbrcopybin.html. The installed MBROLA voice should be available in OptiKey's Management Console immediately after installation.
