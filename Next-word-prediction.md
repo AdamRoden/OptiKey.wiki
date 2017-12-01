@@ -8,7 +8,7 @@ OptiKey supports the Presage engine, a 3rd party application you can install and
 
 4. Start OptiKey and open the Management Studio. Select the  Words tab and then change the 'Suggestion Mode' to 'Presage'.
 
-5. For best performance we recommend that you then edit two of the default Presage settings. You can do this by manually editting the presage.xml setting file (on my machine this is located at _C:\Program Files (x86)\presage\etc\presage.xml_). Find the "<Selector>" section and change suggestions to 12 and repeat suggestions to yes, i.e.
+5. For best performance we recommend that you then edit two of the default Presage settings. You can do this by manually editting the presage.xml setting file (on my machine this is located at _C:\Program Files (x86)\presage\etc\presage.xml_). Find the "<Selector>" section and change suggestions to 11 and repeat suggestions to yes, i.e.
 
 ```
     <Selector>
