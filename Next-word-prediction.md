@@ -49,3 +49,5 @@ Presage supports a few languages by default. The language files are in C:\Progra
     <Predictors>
         <DefaultSmoothedNgramPredictor>
             <DBFILENAME>C:\Program Files (x86)\presage\share\presage\database_en.db</DBFILENAME>
+
+If you want to use Presage with a new language then you either need to locate a database.db file for your specific language (check the ACAT project on GitHub for other languages), or you can train the database yourself. Instructions are here: https://github.com/Manouchehri/presage/blob/master/FAQ under the section "How can I configure presage to predict in a specific natural language?"
