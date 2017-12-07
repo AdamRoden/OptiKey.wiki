@@ -44,7 +44,7 @@ N.B. Presage 0.9.1 is also supported.
 
 **Using Presage in other languages:**
 
-Presage supports a few languages by default. The language files are in C:\Program Files (x86)\presage\share\presage (available are en, es and it). The setting is in the config file under:
+Presage supports a few languages by default. The language files are in the presage\share\presage directory (on my machine this is located at _C:\Program Files (x86)\presage\share\presage_). Currently available language databases are en, es and it. The setting is in the presage.xml setting file (on my machine this is located at _C:\Program Files (x86)\presage\etc\presage.xml_) under:
 
     <Predictors>
         <DefaultSmoothedNgramPredictor>
