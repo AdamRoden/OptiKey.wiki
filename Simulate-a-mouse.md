@@ -68,3 +68,12 @@ Performing a Drag operation is slightly different as two selections have to be m
 **Repeat last**
 
 The 'Repeat Last' key allows you to repeat the last mouse action taken, which can be useful if you want to scroll down a long web page one scroll at a time, for example.
+
+---
+
+*Alternate applications**
+
+Here are some alternative mouse control/simulation applications, which you may like to try in combination with OptiKey:
+
+1. [Precision Gaze Mouse](https://github.com/PrecisionGazeMouse/PrecisionGazeMouse)
+2. [Gaze Point](https://www.tobiidynavox.com/en-US/software/free-resources/gaze-point-1/?redirect=true) - this should work with all Tobii eye trackers which are supported by OptiKey ([list of supported eye trackers here](https://github.com/OptiKey/OptiKey/wiki/Supported-eye-trackers))
