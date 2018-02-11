@@ -11,6 +11,7 @@ This makes the main alpha (letters) keyboard look as above. You can choose from 
 ---
 
 **Picture boards using CommuniKate**
+
 ![CommuniKate keyboard](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_CommuniKate_Top_Page.png)
 
 OptiKey supports picture boards in the form of CommuniKate boards. Full details are here: https://github.com/OptiKey/OptiKey/wiki/Support-for-CommuniKate-boards
