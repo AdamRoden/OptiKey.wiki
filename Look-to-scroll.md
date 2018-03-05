@@ -6,7 +6,7 @@ Look to scroll is an alternative method of scrolling provided by OptiKey in whic
 
 2. Check the box to enable look to scroll. (This will display some [additional settings](#additional-settings) below. Ignore them for now.)
     
-    ![Screenshot of the Management Console's Other tab](https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/EnableLookToScroll.png)
+    ![Screenshot of the Management Console's Other tab](https://github.com/optikey/OptiKey/raw/gh-pages/images/EnableLookToScroll.png)
 
 3. Click OK at the bottom of the Management Console and OK again on the dialog that appears to restart OptiKey.
 
@@ -14,7 +14,7 @@ Look to scroll is an alternative method of scrolling provided by OptiKey in whic
 
 5. Press the "Look to Scroll" key (#1 in the screenshot below).
 
-    ![Screenshot of the Mouse keyboard with look to scroll keys](https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollKeys.png)
+    ![Screenshot of the Mouse keyboard with look to scroll keys](https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollKeys.png)
 
 6. Similar to how you would place the cursor using the other "Do at point..." keys on the Mouse keyboard, direct your gaze to a point in some window you would like to scroll and hold it there for a few moments to select it.
 
@@ -32,7 +32,7 @@ The deadzone always lies within the scroll bounds and, except when using the "Sc
 
 ## Look to scroll keys
 
-![Screenshot of the expanded Mouse keyboard with look to scroll keys](https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollKeys.png)
+![Screenshot of the expanded Mouse keyboard with look to scroll keys](https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollKeys.png)
 
 1. Activates/deactivates look to scroll. Depending on the type of bounds chosen, you may need to choose a point, window, or region before scrolling starts. While look to scroll is active, the key will appear locked down.
 2. Cycles between three scroll speed presets: Slow, Medium and Fast. Takes effect immediately.
@@ -47,7 +47,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
 <table>
   <tr>
     <th scope="row">
-      <img src="https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollBoundsScreenPoint.png" alt=""/>
+      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsScreenPoint.png" alt=""/>
       <br/>
       Screen at Point
     </th>
@@ -57,7 +57,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollBoundsScreenCentred.png" alt=""/>
+      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsScreenCentred.png" alt=""/>
       <br/>
       Screen Centred
     </th>
@@ -67,7 +67,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollBoundsWindow.png" alt=""/>
+      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsWindow.png" alt=""/>
       <br/>
       Window
     </th>
@@ -77,7 +77,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollBoundsSubwindow.png" alt=""/>
+      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsSubwindow.png" alt=""/>
       <br/>
       Window Region
     </th>
@@ -87,7 +87,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollBoundsCustom.png" alt=""/>
+      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsCustom.png" alt=""/>
       <br/>
       Custom Region
     </th>
@@ -102,7 +102,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
 <table>
   <tr>
     <th scope="row">
-      <img src="https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollModeFree.png" alt=""/>
+      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollModeFree.png" alt=""/>
       <br/>
       Free
     </th>
@@ -112,7 +112,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollModeCross.png" alt=""/>
+      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollModeCross.png" alt=""/>
       <br/>
       Cross
     </th>
@@ -122,7 +122,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollModeVertical.png" alt=""/>
+      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollModeVertical.png" alt=""/>
       <br/>
       Vertical
     </th>
@@ -132,7 +132,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollModeHorizontal.png" alt=""/>
+      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollModeHorizontal.png" alt=""/>
       <br/>
       Horizontal
     </th>
@@ -146,7 +146,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
 
 After look to scroll has been enabled, an additional group of settings is displayed on the [Other](https://github.com/OptiKey/OptiKey/wiki/Other-settings) tab of the Management Console. Here you can customize the behavior and appearance of several look to scroll features:
 
-![Screenshot of the look to scroll settings in the Management Console](https://github.com/joshlcampbell/OptiKey/raw/gh-pages/images/LookToScrollSettings.png)
+![Screenshot of the look to scroll settings in the Management Console](https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollSettings.png)
 
 Most are self-explanatory, but a few deserve special mention:
 
