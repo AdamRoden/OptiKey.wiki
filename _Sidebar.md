@@ -36,6 +36,7 @@
 * [Shut down](https://github.com/OptiKey/OptiKey/wiki/Shut-down)
 * [Alternative keyboard layouts](https://github.com/OptiKey/OptiKey/wiki/Alternative-keyboard-layouts)
 * [Support for CommuniKate boards](https://github.com/OptiKey/OptiKey/wiki/Support-for-CommuniKate-boards)
+* [Look to scroll](https://github.com/OptiKey/OptiKey/wiki/Look-to-scroll)
 
 **Management console screens:**
 * [Visual settings](https://github.com/OptiKey/OptiKey/wiki/Visual-settings)
