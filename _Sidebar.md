@@ -37,6 +37,7 @@
 * [Alternative keyboard layouts](https://github.com/OptiKey/OptiKey/wiki/Alternative-keyboard-layouts)
 * [Support for CommuniKate boards](https://github.com/OptiKey/OptiKey/wiki/Support-for-CommuniKate-boards)
 * [Look to scroll](https://github.com/OptiKey/OptiKey/wiki/Look-to-scroll)
+* [Play Minecraft](https://github.com/OptiKey/OptiKey/wiki/Play-Minecraft-with-'EyeMine')
 
 **Management console screens:**
 * [Visual settings](https://github.com/OptiKey/OptiKey/wiki/Visual-settings)
