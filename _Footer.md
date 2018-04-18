@@ -1,4 +1,4 @@
-**If you find OptiKey useful please consider sponsoring this project: https://www.patreon.com/OptiKey **
+**If you find OptiKey useful please consider sponsoring this project:** https://www.patreon.com/OptiKey
 
 **BitCoin donations are also accepted at this wallet ID: 16F5ffPnjrr8bfaDatZTXXLahJGWM3CqGK**
 
