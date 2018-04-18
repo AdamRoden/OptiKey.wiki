@@ -6,6 +6,10 @@
 
 * [Reddit video](https://youtu.be/03NFUMlXrf8)
 
+* [EyeMine](https://youtu.be/YgibEGdjt9Y) - an application forked (derived) from OptiKey which allows you to play Minecraft using only your eyes!
+
+* [A guide to OptiKey in Brazilian Portuguese](https://www.youtube.com/watch?v=UxJwLELb-kY) - Created and edited by an ALS patient, Jorge Mattos from Brazil, using OptiKey!
+
 * [Martin Pistorius TED Talk: How my mind came back to life — and no one knew](https://www.ted.com/talks/martin_pistorius_how_my_mind_came_back_to_life_and_no_one_knew?language=en)
 
 * [MIT project using OptiKey](https://vimeo.com/148316508)
