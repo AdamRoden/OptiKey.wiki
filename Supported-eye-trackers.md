@@ -18,9 +18,10 @@ OptiKey supports the following eye trackers...
 * [Tobii PCEye Go ¹ ²](http://www.tobiiati-webshop.com/products/tobii-pceye-go) - listed price $1,995
 * [Tobii X2-30 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-30-eye-tracker/) - prices are difficult to find, but an article from 2013 lists the price as $20,000 AUD (roughly $15,000 USD) + TAX
 * [Tobii X2-60 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-60-eye-tracker/) - prices are difficult to find, but an article from 2013 lists the price as $40,000 AUD (roughly $30,000 USD) + TAX
+* [Tobii EyeMobile Plus ¹](https://www.tobiidynavox.com/en-GB/devices/Eye-Gaze-Devices/eye-mobile-plus)
 * [EyeTech TM5 mini eye tracker ³](http://www.eyetechds.com/tm5-mini-assistive-tech.html) - listed price £3,600+ on reseller sites
 
-¹ All Tobii eye trackers must be used with the Tobii EyeX Engine available for download at [Tobii EyeX downloads](https://tobiigaming.com/getstarted/)
+¹ All Tobii eye trackers must be used with the Tobii Eye Tracking Core Software (previously the Tobii EyeX Engine) available for download [here](https://tobiigaming.com/getstarted/)
 
 ² The PCEye Go must have firmware version 1.1.5 or later - see [Using the PCEye-Go-tracker](https://github.com/JuliusSweetland/OptiKey/wiki/Using-the-Tobii-PCEye-Go-tracker)
 
