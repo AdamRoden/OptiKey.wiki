@@ -12,6 +12,7 @@ OptiKey currently includes support for the following languages:
 * Italian
 * Japanese
 * Korean
+* Polish
 * Portuguese
 * Russian
 * Slovenian
