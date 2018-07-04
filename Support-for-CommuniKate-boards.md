@@ -6,12 +6,13 @@ You can switch between OptiKey's full keyboards and CommuniKate's keyboards, or 
 
 ![CommuniKate keyboard top page](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_CommuniKate_Top_Page.png)
 
-To use CommuniKate boards in OptiKey turn on 'Enable CommuniKate Keyboard Layout' setting on the Words tab of the Management Console. You should then see a "CK" key on the Alpha and ConversationAlpha keyboards:
+**To use CommuniKate boards in OptiKey:**
+1.Turn on 'Enable CommuniKate Keyboard Layout' setting on the Words tab of the Management Console:
 
 ![Enabling CommuniKate keyboard](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Management_Console_Words_Enabling_CommuniKate_As_Alpha_Keyboard.png)
 
-Optionally, if you only want to use CommuniKate, you can turn on the 'Replace Alpha Keyboard with CommuniKate' setting (pre version 2.11.0), or by setting the "Keyboard style for typing" to "Use CommuniKate keyboard layout" (version 2.11.0 onwards), both on the Words tab of the Management Console:
+2.You should then see a new CommuniKate key next to the 'Speak' key next to the Scratchpad:
 
-![CommuniKate key](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Accessing_CommuniKate_From_Alpha_Keyboard.png)
+![CommuniKate key](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Key_CommuniKate.png)
 
-N.B. CommuniKate is only available when the Keyboard language in English (UK, US, or Canadian).
+Optionally, if you only want to use CommuniKate (i.e. start directly on the CommuniKate boards), you can turn on the 'Replace Alpha Keyboard with CommuniKate' setting (pre version 2.11.0), or by setting the "Keyboard style for typing" to "Use CommuniKate keyboard layout" (version 2.11.0 onwards), both on the Words tab of the Management Console.
