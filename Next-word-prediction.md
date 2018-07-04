@@ -51,7 +51,7 @@ Presage supports a few languages by default. The language files are in the presa
 If you want to use Presage with a new language, or a different language database (such as the extended English dictionary) then you either need to locate a database.db file for your specific language (check the ACAT project on GitHub for other languages), or you can train the database yourself. Instructions are here: https://github.com/Manouchehri/presage/blob/master/FAQ under the section "How can I configure presage to predict in a specific natural language?"
 Once you have the database (.db) file then you can select it from the OptiKey Management Console by setting the "Location of Presage database .db file":
 
-![Selecting the Presage database file](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Presage_setup.png)
+![Selecting the Presage database file](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Presage_setup.PNG)
 
 
 ---
