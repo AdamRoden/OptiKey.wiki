@@ -8,7 +8,11 @@ OptiKey supports the Presage engine, a 3rd party application you can install and
 
 4. Start OptiKey and open the Management Studio. Select the  Words tab and then change the 'Suggestion Mode' to 'Presage'.
 
-5. For best performance we recommend that you then edit two of the default Presage settings. You can do this by manually editting the presage.xml setting file (on my machine this is located at _C:\Program Files (x86)\presage\etc\presage.xml_). Find the "<Selector>" section and change suggestions to 11 and repeat suggestions to yes, i.e.
+5a. If you are using the latest version of OptiKey (v2.16.0 or later) then you now need to select the desired Presage database .db file. These are language specific files that Presage uses to generate suggestions. On my machine they are located at _C:\Program Files (x86)\presage\share\presage_. Select the .db file in the OptiKey Management Console by setting the "Location of Presage database .db file" (e.g. the default English database is the database_en.db file):
+
+![Selecting the Presage database file](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Presage_setup.png)
+
+5b. If you are using an older verions of OptiKey (lower than v2.16.0) then for best performance I recommend that you then edit two of the default Presage settings. You can do this by manually editting the presage.xml setting file (on my machine this is located at _C:\Program Files (x86)\presage\etc\presage.xml_). Find the "<Selector>" section and change suggestions to 11 and repeat suggestions to yes, i.e.
 
 ```
     <Selector>
@@ -34,20 +38,23 @@ OptiKey supports the Presage engine, a 3rd party application you can install and
         -->
         <GREEDY_SUGGESTION_THRESHOLD>0</GREEDY_SUGGESTION_THRESHOLD>
     </Selector>
+
+
+---
+
+
+**Presage databases (changing the language or selecting an alternate database file):**
+
+Presage supports a few languages by default. The language files are in the presage\share\presage directory (on my machine this is located at _C:\Program Files (x86)\presage\share\presage_). Currently available language databases are en, es and it. There is also an extended English database available for download here: ACAT_DICTIONARY
+
+If you want to use Presage with a new language, or a different language database (such as the extended English dictionary) then you either need to locate a database.db file for your specific language (check the ACAT project on GitHub for other languages), or you can train the database yourself. Instructions are here: https://github.com/Manouchehri/presage/blob/master/FAQ under the section "How can I configure presage to predict in a specific natural language?"
+Once you have the database (.db) file then you can select it from the OptiKey Management Console by setting the "Location of Presage database .db file":
+
+![Selecting the Presage database file](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Presage_setup.png)
+
+
 ```
 
 You can find out more about Presage here https://sourceforge.net/projects/presage/files/presage/
 
 N.B. Presage 0.9.1 is also supported.
-
----
-
-**Using Presage in other languages:**
-
-Presage supports a few languages by default. The language files are in the presage\share\presage directory (on my machine this is located at _C:\Program Files (x86)\presage\share\presage_). Currently available language databases are en, es and it. The setting is in the presage.xml setting file (on my machine this is located at _C:\Program Files (x86)\presage\etc\presage.xml_) under:
-
-    <Predictors>
-        <DefaultSmoothedNgramPredictor>
-            <DBFILENAME>C:\Program Files (x86)\presage\share\presage\database_en.db</DBFILENAME>
-
-If you want to use Presage with a new language then you either need to locate a database.db file for your specific language (check the ACAT project on GitHub for other languages), or you can train the database yourself. Instructions are here: https://github.com/Manouchehri/presage/blob/master/FAQ under the section "How can I configure presage to predict in a specific natural language?"
