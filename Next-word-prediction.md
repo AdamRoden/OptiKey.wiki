@@ -54,7 +54,7 @@ Once you have the database (.db) file then you can select it from the OptiKey Ma
 ![Selecting the Presage database file](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Presage_setup.png)
 
 
-```
+---
 
 You can find out more about Presage here https://sourceforge.net/projects/presage/files/presage/
 
