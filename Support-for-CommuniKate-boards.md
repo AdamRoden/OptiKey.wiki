@@ -7,6 +7,7 @@ You can switch between OptiKey's full keyboards and CommuniKate's keyboards, or 
 ![CommuniKate keyboard top page](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_CommuniKate_Top_Page.png)
 
 **To use CommuniKate boards in OptiKey:**
+
 1.Turn on 'Enable CommuniKate Keyboard Layout' setting on the Words tab of the Management Console:
 
 ![Enabling CommuniKate keyboard](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Management_Console_Words_Enabling_CommuniKate_As_Alpha_Keyboard.png)
