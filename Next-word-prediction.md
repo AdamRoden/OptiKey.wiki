@@ -12,41 +12,13 @@ OptiKey supports the Presage engine, a 3rd party application you can install and
 
 ![Selecting the Presage database file](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Presage_setup.PNG)
 
-6. If you are using an older verions of OptiKey (lower than v2.16.0, otherwise you can skip this step) then for best performance I recommend that you then edit two of the default Presage settings. You can do this by manually editting the presage.xml setting file (on my machine this is located at _C:\Program Files (x86)\presage\etc\presage.xml_). Find the "<Selector>" section and change suggestions to 11 and repeat suggestions to yes, i.e.
-
-```
-    <Selector>
-        <LOGGER>ERROR</LOGGER>
-        <!-- SUGGESTIONS
-	     Controls how many suggestions are returned in each prediction.
-        -->
-        <SUGGESTIONS>11</SUGGESTIONS>
-        <!-- REPEAT_SUGGESTIONS
-	     Allow the same suggestion to be offered in subsequent
-	     predictions, even if no context change has been detected.
-        -->
-        <REPEAT_SUGGESTIONS>yes</REPEAT_SUGGESTIONS>
-        <!-- GREEDY_SUGGESTION_THRESHOLD
-	     Select only tokens whose completion length is greater than
-	     the specified greedy suggestion threshold.
-	     i.e. If this option is set to 2 and the current prefix is
-               "cu", then the word "cub" will not offered as a
-               suggestion, because the completion's length is only one
-               character long. Tokens "curb" or "cube" or "cubicle" or
-               "cucumber" will however be offered, because these
-               words' completions are at least 2 characters long.
-        -->
-        <GREEDY_SUGGESTION_THRESHOLD>0</GREEDY_SUGGESTION_THRESHOLD>
-    </Selector>
-```
-
 
 ---
 
 
 **Presage databases (changing the language or selecting an alternate database file):**
 
-Presage supports a few languages by default. The language files are in the presage\share\presage directory (on my machine this is located at _C:\Program Files (x86)\presage\share\presage_). Currently available language databases are en, es and it. There is also an extended English database available for download here: ACAT_DICTIONARY
+Presage supports a few languages by default. The language files are in the presage\share\presage directory (on my machine this is located at _C:\Program Files (x86)\presage\share\presage_). Currently available language databases are en, es and it. There is also an extended English database available for download [HERE](https://github.com/zelmon64/OptiKey/raw/e9518a587d8e6cae527938261b205c34217587d5/src/JuliusSweetland.OptiKey/Resources/Presage/database.zip).
 
 If you want to use Presage with a new language, or a different language database (such as the extended English dictionary) then you either need to locate a database.db file for your specific language (check the ACAT project on GitHub for other languages), or you can train the database yourself. Instructions are here: https://github.com/Manouchehri/presage/blob/master/FAQ under the section "How can I configure presage to predict in a specific natural language?"
 Once you have the database (.db) file then you can select it from the OptiKey Management Console by setting the "Location of Presage database .db file":
