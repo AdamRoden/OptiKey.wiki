@@ -38,6 +38,7 @@ OptiKey supports the Presage engine, a 3rd party application you can install and
         -->
         <GREEDY_SUGGESTION_THRESHOLD>0</GREEDY_SUGGESTION_THRESHOLD>
     </Selector>
+```
 
 
 ---
