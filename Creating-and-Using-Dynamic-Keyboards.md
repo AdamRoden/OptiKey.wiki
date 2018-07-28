@@ -28,7 +28,7 @@ You can find the XML source for this keyboard either at the link above or in the
 
 In order to enable this keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right clicking on the OptiKey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these key startup keyboard settings in the console is shown below: 
 
-<img src="https://user-images.githubusercontent.com/22165688/42607595-be9dec96-8551-11e8-87e6-6ceefe2387f6.png" />
+<img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/ManagementConsoleDynamicKeyboards.png" />
 
 If you have followed these instructions and the keyboard is too large or too small for your screen, then you may need to adjust the *Height* value in the XML file (see section "Skeleton of the XML Keyboard Files" below). Since the meaning of *Height* varies depending on screen resolution, a value that works for one user may not work for another.
 
