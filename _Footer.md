@@ -14,6 +14,7 @@ Korean dictionary "Frequency of modern Korean usage" in 2005, by "National Insti
 ![National Institute of Korean Language](https://raw.githubusercontent.com/OptiKey/OptiKey/gh-pages/images/NationalInstituteOfKoreanLanguage.jpg)
 
 ![Build status](https://ci.appveyor.com/api/projects/status/rqj43c5p8jt86kjo/branch/master?svg=true)
+[![Build status](https://dev.azure.com/optikey/optikey/_apis/build/status/optikey-CI)](https://dev.azure.com/optikey/optikey/_build/latest?definitionId=-1)
 
 ***
 
