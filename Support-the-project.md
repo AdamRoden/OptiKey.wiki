@@ -46,5 +46,7 @@ I would like to say a big thank you to my patrons:
 * Jonathan Kim
 * Adam Brunnmeier
 * Nicholas Farley
+* Judica
+* Max Zschoch
 
 I would also like to say a huge thank you to JetBrains for supplying me with free Open Source licenses for their fantastic product ReSharper (R#). In my opinion R# *completes* Visual Studio and I'm a huge fan and advocate of using it - check it out!
