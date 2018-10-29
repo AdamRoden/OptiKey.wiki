@@ -1,6 +1,6 @@
 **[HOME](https://github.com/OptiKey/OptiKey/wiki)**
 
-**[DOWNLOAD ⇩](https://github.com/OptiKey/OptiKey/releases/download/v2.17.0/OptiKeySetup-2.17.0.exe)**
+**[DOWNLOAD ⇩](https://github.com/OptiKey/OptiKey/releases/download/v2.18.0/OptiKeySetup-2.18.0.exe)**
 
 **[GET STARTED](https://github.com/OptiKey/OptiKey/wiki/Get-Started)**
 
