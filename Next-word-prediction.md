@@ -8,7 +8,7 @@ OptiKey supports the Presage engine, a 3rd party application you can install and
 
 4. Start OptiKey and open the Management Studio. Select the  Words tab and then change the 'Suggestion Mode' to 'Presage'.
 
-5. If you are using the latest version of OptiKey (v2.16.0 or later) then you now need to select the desired Presage database .db file. _If you are using an older version of OptiKey skip to step 6._ These are language specific files that Presage uses to generate suggestions. On my machine they are located at _C:\Program Files (x86)\presage\share\presage_. Select the .db file in the OptiKey Management Console by setting the "Location of Presage database .db file" (e.g. the default English database is the database_en.db file):
+5. If you are using the latest version of OptiKey (v2.16.0 or later) then you now need to select the desired Presage database .db file. _If you are using an older version of OptiKey skip this step._ These are language specific files that Presage uses to generate suggestions. On my machine they are located at _C:\Program Files (x86)\presage\share\presage_. Select the .db file in the OptiKey Management Console by setting the "Location of Presage database .db file" (e.g. the default English database is the database_en.db file):
 
 ![Selecting the Presage database file](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Presage_setup.PNG)
 
