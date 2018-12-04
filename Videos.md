@@ -2,11 +2,13 @@
 
 * [Independent Living Centre, Tasmania, using OptiKey](https://www.facebook.com/ILCTas/videos/1253018001470732/)
 
-* [Interview with Buzzfeed](https://www.youtube.com/watch?v=JL0BHJecwMo)
+* [Microsoft Connect Customer Video Connect(); 2018](https://www.youtube.com/watch?v=rvX2I2LfwbA)
 
 * [GitHub 'Building The Future' video](https://www.youtube.com/watch?v=kDwZ1_RpkFM)
 
 * [Reddit video](https://youtu.be/03NFUMlXrf8)
+
+* [Interview with Buzzfeed](https://www.youtube.com/watch?v=JL0BHJecwMo)
 
 * [EyeMine](https://youtu.be/YgibEGdjt9Y) - an application forked (derived) from OptiKey which allows you to play Minecraft using only your eyes!
 
