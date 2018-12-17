@@ -20,7 +20,7 @@ OptiKey supports the following eye trackers...
 * [Tobii X2-60 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-60-eye-tracker/) - prices are difficult to find, but an article from 2013 lists the price as $40,000 AUD (roughly $30,000 USD) + TAX
 * [Tobii EyeMobile Plus ¹](https://www.tobiidynavox.com/en-GB/devices/Eye-Gaze-Devices/eye-mobile-plus)
 * [EyeTech TM5 mini eye tracker ³](http://www.eyetechds.com/tm5-mini-assistive-tech.html) - listed price £3,600+ on reseller sites
-* [*TheEyeTribe*](https://theeyetribe.com/order/) - listed price (as at 15-Jul-2015) *$99*
+* [TheEyeTribe](https://theeyetribe.com/order/) - listed price (as at 15-Jul-2015) $99
 * [ITU GazeTracker](http://nuigroup.com/forums/viewthread/5022/) - cost varies as this is a DIY project
 
 ¹ All Tobii eye trackers must be used with the Tobii Eye Tracking Core Software (previously the Tobii EyeX Engine) available for download [here](https://tobiigaming.com/getstarted/)
