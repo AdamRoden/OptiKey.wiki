@@ -7,6 +7,7 @@ OptiKey currently includes support for the following languages:
 * Dutch (Belgium, Netherlands)
 * English (UK, US, Canada)
 * French (France, Canada)
+* Georgian
 * German
 * Greek
 * Italian
