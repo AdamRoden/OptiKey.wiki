@@ -4,4 +4,5 @@ Your device should be relatively modern/capable, but high end computer specs are
 
 If you are using an eye tracking device your pc/laptop/tablet will need to meet the minimum requirements of your eye tracker's software. These are typically more than enough for OptiKey to run flawlessly.
 
+
 ¹ Having said that, I am aware that in Windows 7 (and presumably earlier) OptiKey may have some problems staying on top of every other window, and running in full screen mode for the Conversation keyboard.
