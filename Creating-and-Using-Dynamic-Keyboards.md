@@ -18,9 +18,7 @@ There are 2 primary ways to use dynamic keyboards: choose a keyboard file that s
 
 # Setup With the Sample BigHackerKeyboard XML File
 
-To provide some context and examples of what type of XML keyboard layouts are available, we will first focus on the [BigHackerKeyboard](https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey/Resources/DynamicKeyboards/BigHackerKeyboard.xml) example. A screenshot of this keyboard in action is shown below: 
-
-<img src="https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey/Resources/DynamicKeyboards/screenshots/BigHackerKeyboard.png" />
+To provide some context and examples of what type of XML keyboard layouts are available, we will first focus on the [BigHackerKeyboard](https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey/Resources/DynamicKeyboards/BigHackerKeyboard.xml) example.
 
 You can find the XML source for this keyboard either at the link above or in the DynamicKeyboards folder discussed in the previous section.  
 
