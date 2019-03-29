@@ -4,7 +4,7 @@
 
 ***
 
-Question/problem/request? [help@optikey.org](mailto:help@optikey.org), or tweet me @OptiKey_Julius
+Question/problem/request? [hello@optikey.org](mailto:hello@optikey.org), or tweet me @OptiKey_Julius
 
 Approved and recommended by [Fundacion de Neurociencias](http://fneurociencias.org/)
 
