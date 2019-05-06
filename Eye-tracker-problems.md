@@ -10,6 +10,7 @@ a) [Prevent Windows from suspending or turning off USB devices](https://www.wind
 
 b) Try using a powered USB hub. [Tobii recommend these HUBs which should be available from Amazon](https://help.tobii.com/hc/en-us/articles/212907389-Recommended-USB-2-0-hubs).
 
+---
 
 *Poor eye tracking performance/accuracy.*
 
