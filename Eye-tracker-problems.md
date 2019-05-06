@@ -6,13 +6,9 @@
 
 3. If using a Tobii tracker and the eye tracker lights are not on, or the tracking software shows that no eye tracker is connected, or the tracker is not functioning, then you may have a power issue. Try these steps...
 
-a) [Prevent Windows from suspending or turning off USB devices](https://www.windowscentral.com/how-prevent-windows-10-turning-usb-devices)
+a) [Prevent Windows from suspending or turning off USB devices](https://www.windowscentral.com/how-prevent-windows-10-turning-usb-devices). Restart Windows to check if the issue is resolved.
 
-b) [Also follow this guide to customising USB behaviour](https://www.windowscentral.com/how-prevent-windows-10-turning-usb-devices)
-
-c) Restart Windows to check if the issue is resolved.
-
-d) Try using a powered USB hub. [Tobii recommend these HUBs which should be available from Amazon](https://help.tobii.com/hc/en-us/articles/212907389-Recommended-USB-2-0-hubs).
+b) Try using a powered USB hub. [Tobii recommend these HUBs which should be available from Amazon](https://help.tobii.com/hc/en-us/articles/212907389-Recommended-USB-2-0-hubs).
 
 
 *Poor eye tracking performance/accuracy.*
