@@ -4,7 +4,16 @@
 
 2. Check that the eye tracking device is connected securely to the computer/laptop/tablet.
 
-3. Check the eye tracking software's logs, for example if you are using TheEyeTribe tracker then both the server and client applications produce logs. Are there any messages explaining that something has gone wrong (these are usually marked with WARNING or ERROR). Not sure how to find the logs or how to read them then please email me at [optikeyfeedback@gmail.com](mailto:optikeyfeedback@gmail.com).
+3. If using a Tobii tracker and the eye tracker lights are not on, or the tracking software shows that no eye tracker is connected, or the tracker is not functioning, then you may have a power issue. Try these steps...
+
+a)[Prevent Windows from suspending or turning off USB devices](https://www.windowscentral.com/how-prevent-windows-10-turning-usb-devices)
+
+b)[Also follow this guide to customising USB behaviour](https://www.windowscentral.com/how-prevent-windows-10-turning-usb-devices)
+
+c)Restart Windows to check if the issue is resolved.
+
+d)Try using a powered USB hub. [Tobii recommend these HUBs which should be available from Amazon](https://help.tobii.com/hc/en-us/articles/212907389-Recommended-USB-2-0-hubs).
+
 
 *Poor eye tracking performance/accuracy.*
 
