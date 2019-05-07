@@ -49,4 +49,10 @@ I would like to say a big thank you to my patrons:
 * Judica
 * Max Zschoch
 
-I would also like to say a huge thank you to JetBrains for supplying me with free Open Source licenses for their fantastic product ReSharper (R#). In my opinion R# *completes* Visual Studio and I'm a huge fan and advocate of using it - check it out!
+---
+
+### Product shout outs:
+
+I would like to say a huge thank you to **JetBrains **for supplying me with free Open Source licenses for their fantastic product **ReSharper (R#)**. In my opinion R# *completes* Visual Studio and I'm a huge fan and advocate of using it - check it out!
+
+I would also like to extend a huge thank you to **Caphyon** who make the excellent **Advanced Installer** application. Advanced Installer is a MSI authoring and repackaging software, user by developers and IT professionals around the world. Caphyon have supplied me with free licenses and I am hugely grateful!
