@@ -33,6 +33,14 @@ You can either stick with igor, or try one of the Czech voices. The pronunciatio
 
  -- info courtesy of @TheGreenAirplane
 
+*Farsi (Persian)*
+
+1. Download eSpeak from espeak.sf.net
+2. While you are installing eSpeak on your computer, type "fa" as the language name:
+3. Download Farsi eSpeak language files from https://sourceforge.net/projects/espeak-farsi/
+4. After finishing the eSpeak install, copy "fa" file (from Farsi eSpeak download) in to "C:\Program Files\eSpeak\espeak-data\voices\test"
+5. Copy "fa_dict" (from Farsi eSpeak download) in to "C:\Program Files\eSpeak2\espeak-data"
+
 ---
 
 **Free UK Male Voice 'Rich'**
