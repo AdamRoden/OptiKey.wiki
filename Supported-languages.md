@@ -13,6 +13,7 @@ OptiKey currently includes support for the following languages:
 * Italian
 * Japanese
 * Korean
+* Persian (Farsi)
 * Polish
 * Portuguese - [Full guide in Portuguese](https://github.com/OptiKey/OptiKey/raw/gh-pages/Tutorial_tobii_optikey_portuguese.pdf)
 * Russian
@@ -22,5 +23,6 @@ OptiKey currently includes support for the following languages:
 * Spanish
 * Turkish
 * Ukrainian
+* Urdu
 
 Work is ongoing to translate and localise OptiKey into as many languages as possible. If you would like to help please head over to the [localisation thread](https://github.com/JuliusSweetland/OptiKey/issues/148) and join us.
