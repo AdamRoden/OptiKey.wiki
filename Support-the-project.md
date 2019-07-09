@@ -48,6 +48,9 @@ I would like to say a big thank you to my patrons:
 * Nicholas Farley
 * Judica
 * Max Zschoch
+* K.lbl
+* Samual Haddad
+* Amy Vining
 
 ---
 
