@@ -17,3 +17,19 @@ You can switch between OptiKey's full keyboards and CommuniKate's keyboards, or 
 ![CommuniKate key](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Key_CommuniKate.png)
 
 Optionally, if you only want to use CommuniKate (i.e. start directly on the CommuniKate boards), you can turn on the 'Replace Alpha Keyboard with CommuniKate' setting (pre version 2.11.0), or by setting the "Keyboard style for typing" to "Use CommuniKate keyboard layout" (version 2.11.0 onwards), both on the Words tab of the Management Console.
+
+---
+
+**Translate CommuniKate boards into another language:**
+
+Yes, you can customise CK pagesets. There are 3 ways that I know of:
+
+a)This video suggests there is software to create and edit boards directly: https://www.youtube.com/watch?v=hebjNiZaQLY
+
+b)If you download the obz file from here: https://github.com/OptiKey/OptiKey/tree/master/src/JuliusSweetland.OptiKey.Core/Resources/CommuniKate
+
+That is just a zip file, so rename it to .zip, unzip it, and edit the .obf files using a text editor. Once you've made your translations zip it all up again and change the file extensions back to .obz.
+
+c)Follow these instructions: http://equalitytime.github.io/CommuniKate/translation.html
+
+Even if you don't use method c, please consider sharing your translated obz file with the EqualityTime team so they can make it available for others to use.
