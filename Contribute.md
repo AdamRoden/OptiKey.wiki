@@ -1,7 +1,7 @@
 This is an open source project and I would love for there to be a community of volunteers around OptiKey. I have a list the length of my arm with ideas, features and improvements. Here's a sample;
 
 * Add support for more languages (dictionaries, as well as localising OptiKey)
-* Add next word suggestions
+* Animate the last chosen word near where the user is currently looking. This would reduce the amount of times the user has to glance up to the scratchpad to check the last word.
 * Support for accessible buttons, sip/puff tubes, brain potential detection, and lots of other human interfaces
 * and lots more...
 
