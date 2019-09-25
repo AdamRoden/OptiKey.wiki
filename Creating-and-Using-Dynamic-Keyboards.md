@@ -9,6 +9,9 @@
   * [TextKeys](#textkeys)
   * [ActionKeys](#actionkeys)
   * [ChangeKeyboardKeys](#changekeyboardkeys)
+  * [Customising Key Sizing](#customising-key-sizing)
+  * [Special Properties](#special-properties
+
 
 # About Dynamic Keyboards
 
@@ -161,3 +164,22 @@ These keys are navigational entries used within the OptiKey layout to change bet
 </ChangeKeyboardKey>
 ```
 The *ReturnToThisKeyboard* determines the behavior of the back button (when the destination keyboard contains a back key). If set to *True*, then pressing the back key on the destination keyboard will bring the user back to this keyboard. Otherwise, the current keyboard will be skipped, and the back button will return the user to the keyboard accessed before this one. The *False* option is useful when constructing multiple keyboards with large keys that are meant to function conceptually as a single keyboard. In this use case, arrows at the edges of the keyboard allow the user to "scroll" to the next block of keys.  This approach is used frequently in the [EyeMine](https://github.com/SpecialEffect/EyeMine) project.
+
+
+## Customising Key Sizing
+
+OptiKey attempts to automatically size and render all keys in two ways:
+
+1.All keys in a dynamic keyboard with symbols are sized together (meaning the symbols across all keys are roughly the same size). This is also true for keys with a single letter/character on them (e.g. "F"). Lastly, this is true for keys with multiple characters on them (e.g. "ALT"). The impact of this is that if you have one or more keys with long text (e.g. "Some long text", and other keys with shorter text such as "F3", "F4") then all of these key text will be sized together, resulting in all of them showing smaller than expected text. You can instead define separate size groups on keys by specifying the *SharedSizeGroup* property explicitly. In this example you might set your "Some long text" key to have SharedSizeGroup of LongTextKey1, or anything unique. You can also group keys that you want sized together by using the same SharedSizeGroup on multiple keys.
+
+2.Keys which have a width or height larger than the smallest key on the keyboard will have their WidthSpan and/or HeightSpan automatically set so that the text or symbol is sized to match the text or symbol size on the smallest key. This may not be appropriate, for example, if you have a wide key with long text that is being rendered too small. You can disable this behaviour by setting two other properties:
+*AutoScaleToOneKeyWidth* to false
+*AutoScaleToOneKeyHeight* to false
+
+
+## Special Properties
+
+Some text requires specific fonts in order to render correctly. OptiKey supports a number of explicit fonts which you can specify on the key:
+*UsePersianCompatibilityFont* - set to true for Persian characters
+*UseUnicodeCompatibilityFont* - set to true when you wish to display a diacritic character around a placeholding circle, e.g. an accent hovering over a dotted circle to show how it would display on a character. An example of a key label where this would be required is ```<Label>&#x25CC;&#x0301;</Label>```
+*UseUrduCompatibilityFont* - set to true for Urdu characters
