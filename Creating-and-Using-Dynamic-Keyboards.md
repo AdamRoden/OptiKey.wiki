@@ -10,7 +10,7 @@
   * [ActionKeys](#actionkeys)
   * [ChangeKeyboardKeys](#changekeyboardkeys)
   * [Customising Key Sizing](#customising-key-sizing)
-  * [Special Properties](#special-properties
+  * [Special Properties](#special-properties)
 
 
 # About Dynamic Keyboards
