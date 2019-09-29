@@ -6,10 +6,12 @@ OptiKey currently includes support for the following languages:
 * Danish
 * Dutch (Belgium, Netherlands)
 * English (UK, US, Canada)
+* Finnish
 * French (France, Canada)
 * Georgian
 * German
 * Greek
+* Hebrew
 * Italian
 * Japanese
 * Korean
