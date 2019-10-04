@@ -56,6 +56,14 @@ In this section we will explore the necessary components of the dynamic XML keyb
    <Height>32</Height>
    <SymbolMargin>10</SymbolMargin>
    <BorderThickness>1,1,1,1</BorderThickness>
+   <PersistNewState>True</PersistNewState> <!--PersistNewState: if true this keyboard's state, size, and position settings will become the default values to carry forward when changing keyboards if element is not included or not true this keyboard's settings are only applicable once, and will not carry forward-->
+   <WindowState>Floating</WindowState> <!--WindowState: Floating, Docked - if element is not included or does not contain a value from the list then use the saved default value-->
+   <DockSize>Full</DockSize> <!--DockSize: Full, Collapsed - if element is not included or does not contain a value from the list then use the saved default value. If window is floating this will be ignored-->
+   <Position>TopLeft</Position> <!--Position: TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight - if element is not included or does not contain a value from the list then use the saved default value-->
+   <Width>-300</Width> <!--Width and Height: -9999 to 9999. % implies percent of screen. if negative then use the sum of the value and the screen's dimension - i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620))-->
+   <Height>40%</Height>  
+   <HorizontalOffset>50%</HorizontalOffset> <!--Horizontal and Vertical Offset: -9999 to 9999. % implies percent of screen. if negative then offset left or up-->
+   <VerticalOffset>50%</VerticalOffset>  
    <Grid>
       <Rows>7</Rows>
       <Cols>12</Cols>
