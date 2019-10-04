@@ -77,6 +77,13 @@ In this section we will explore the necessary components of the dynamic XML keyb
 
 *ShowOutputPanel* determines whether or not the word completion suggestions and text output panel are shown at the top of the keyboard.  Setting this to *False* can be useful to free up screen space when these features are not needed.
 
+*PersistNewState* If true this keyboard's state, size, and position settings will become the default values to carry forward when changing keyboards if element is not included or not true this keyboard's settings are only applicable once, and will not carry forward.
+*WindowState* Floating, Docked - If element is not included or does not contain a value from the list then use the saved default value.
+*DockSize* Full, Collapsed - If element is not included or does not contain a value from the list then use the saved default value. If window is floating this will be ignored.
+*Position* TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight - If element is not included or does not contain a value from the list then use the saved default value
+*Width* and *Height* -9999 to 9999 in pixels. % implies percent of screen. If negative then use the sum of the value and the screen's dimension - i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620))
+*HorizontalOffset* and *VerticalOffset* -9999 to 9999 in pixels. % implies percent of screen. if negative then offset left or up  
+
 Note that the *Height* specifies the height of the keyboard as a function of your screen dimensions and resolution. Even when using an existing keyboard, you may need to adjust the *Height* value to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, *Height* may need to be manually adjusted.
 
 Next, we come to the key entries. Generally speaking there are three distinct types of keys which we can include in our custom keyboards: *TextKey*s, *ActionKey*s, and the navigation facing *ChangeKeyboardKey*s. We provide a few representative examples of each below.
