@@ -10,8 +10,7 @@
   * [ActionKeys](#actionkeys)
   * [ChangeKeyboardKeys](#changekeyboardkeys)
   * [Customising Key Sizing](#customising-key-sizing)
-  * [Special Properties](#special-properties)
-
+  * [Key Text Fonts](#key-text-fonts)
 
 # About Dynamic Keyboards
 
@@ -177,9 +176,12 @@ OptiKey attempts to automatically size and render all keys in two ways:
 *AutoScaleToOneKeyHeight* to false
 
 
-## Special Properties
+## Key Text Fonts
 
 Some text requires specific fonts in order to render correctly. OptiKey supports a number of explicit fonts which you can specify on the key:
+
 *UsePersianCompatibilityFont* - set to true for Persian characters
+
 *UseUnicodeCompatibilityFont* - set to true when you wish to display a diacritic character around a placeholding circle, e.g. an accent hovering over a dotted circle to show how it would display on a character. An example of a key label where this would be required is ```<Label>&#x25CC;&#x0301;</Label>```
+
 *UseUrduCompatibilityFont* - set to true for Urdu characters
