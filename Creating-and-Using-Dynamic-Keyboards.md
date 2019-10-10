@@ -9,8 +9,8 @@
   * [TextKeys](#textkeys)
   * [ActionKeys](#actionkeys)
   * [ChangeKeyboardKeys](#changekeyboardkeys)
-  * [Customising Key Sizing](#customising-key-sizing)
   * [Customising Key Styling](#customising-key-styling)
+  * [Customising Key Sizing](#customising-key-sizing)
   * [Key Text Fonts](#key-text-fonts)
 
 # About Dynamic Keyboards
@@ -188,7 +188,7 @@ These keys are navigational entries used within the OptiKey layout to change bet
 The *ReturnToThisKeyboard* determines the behavior of the back button (when the destination keyboard contains a back key). If set to *True*, then pressing the back key on the destination keyboard will bring the user back to this keyboard. Otherwise, the current keyboard will be skipped, and the back button will return the user to the keyboard accessed before this one. The *False* option is useful when constructing multiple keyboards with large keys that are meant to function conceptually as a single keyboard. In this use case, arrows at the edges of the keyboard allow the user to "scroll" to the next block of keys.  This approach is used frequently in the [EyeMine](https://github.com/SpecialEffect/EyeMine) project.
 
 
-## Customising Key and Keyboard Styling
+## Customising Key Styling
 
 In addition to the keyboard background and border colors, you may (optionally) also specify a BackgroundColor on any Key in your xml keyboard. If specified this will override the base OptiKey theme for that key only.
 
