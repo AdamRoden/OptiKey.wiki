@@ -10,6 +10,7 @@
   * [ActionKeys](#actionkeys)
   * [ChangeKeyboardKeys](#changekeyboardkeys)
   * [Customising Key Sizing](#customising-key-sizing)
+  * [Customising Key Styling](#customising-key-styling)
   * [Key Text Fonts](#key-text-fonts)
 
 # About Dynamic Keyboards
@@ -56,6 +57,8 @@ In this section we will explore the necessary components of the dynamic XML keyb
    <Height>32</Height>
    <SymbolMargin>10</SymbolMargin>
    <BorderThickness>1,1,1,1</BorderThickness>
+   <BorderColor>DarkGrey</BorderColor> <!--This is optional, otherwise the OptiKey theme will be used-->
+   <BackgroundColor>Black</BackgroundColor> <!--This is optional, otherwise the OptiKey theme will be used-->
    <PersistNewState>True</PersistNewState> <!--PersistNewState: if true this keyboard's state, size, and position settings will become the default values to carry forward when changing keyboards if element is not included or not true this keyboard's settings are only applicable once, and will not carry forward-->
    <WindowState>Floating</WindowState> <!--WindowState: Floating, Docked - if element is not included or does not contain a value from the list then use the saved default value-->
    <DockSize>Full</DockSize> <!--DockSize: Full, Collapsed - if element is not included or does not contain a value from the list then use the saved default value. If window is floating this will be ignored-->
@@ -183,6 +186,11 @@ These keys are navigational entries used within the OptiKey layout to change bet
 </ChangeKeyboardKey>
 ```
 The *ReturnToThisKeyboard* determines the behavior of the back button (when the destination keyboard contains a back key). If set to *True*, then pressing the back key on the destination keyboard will bring the user back to this keyboard. Otherwise, the current keyboard will be skipped, and the back button will return the user to the keyboard accessed before this one. The *False* option is useful when constructing multiple keyboards with large keys that are meant to function conceptually as a single keyboard. In this use case, arrows at the edges of the keyboard allow the user to "scroll" to the next block of keys.  This approach is used frequently in the [EyeMine](https://github.com/SpecialEffect/EyeMine) project.
+
+
+## Customising Key and Keyboard Styling
+
+In addition to the keyboard background and border colors, you may (optionally) also specify a BackgroundColor on any Key in your xml keyboard. If specified this will override the base OptiKey theme for that key only.
 
 
 ## Customising Key Sizing
