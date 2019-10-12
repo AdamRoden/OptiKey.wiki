@@ -18,4 +18,4 @@ If you are finding OptiKey too slow because it is reacting too slowly (e.g. sele
 
 3. If there is a noticeable delay when generating multi-key selection suggestions, or word auto-complete suggestions then you can reduce the 'maximum number of dictionary matches' setting, which may speed things up. You can also turn off auto-complete suggestions. *See [Word settings](https://github.com/JuliusSweetland/OptiKey/wiki/Word-settings) for more on this setting.*
 
-*If you are experiencing performance problems then it would be very helpful if you could email me with some details and I can attempt to fix the issue: [optikeyfeedback@gmail.com](mailto:optikeyfeedback@gmail.com)*
+*If you are experiencing performance problems then it would be very helpful if you could email me with some details and I can attempt to fix the issue: [help@optikey.org](mailto:help@optikey.org)*

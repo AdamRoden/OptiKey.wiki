@@ -4,7 +4,7 @@ To open the Management Console either right click on OptiKey itself (not the ico
 
 <a name="sounds-speech">**Speech**</a>
 
-1. Voice: The voice to use when OptiKey speaks the contents of the scratchpad. The available set of voices depends on which TTS (Text To Speech) voices you have installed in Windows. Additional voices can be installed from the Microsoft website, or purchased through 3rd party companies. Please email me at optikeyfeedback@gmail.com if you are unsure how to do this, or would like to share a good source of voices.
+1. Voice: The voice to use when OptiKey speaks the contents of the scratchpad. The available set of voices depends on which TTS (Text To Speech) voices you have installed in Windows. Additional voices can be installed from the Microsoft website, or purchased through 3rd party companies. Please email me at [help@optikey.org](mailto:help@optikey.org) if you are unsure how to do this, or would like to share a good source of voices.
 
 2. Volume: The volume of speech within OptiKey. From 0 to 100 (mute to loud).
 

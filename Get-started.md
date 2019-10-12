@@ -22,6 +22,6 @@ OptiKey is available for Windows (see the [Requirements](https://github.com/Juli
 
 3. [Follow the steps on the 'Using eye trackers' page](https://github.com/JuliusSweetland/OptiKey/wiki/Using-eye-trackers) which guide you through the process of setting up your tracker to work with OptiKey.
 
-4. Have fun controlling your computer and speaking using only your eyes. If you have time please consider sending me an email to let me know how you are finding OptiKey - your feedback is invaluable. [optikeyfeedback@gmail.com](mailto:optikeyfeedback@gmail.com)
+4. Have fun controlling your computer and speaking using only your eyes. If you have time please consider sending me an email to let me know how you are finding OptiKey - your feedback is invaluable. [help@optikey.org](mailto:help@optikey.org)
 
 *If you are unsure which computer/laptop/tablet to purchase and are considering spending a lot of money then please email me - I can offer personal advice on how to target the sweet spot between cost and performance (and screen size).*

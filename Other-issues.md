@@ -6,7 +6,7 @@ If something else isn't working as you'd expect, you encounter a crash, a freeze
 
 **C:\Users\YOUR_USER_NAME\AppData\Roaming\JuliusSweetland\Logs**
 
-Grab the latest log file (the modified date on the file will be the most recent) and attach it to an email to [optikeyfeedback@gmail.com](mailto:optikeyfeedback@gmail.com), but don't send it just yet! I also need...
+Grab the latest log file (the modified date on the file will be the most recent) and attach it to an email to [crash@optikey.org](mailto:crash@optikey.org), but don't send it just yet! I also need...
 
 2. A short description of what you were doing when the problem occurred.
 
