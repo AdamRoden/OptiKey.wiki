@@ -51,6 +51,7 @@ I would like to say a big thank you to my patrons:
 * K.lbl
 * Samual Haddad
 * Amy Vining
+* Ömer Ney
 
 ---
 
