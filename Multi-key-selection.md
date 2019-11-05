@@ -23,11 +23,11 @@ The process of capturing a word using fixation selection then works like this;
 
     ![Selecting the first letter](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Typing_Hello_MultiKeyCapture_Starting.png)
 
-2. Direct your attention to each letter in the word. You don't have to select each one, just briefly register your interest in each letter; "e", "l", then "o". Don't worry about double letters like the "ll" in "hello" - OptiKey will figure that out for you.
+2. Direct your attention to each letter in the word. You don't have to select each one, just briefly register your interest in each letter; "e", "l", then "o". Don't worry about double letters like the "ll" in "hello" - Optikey will figure that out for you.
 
     ![Selecting the rest of the letters](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Typing_Hello_MultiKeyCapture_The_Whole_Capture.png)
 
-3. When you get to the last letter select it to signal that you are finished capturing the word (or phrase). OptiKey will match what you captured with its dictionary of words and phrases and type the best match to the "scratchpad". Alternative suggestions will be displayed at the top, which you can select if OptiKey matched your capture to the wrong word.
+3. When you get to the last letter select it to signal that you are finished capturing the word (or phrase). Optikey will match what you captured with its dictionary of words and phrases and type the best match to the "scratchpad". Alternative suggestions will be displayed at the top, which you can select if Optikey matched your capture to the wrong word.
 
     ![Multi-key selection of hello completed](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Typing_Hello_MultiKeyCapture_Complete.png)
 
@@ -50,4 +50,4 @@ Whole phrases are types in the same way as whole words, but instead of typing ea
 
 3. Stay on the last letter ("y") to select it and signal that you are finished capturing. The set of matching words and phrases will be calculated and the best choice output to the scratchpad (the rest of the suggestions will appear at the top, above the scratchpad).
 
-*N.B. OptiKey can only find matches for your multi-key selection in its dictionary - see ['Changing and editing the dictionary'] (https://github.com/JuliusSweetland/OptiKey/wiki/User-Guide##changing-and-editing-the-dictionary) for info on how to add and remove words and phrases.*
+*N.B. Optikey can only find matches for your multi-key selection in its dictionary - see ['Changing and editing the dictionary'] (https://github.com/JuliusSweetland/OptiKey/wiki/User-Guide##changing-and-editing-the-dictionary) for info on how to add and remove words and phrases.*

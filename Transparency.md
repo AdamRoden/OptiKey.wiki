@@ -1,4 +1,4 @@
-OptiKey can be made partially transparent so that you can see through to whatever is underneath:
+Optikey can be made partially transparent so that you can see through to whatever is underneath:
 
 1. Select the 'Menu' key:
 
@@ -8,6 +8,6 @@ OptiKey can be made partially transparent so that you can see through to whateve
 
     ![Menu keyboard with numbers](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_Menu_Numbered.png)
 
-When OptiKey is transparent you can see through to whatever is beneath it:
+When Optikey is transparent you can see through to whatever is beneath it:
 
-![Semi-transparent OptiKey showing the website through the keyboard](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Using_Transparency2.png)
+![Semi-transparent Optikey showing the website through the keyboard](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Using_Transparency2.png)

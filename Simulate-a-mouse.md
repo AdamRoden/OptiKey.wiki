@@ -1,4 +1,4 @@
-OptiKey is able to simulate mouse input, meaning you can click, drag and scroll as if using a physical mouse. To open the mouse keyboard either select the 'Mouse' key which appears on most keyboards, or select the 'Mouse' key from the menu keyboard:
+Optikey is able to simulate mouse input, meaning you can click, drag and scroll as if using a physical mouse. To open the mouse keyboard either select the 'Mouse' key which appears on most keyboards, or select the 'Mouse' key from the menu keyboard:
 
 1. Select the 'Menu' key:
 
@@ -26,7 +26,7 @@ These mouse actions (including left, middle and right click, or scrolling) are p
 
 1. Selecting the desired mouse action key (e.g. left click).
 
-2. A large mouse cursor will be displayed to show where OptiKey is pointing. Direct your attention to the point where you wish to perform the mouse action and hold it there. A progress indicator will indicate that you are performing a selection. When the progress indicator completes your mouse action (a click, or scroll) will be performed at that point.
+2. A large mouse cursor will be displayed to show where Optikey is pointing. Direct your attention to the point where you wish to perform the mouse action and hold it there. A progress indicator will indicate that you are performing a selection. When the progress indicator completes your mouse action (a click, or scroll) will be performed at that point.
 
 When scrolling the number of wheel clicks to apply is indicated on the key labelled "Scroll by x clicks". Select this key to change the amount.
 
@@ -73,7 +73,7 @@ The 'Repeat Last' key allows you to repeat the last mouse action taken, which ca
 
 **Alternate applications**
 
-Here are some alternative mouse control/simulation applications, which you may like to try in combination with OptiKey:
+Here are some alternative mouse control/simulation applications, which you may like to try in combination with Optikey:
 
 1. [Precision Gaze Mouse](https://github.com/PrecisionGazeMouse/PrecisionGazeMouse)
-2. [Gaze Point](https://www.tobiidynavox.com/en-US/software/free-resources/gaze-point-1/?redirect=true) - this should work with any of the Tobii eye trackers which are supported by OptiKey ([list of supported eye trackers here](https://github.com/OptiKey/OptiKey/wiki/Supported-eye-trackers))
+2. [Gaze Point](https://www.tobiidynavox.com/en-US/software/free-resources/gaze-point-1/?redirect=true) - this should work with any of the Tobii eye trackers which are supported by Optikey ([list of supported eye trackers here](https://github.com/Optikey/Optikey/wiki/Supported-eye-trackers))

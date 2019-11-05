@@ -1,4 +1,4 @@
-1. Open the Management Console (with OptiKey focussed press ALT + M).
+1. Open the Management Console (with Optikey focussed press ALT + M).
 
 2. Select the 'Visuals' tab at the top.
 

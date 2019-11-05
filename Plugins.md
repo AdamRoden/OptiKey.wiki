@@ -13,15 +13,15 @@
 
 # About Plugins
 
-If you want to add new functionality to OptiKey, integrate with an external system, or even interact with an IoT enabled appliance in your home, plugins are the way to do it. By using plugins and dynamic keyboards, you can add keys that will interact with elements outside OptiKey and do whatever you feel like.
+If you want to add new functionality to Optikey, integrate with an external system, or even interact with an IoT enabled appliance in your home, plugins are the way to do it. By using plugins and dynamic keyboards, you can add keys that will interact with elements outside Optikey and do whatever you feel like.
 
 # Configuration
 
-There is not much regarding plugins configuration - they are pretty straightforward and everything that you need is configured using Dynamic Keyboards. Please check [Plugin Management](https://github.com/OptiKey/OptiKey/wiki/Plugin-Management) for more information.
+There is not much regarding plugins configuration - they are pretty straightforward and everything that you need is configured using Dynamic Keyboards. Please check [Plugin Management](https://github.com/Optikey/Optikey/wiki/Plugin-Management) for more information.
 
 # Dynamic Keyboard PluginKey
 
-The way to add your plugin into OptiKey is to add it as a *Dynamic Keyboard PluginKey*. Here is a sample configuration for *External Program Plugin*:
+The way to add your plugin into Optikey is to add it as a *Dynamic Keyboard PluginKey*. Here is a sample configuration for *External Program Plugin*:
 
 ```
 <PluginKey>
@@ -43,19 +43,19 @@ The way to add your plugin into OptiKey is to add it as a *Dynamic Keyboard Plug
 
 A *PluginKey* will have the same basic attributes as other dynamic keyboard keys, like *Row*, *Col*, *Height*, *Width* and *Label*/*Symbol*. The properties that are exclusive to the *PluginKey* are:
 
- * *Plugin*: This is the unique identifier of the plugin within OptiKey. You can find it in plugin sample configuration in management screen.
+ * *Plugin*: This is the unique identifier of the plugin within Optikey. You can find it in plugin sample configuration in management screen.
  * *Method*: The plugin method that will be called when this key is pressed.
  * *Arguments*: Each method has a list of arguments that will be passed to the method when calling it. Each *Argument* node has two attributes:
    * *Name*: The name of the argument. You must use the same name as defined in plugin documentation, available at Plugin Management.
-   * *Value*: You can set a fixed value - like "notepad.exe" - or you can use the macro *$scratchpadText* to get the value from OptiKey scratchpad (i.e., the text that is written in OptiKey)
+   * *Value*: You can set a fixed value - like "notepad.exe" - or you can use the macro *$scratchpadText* to get the value from Optikey scratchpad (i.e., the text that is written in Optikey)
 
 Please notice that not all arguments are required and some of them have default values. If an argument is not required or the default value works for you then you do not need to specify it in the xml.
 
-More information on Dynamic Keyboards can be found at [Dynamic Keyboards Page](https://github.com/OptiKey/OptiKey/wiki/Creating-and-Using-Dynamic-Keyboards)
+More information on Dynamic Keyboards can be found at [Dynamic Keyboards Page](https://github.com/Optikey/Optikey/wiki/Creating-and-Using-Dynamic-Keyboards)
 
 # Built-in Plugins
 
-OptiKey comes with a few built-in plugins. They provide basic features that enable you to integrate with external windows applications and HTTP based APIs.
+Optikey comes with a few built-in plugins. They provide basic features that enable you to integrate with external windows applications and HTTP based APIs.
 
 ## External Program Plugin
 
@@ -83,7 +83,7 @@ Let's assume that you want to start *Skype* in order to chat with a friend. That
 
 Adding this *PluginKey* to a dynamic keyboard will run Skype when the user presses this key.
 
-You can find detailed description of the method and its arguments in the OptiKey Plugin Management screen.
+You can find detailed description of the method and its arguments in the Optikey Plugin Management screen.
 
 ## HTTP Call Plugin
 
@@ -145,7 +145,7 @@ However, if your home automation is a little more complicated and requires an au
 
 This will trigger a *POST* HTTP Call with the payload *{"channel":567}* and the header *Authorization: Bearer aa375135-a465-4437-a0e9-62775c7e708a* to your home automation system. 
 
-You can find detailed description of both methods and all their arguments in OptiKey Plugin Management screen.
+You can find detailed description of both methods and all their arguments in Optikey Plugin Management screen.
 
 # Writing your own Plugin
 
@@ -156,44 +156,44 @@ This section focus on developing your own plugin. You do not have to be a skille
 What you need to have installed in your computer:
  * Visual Studio. In this documentation, I am using *Visual Studio Community 2017 version 15.5.2*.
  * .NET framework version *4.6*.
- * OptiKey version *2.17.0* or newer.
+ * Optikey version *2.17.0* or newer.
 
- In order to debug easily your plugin, it is recommended to checkout the OptiKey source files as well and run OptiKey in debug mode, however, it is not mandatory. You can instead configure Visual Studio to start an already installed version of OptiKey and debug your code.
+ In order to debug easily your plugin, it is recommended to checkout the Optikey source files as well and run Optikey in debug mode, however, it is not mandatory. You can instead configure Visual Studio to start an already installed version of Optikey and debug your code.
 
 ## Coding
 
 Open Visual Studio and create a new solution and project. Your project should be a *Class Library (.NET Framework)* project type. In this example, I am creating a new project called *MyPlugin* in a new solution called *MyPlugins*.
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Create_Project.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Create_Project.png" />
 
-After creating your project, go to *Project Properties* screen and ensure that the Target Framework is *.NET 4.6* and that the Default Namespace is *JuliusSweetland.OptiKey.\**, where \* is anything you want. In this example, we will be using *JuliusSweetland.OptiKey.MyPlugins*
+After creating your project, go to *Project Properties* screen and ensure that the Target Framework is *.NET 4.6* and that the Default Namespace is *JuliusSweetland.Optikey.\**, where \* is anything you want. In this example, we will be using *JuliusSweetland.Optikey.MyPlugins*
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Setup_Project.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Setup_Project.png" />
 
 Ok, now that the basic project setup is done, let's create a new class. Let's name it *MyPlugin*:
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Create_Class.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Create_Class.png" />
 
-As you can see, this class already has the required namespace prefix *JuliusSweetland.OptiKey.*:
+As you can see, this class already has the required namespace prefix *JuliusSweetland.Optikey.*:
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Class_Namespace.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Class_Namespace.png" />
 
 Now, it is just a matter of coding your method. Make it public, with no return value and getting only *string* parameter types (as many as you want). In this example, I've coded a simple method that opens the default browser and searches YouTube for a video:
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Class_Coding.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Class_Coding.png" />
 
-Least but not last, we have to tell OptiKey that this is a plugin, which methods it export, its arguments, etc. To do so, we must create a *metadata XML file* that will tell everything OptiKey needs to know. If you want to publish a plugin to the community, I strongly advise you to write a detailed documentation, with samples. Remember that anyone can use this anywere in the world. Create a *Resources* folder and create a file named *metadata.xml*:
+Least but not last, we have to tell Optikey that this is a plugin, which methods it export, its arguments, etc. To do so, we must create a *metadata XML file* that will tell everything Optikey needs to know. If you want to publish a plugin to the community, I strongly advise you to write a detailed documentation, with samples. Remember that anyone can use this anywere in the world. Create a *Resources* folder and create a file named *metadata.xml*:
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Metadata_Create.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Metadata_Create.png" />
 
-Now write the metadata file describing the plugin. I recommend that you take the metadata file from a built in plugins (you can find one [here](https://github.com/OptiKey/OptiKey/blob/extensibility/src/JuliusSweetland.OptiKey.StandardPlugins/Resources/metadata.xml)) and change it. Notice that we can define as many plugins as we want in a single metadata file. In our YouTube example  a valid *metadata.xml* file would be:
+Now write the metadata file describing the plugin. I recommend that you take the metadata file from a built in plugins (you can find one [here](https://github.com/Optikey/Optikey/blob/extensibility/src/JuliusSweetland.Optikey.StandardPlugins/Resources/metadata.xml)) and change it. Notice that we can define as many plugins as we want in a single metadata file. In our YouTube example  a valid *metadata.xml* file would be:
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <Plugins>
   <Plugin>
     <Id>YoutubeSearch</Id>
-    <Impl>JuliusSweetland.OptiKey.MyPlugins.MyPlugin</Impl>
+    <Impl>JuliusSweetland.Optikey.MyPlugins.MyPlugin</Impl>
     <Name>Youtube search plugin</Name>
     <Description>This is a plugin that searches for a video in YouTube.</Description>
     <Methods>
@@ -203,7 +203,7 @@ Now write the metadata file describing the plugin. I recommend that you take the
         <Arguments>
           <Argument>
             <Name>search</Name>
-            <Description>Term that will be used to search YouTube for videos. You can use "$scratchpadText" as parameter value to search YouTube for what is written in OptiKey scratchpad.</Description>
+            <Description>Term that will be used to search YouTube for videos. You can use "$scratchpadText" as parameter value to search YouTube for what is written in Optikey scratchpad.</Description>
             <Sample>$scratchpadText</Sample>
             <Required>true</Required>
           </Argument>
@@ -231,21 +231,21 @@ Now write the metadata file describing the plugin. I recommend that you take the
 
 Now there is just a few more tweaks in order to package correctly our plugin DLL... Click on *metadata.xml* file and change *Build Action* in file properties to *Embedded Resource*:
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Metadata_Setup.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Metadata_Setup.png" />
 
 We need to add this newly created metadata file to our project as a *Resource*. Just go to project properties, select *Resources* tab on the left, click on *create a default resources file* and then drag *metadata.xml* file into the screen. Change the access modifier in the drop down box (combobox) to *Public*. You will see a screen like that:
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Metadata_Resources.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Metadata_Resources.png" />
 
 That means that the *metadata.xml* resource was successfully added to your project. That's it! Finally, we can install and test our plugin.
 
 ## Installing and testing
 
-We have two options here. One is to copy the plugin DLL file to OptiKey default plugin directory. You can find that default directory in OptiKey plugin management screen. The other way is to change this directory to your plugin build directory. Unfortunately, every time you rebuild your plugin, you need to restart OptiKey in order to load the new version - this is an improvement on the top of the list for future releases.
+We have two options here. One is to copy the plugin DLL file to Optikey default plugin directory. You can find that default directory in Optikey plugin management screen. The other way is to change this directory to your plugin build directory. Unfortunately, every time you rebuild your plugin, you need to restart Optikey in order to load the new version - this is an improvement on the top of the list for future releases.
 
-Whatever you choose to do, when you start OptiKey and go to the Plugin Management Screen, you will see *Youtube Search Plugin* in the list:
+Whatever you choose to do, when you start Optikey and go to the Plugin Management Screen, you will see *Youtube Search Plugin* in the list:
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Management_Screen.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Management_Screen.png" />
 
 Now, all you have to do is add this plugin to a Dynamic Keyboard and test it! You can try this by adding the following snippet to the *BigHackerKeyboard* (replace a previously existing key in the same column and line) or to any dynamic keyboard you want:
 
@@ -265,6 +265,6 @@ Now, all you have to do is add this plugin to a Dynamic Keyboard and test it! Yo
 </PluginKey>
 ```
 
-Start OptiKey, type something in the keyboard, press *YOUTUBE* key and the browser should pop-up with a YouTube search result, just like this one:
+Start Optikey, type something in the keyboard, press *YOUTUBE* key and the browser should pop-up with a YouTube search result, just like this one:
 
-<img src="https://github.com/OptiKey/OptiKey/blob/gh-pages/images/Plugins_Coding_Running.png" />
+<img src="https://github.com/Optikey/Optikey/blob/gh-pages/images/Plugins_Coding_Running.png" />

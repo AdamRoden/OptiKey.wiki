@@ -1,6 +1,6 @@
-If you only want to use OptiKey to generate speech and communicate, then you can simplify OptiKey to a full screen mode which shows only the keys you need:
+If you only want to use Optikey to generate speech and communicate, then you can simplify Optikey to a full screen mode which shows only the keys you need:
 
-1. Open the Management Console (with OptiKey focussed press ALT + M).
+1. Open the Management Console (with Optikey focussed press ALT + M).
 
 2. Select the 'Visuals' tab at the top.
 

@@ -1,4 +1,4 @@
-**N.B.** I have not personally tested the Tobii PCEyeGo with OptiKey, but I have confirmation from some users that it works correctly. According to the Tobii website the PCEyeGo must be updated to firmware version 1.1.5 or later. Here are a few threads discussing this:
+**N.B.** I have not personally tested the Tobii PCEyeGo with Optikey, but I have confirmation from some users that it works correctly. According to the Tobii website the PCEyeGo must be updated to firmware version 1.1.5 or later. Here are a few threads discussing this:
 
 1. http://developer.tobii.com/community/forums/topic/is-eyex-controller-same-as-tobii-pceye-go/
 2. http://developer.tobii.com/community/forums/topic/tobii-gaze-sdk-with-pceye-go/

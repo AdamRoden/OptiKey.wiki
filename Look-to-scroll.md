@@ -1,20 +1,20 @@
-Look to scroll is an alternative method of scrolling provided by OptiKey in which scrolling occurs continuously and where you control the direction and speed by looking at different parts of the screen. When enabled, it replaces the standard scrolling keys on the Mouse and Web Browsing keyboard with its own.
+Look to scroll is an alternative method of scrolling provided by Optikey in which scrolling occurs continuously and where you control the direction and speed by looking at different parts of the screen. When enabled, it replaces the standard scrolling keys on the Mouse and Web Browsing keyboard with its own.
 
 ## Quick start
 
-1. Head to the [Other](https://github.com/OptiKey/OptiKey/wiki/Other-settings) tab of the Management Console.
+1. Head to the [Other](https://github.com/Optikey/Optikey/wiki/Other-settings) tab of the Management Console.
 
 2. Check the box to enable look to scroll. (This will display some [additional settings](#additional-settings) below. Ignore them for now.)
     
-    ![Screenshot of the Management Console's Other tab](https://github.com/optikey/OptiKey/raw/gh-pages/images/EnableLookToScroll.png)
+    ![Screenshot of the Management Console's Other tab](https://github.com/optikey/Optikey/raw/gh-pages/images/EnableLookToScroll.png)
 
-3. Click OK at the bottom of the Management Console and OK again on the dialog that appears to restart OptiKey.
+3. Click OK at the bottom of the Management Console and OK again on the dialog that appears to restart Optikey.
 
-4. Once OptiKey restarts, navigate to the [Mouse](https://github.com/OptiKey/OptiKey/wiki/Simulate-a-mouse) keyboard.
+4. Once Optikey restarts, navigate to the [Mouse](https://github.com/Optikey/Optikey/wiki/Simulate-a-mouse) keyboard.
 
 5. Press the "Look to Scroll" key (#1 in the screenshot below).
 
-    ![Screenshot of the Mouse keyboard with look to scroll keys](https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollKeys.png)
+    ![Screenshot of the Mouse keyboard with look to scroll keys](https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollKeys.png)
 
 6. Similar to how you would place the cursor using the other "Do at point..." keys on the Mouse keyboard, direct your gaze to a point in some window you would like to scroll and hold it there for a few moments to select it.
 
@@ -32,7 +32,7 @@ The deadzone always lies within the scroll bounds and, except when using the "Sc
 
 ## Look to scroll keys
 
-![Screenshot of the expanded Mouse keyboard with look to scroll keys](https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollKeys.png)
+![Screenshot of the expanded Mouse keyboard with look to scroll keys](https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollKeys.png)
 
 1. Activates/deactivates look to scroll. Depending on the type of bounds chosen, you may need to choose a point, window, or region before scrolling starts. While look to scroll is active, the key will appear locked down.
 2. Cycles between three scroll speed presets: Slow, Medium and Fast. Takes effect immediately.
@@ -40,54 +40,54 @@ The deadzone always lies within the scroll bounds and, except when using the "Sc
 4. Cycles between four [scroll modes](#scroll-modes): Free, Cross, Vertical and Horizontal. Takes effect immediately.
 5. Cycles between several scroll increments. These increments are expressed in mouse wheel units where 120 mouse wheel units is equivalent to a single "click" or notch in a mouse's scroll wheel. All scrolling messages sent to the operating system and other applications are forced to be multiples of this amount. Smaller increments allow for smoother scrolling, but larger increments may be necessary or more convenient when working with certain applications such as text editors like Notepad. Takes effect immediately.
 
-The speed, bounds type, scroll mode and scroll increment are all carried over between sessions, so if you find a specific one you like, you won't have to switch to it again each time you run OptiKey.
+The speed, bounds type, scroll mode and scroll increment are all carried over between sessions, so if you find a specific one you like, you won't have to switch to it again each time you run Optikey.
 
 ## Types of bounds
 
 <table>
   <tr>
     <th scope="row">
-      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsScreenPoint.png" alt=""/>
+      <img src="https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollBoundsScreenPoint.png" alt=""/>
       <br/>
       Screen at Point
     </th>
     <td>
-      Choose a point by gazing at it. The deadzone is placed at that point. If OptiKey is not docked, the scroll bounds is set to the entire screen. Otherwise, only the remaining portion of the screen is used.
+      Choose a point by gazing at it. The deadzone is placed at that point. If Optikey is not docked, the scroll bounds is set to the entire screen. Otherwise, only the remaining portion of the screen is used.
     </td>
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsScreenCentred.png" alt=""/>
+      <img src="https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollBoundsScreenCentred.png" alt=""/>
       <br/>
       Screen Centred
     </th>
     <td>
-      If OptiKey is not docked, the scroll bounds is set to the entire screen. Otherwise, only the remaining portion of the screen is used. In either case, the deadzone is placed at the centre of the scroll bounds.
+      If Optikey is not docked, the scroll bounds is set to the entire screen. Otherwise, only the remaining portion of the screen is used. In either case, the deadzone is placed at the centre of the scroll bounds.
     </td>
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsWindow.png" alt=""/>
+      <img src="https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollBoundsWindow.png" alt=""/>
       <br/>
       Window
     </th>
     <td>
-      Choose a window by gazing at it. Its bounds are used for the scroll bounds, and the deadzone is placed at its centre. The bounds and deadzone are automatically adjusted as you move the window around or resize it. If you close the window, look to scroll deactivates. <strong>Scrolling only occurs while looking directly at this window.</strong> You cannot choose the OptiKey window.
+      Choose a window by gazing at it. Its bounds are used for the scroll bounds, and the deadzone is placed at its centre. The bounds and deadzone are automatically adjusted as you move the window around or resize it. If you close the window, look to scroll deactivates. <strong>Scrolling only occurs while looking directly at this window.</strong> You cannot choose the Optikey window.
     </td>
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsSubwindow.png" alt=""/>
+      <img src="https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollBoundsSubwindow.png" alt=""/>
       <br/>
       Window Region
     </th>
     <td>
-      Choose a rectangular portion of a window by gazing at two points inside of it in sequence. Those two points become two corners of the scroll bounds diagonally opposite one another; the other two corners are determined for you. The deadzone is placed at the centre of the resulting rectangle. The bounds and deadzone are automatically adjusted as you move the window around or resize it. Keep in mind when doing so that the location of the bounds is fixed relative to the <em>top-left corner</em> of the window. If you close the window, look to scroll deactivates. <strong>Scrolling only occurs while looking directly at this window.</strong> Both points chosen must belong to the same window, you cannot choose the OptiKey window and the rectangle formed must be large enough to fit the deadzone.
+      Choose a rectangular portion of a window by gazing at two points inside of it in sequence. Those two points become two corners of the scroll bounds diagonally opposite one another; the other two corners are determined for you. The deadzone is placed at the centre of the resulting rectangle. The bounds and deadzone are automatically adjusted as you move the window around or resize it. Keep in mind when doing so that the location of the bounds is fixed relative to the <em>top-left corner</em> of the window. If you close the window, look to scroll deactivates. <strong>Scrolling only occurs while looking directly at this window.</strong> Both points chosen must belong to the same window, you cannot choose the Optikey window and the rectangle formed must be large enough to fit the deadzone.
     </td>
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollBoundsCustom.png" alt=""/>
+      <img src="https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollBoundsCustom.png" alt=""/>
       <br/>
       Custom Region
     </th>
@@ -102,7 +102,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
 <table>
   <tr>
     <th scope="row">
-      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollModeFree.png" alt=""/>
+      <img src="https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollModeFree.png" alt=""/>
       <br/>
       Free
     </th>
@@ -112,7 +112,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollModeCross.png" alt=""/>
+      <img src="https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollModeCross.png" alt=""/>
       <br/>
       Cross
     </th>
@@ -122,7 +122,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollModeVertical.png" alt=""/>
+      <img src="https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollModeVertical.png" alt=""/>
       <br/>
       Vertical
     </th>
@@ -132,7 +132,7 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
   </tr>
   <tr>
     <th scope="row">
-      <img src="https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollModeHorizontal.png" alt=""/>
+      <img src="https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollModeHorizontal.png" alt=""/>
       <br/>
       Horizontal
     </th>
@@ -144,9 +144,9 @@ The speed, bounds type, scroll mode and scroll increment are all carried over be
 
 ## Additional settings
 
-After look to scroll has been enabled, an additional group of settings is displayed on the [Other](https://github.com/OptiKey/OptiKey/wiki/Other-settings) tab of the Management Console. Here you can customize the behavior and appearance of several look to scroll features:
+After look to scroll has been enabled, an additional group of settings is displayed on the [Other](https://github.com/Optikey/Optikey/wiki/Other-settings) tab of the Management Console. Here you can customize the behavior and appearance of several look to scroll features:
 
-![Screenshot of the look to scroll settings in the Management Console](https://github.com/optikey/OptiKey/raw/gh-pages/images/LookToScrollSettings.png)
+![Screenshot of the look to scroll settings in the Management Console](https://github.com/optikey/Optikey/raw/gh-pages/images/LookToScrollSettings.png)
 
 Most are self-explanatory, but a few deserve special mention:
 
@@ -166,6 +166,6 @@ Alternatively, in Windows 10, try enabling the "Scroll inactive windows when I h
 
 In Windows 10, scrolling messages are no longer sent to the window that has focus but rather to the window currently underneath the mouse cursor. This is quite handy for mouse users but complicates things for us a bit, especially when using a point source that's controlled independently of the mouse cursor. By default, the mouse cursor will be automatically moved to the centre of the deadzone for you when look to scroll is activated. This can be turned on/off in the [settings](#additional-settings). 
 
-If that doesn't help, try using the other keys on the [Mouse](https://github.com/OptiKey/OptiKey/wiki/Simulate-a-mouse) keyboard to manually move the mouse cursor over the window you want to scroll. Alternatively, you could try using the Magnetic Cursor (key #15 in the screenshot below).
+If that doesn't help, try using the other keys on the [Mouse](https://github.com/Optikey/Optikey/wiki/Simulate-a-mouse) keyboard to manually move the mouse cursor over the window you want to scroll. Alternatively, you could try using the Magnetic Cursor (key #15 in the screenshot below).
 
 ![Screenshot of the Mouse keyboard including the Magnetic Cursor key](https://github.com/JuliusSweetland/OptiKey/raw/gh-pages/images/Keyboard_Mouse_Numbered.png)

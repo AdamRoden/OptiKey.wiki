@@ -1,4 +1,4 @@
-OptiKey supports the following eye trackers...
+Optikey supports the following eye trackers...
 
 **Low cost:**
 
@@ -27,16 +27,16 @@ OptiKey supports the following eye trackers...
 
 ² The PCEye Go must have firmware version 1.1.5 or later - see [Using the PCEye-Go-tracker](https://github.com/JuliusSweetland/OptiKey/wiki/Using-the-Tobii-PCEye-Go-tracker)
 
-³ The EyeTech TM5 is not currently supported, but instead it can be used to control the cursor position which can in turn can control OptiKey, as shown in this video: https://www.youtube.com/watch?v=1M7FVBuMcec
+³ The EyeTech TM5 is not currently supported, but instead it can be used to control the cursor position which can in turn can control Optikey, as shown in this video: https://www.youtube.com/watch?v=1M7FVBuMcec
 
 
 **Other input methods:**
 
-OptiKey is designed to be used with an eye tracker, but you do not need one. 
+Optikey is designed to be used with an eye tracker, but you do not need one. 
 
-If you have an eye tracker which isn't yet fully supported, you may be able to use [mouse emulation](https://github.com/JuliusSweetland/OptiKey/wiki/Using-mouse-emulation) to control OptiKey.
+If you have an eye tracker which isn't yet fully supported, you may be able to use [mouse emulation](https://github.com/JuliusSweetland/OptiKey/wiki/Using-mouse-emulation) to control Optikey.
 
-You can also control OptiKey with a standard mouse, or [use a webcam](https://github.com/JuliusSweetland/OptiKey/wiki/Using-webcams) if you want to try it out.
+You can also control Optikey with a standard mouse, or [use a webcam](https://github.com/JuliusSweetland/OptiKey/wiki/Using-webcams) if you want to try it out.
 
 Adding full support for new eye trackers may be possible - if you have an unsupported tracker then get in touch and I will see what I can do: [help@optikey.org](mailto:help@optikey.org)
 
@@ -46,4 +46,4 @@ Adding full support for new eye trackers may be possible - if you have an unsupp
 
 * Check out the differences between TheEyeTribe tracker and the Tobii EyeX tracker (the two lowest cost tracker available): ['The Eye Tribe Tracker vs. Tobii EyeX'](https://www.youtube.com/watch?v=rm2XhWzrC4o)
 
-* Demo videos of OptiKey + Tobii EyeX: [Video 1](https://www.youtube.com/watch?v=CkWBLHRYx94), [Video 2](https://www.youtube.com/watch?v=L1uYSJNoK-o)
+* Demo videos of Optikey + Tobii EyeX: [Video 1](https://www.youtube.com/watch?v=CkWBLHRYx94), [Video 2](https://www.youtube.com/watch?v=L1uYSJNoK-o)

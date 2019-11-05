@@ -1,6 +1,6 @@
 *OS language has been changed*
 
-After using OptiKey you discover that your operating system language has changed, e.g. you were using English UK keyboard layout, but now your keyboard layout is French. Why has this happened?! Well OptiKey does not (and actually can not) change your OS language, but there are built in shortcuts in Windows 8/8.1/10 (and possibly other versions) which switch between your installed OS languages. These are typically SHIFT+ALT or WIN+SPACE. As OptiKey often automatically presses the SHIFT key, and ALT+M is the shortcut to open the Management Console it becomes easy to accidentally press SHIFT+ALT and thus switch the OS language. This behaviour is on by default, but the shortcut can be disabled by following these steps:
+After using Optikey you discover that your operating system language has changed, e.g. you were using English UK keyboard layout, but now your keyboard layout is French. Why has this happened?! Well Optikey does not (and actually can not) change your OS language, but there are built in shortcuts in Windows 8/8.1/10 (and possibly other versions) which switch between your installed OS languages. These are typically SHIFT+ALT or WIN+SPACE. As Optikey often automatically presses the SHIFT key, and ALT+M is the shortcut to open the Management Console it becomes easy to accidentally press SHIFT+ALT and thus switch the OS language. This behaviour is on by default, but the shortcut can be disabled by following these steps:
 
 1. Open the Control Panel
 2. Click on "Clock, Language, and Region"

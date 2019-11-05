@@ -1,12 +1,12 @@
-A large number of AAC users are pre-literate. OptiKey has supported symbol-based boards for those users since version 2.8.0.    
+A large number of AAC users are pre-literate. Optikey has supported symbol-based boards for those users since version 2.8.0.    
 
 The pageset Opikey uses is CommuniKate, a socially focused page set designed for people who rely heavily on the environment or context in order to communicate effectively, but who understand concepts and language used in conversation and during everyday activities. CommuniKate was the first Creative Commons Licensed set of pages and it’s supporting documents and guides are available at the [CommuniKate project homepage](http://communikate.equalitytime.co.uk/). 
  
-You can switch between OptiKey's full keyboards and CommuniKate's keyboards, or just start and stay within CommuniKate boards.
+You can switch between Optikey's full keyboards and CommuniKate's keyboards, or just start and stay within CommuniKate boards.
 
 ![CommuniKate keyboard top page](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_CommuniKate_Top_Page.png)
 
-**To use CommuniKate boards in OptiKey:**
+**To use CommuniKate boards in Optikey:**
 
 1.Turn on 'Enable CommuniKate Keyboard Layout' setting on the Words tab of the Management Console:
 
@@ -26,7 +26,7 @@ Yes, you can customise CK pagesets. There are 3 ways that I know of:
 
 a)This video suggests there is software to create and edit boards directly: https://www.youtube.com/watch?v=hebjNiZaQLY
 
-b)If you download the obz file from here: https://github.com/OptiKey/OptiKey/tree/master/src/JuliusSweetland.OptiKey.Core/Resources/CommuniKate
+b)If you download the obz file from here: https://github.com/Optikey/Optikey/tree/master/src/JuliusSweetland.Optikey.Core/Resources/CommuniKate
 
 That is just a zip file, so rename it to .zip, unzip it, and edit the .obf files using a text editor. Once you've made your translations zip it all up again and change the file extensions back to .obz.
 

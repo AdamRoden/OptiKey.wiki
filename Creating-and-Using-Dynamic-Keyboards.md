@@ -15,30 +15,30 @@
 
 # About Dynamic Keyboards
 
-In addition to the many built-in keyboard layouts, OptiKey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and support most, but not all, of the functionality available in the built-in keyboards.
+In addition to the many built-in keyboard layouts, Optikey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and support most, but not all, of the functionality available in the built-in keyboards.
 
-There are 2 primary ways to use dynamic keyboards: choose a keyboard file that someone else has already written, or write your own.  Some existing keyboard files are included with OptiKey and can be found in your OptiKey installation folder inside the directory `Resources\DynamicKeyboards`. The full path may vary depending on your version of Windows and choices you made during installation, but will generally be something like `C:\Program Files (x86)\OptiKey\Resources\DynamicKeyboards`. You can also view available keyboard files inside of the OptiKey repository [here](https://github.com/OptiKey/OptiKey/tree/master/src/JuliusSweetland.OptiKey/Resources/DynamicKeyboards). 
+There are 2 primary ways to use dynamic keyboards: choose a keyboard file that someone else has already written, or write your own.  Some existing keyboard files are included with Optikey and can be found in your Optikey installation folder inside the directory `Resources\DynamicKeyboards`. The full path may vary depending on your version of Windows and choices you made during installation, but will generally be something like `C:\Program Files (x86)\Optikey\Resources\DynamicKeyboards`. You can also view available keyboard files inside of the Optikey repository [here](https://github.com/Optikey/Optikey/tree/master/src/JuliusSweetland.Optikey/Resources/DynamicKeyboards). 
 
 # Setup With the Sample BigHackerKeyboard XML File
 
-To provide some context and examples of what type of XML keyboard layouts are available, we will first focus on the [BigHackerKeyboard](https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey.Core/Resources/DynamicKeyboards/BigHackerKeyboard.xml) example.
+To provide some context and examples of what type of XML keyboard layouts are available, we will first focus on the [BigHackerKeyboard](https://github.com/Optikey/Optikey/blob/master/src/JuliusSweetland.Optikey.Core/Resources/DynamicKeyboards/BigHackerKeyboard.xml) example.
 
 You can find the XML source for this keyboard either at the link above or in the DynamicKeyboards folder discussed in the previous section.  
 
 ## Enabling custom keyboards at runtime
 
-In order to enable this keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right clicking on the OptiKey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these key startup keyboard settings in the console is shown below: 
+In order to enable this keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right clicking on the Optikey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these key startup keyboard settings in the console is shown below: 
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/ManagementConsoleDynamicKeyboards.png" />
 
 If you have followed these instructions and the keyboard is too large or too small for your screen, then you may need to adjust the *Height* value in the XML file (see section "Skeleton of the XML Keyboard Files" below). Since the meaning of *Height* varies depending on screen resolution, a value that works for one user may not work for another.
 
-We are now ready to write software and hack source code with OptiKey! 
+We are now ready to write software and hack source code with Optikey! 
 
 ## About BigHackerKeyboard and the purpose of this wiki page
-Recently [Anna Kirkpatrick](https://github.com/annakirkpatrick/OptiKey/) and [myself](https://github.com/maxieds) collaborated on modifying Custom and Dynamic keyboards for use with OptiKey. These customizable keyboards are specified in specially coded XML files and can be loaded dynamically (or on-the-fly). It turned out that for the most part the functionality to load custom keyboard files dynamically at runtime was already present through the work of K. McNaught on her excellent [EyeMine software](https://github.com/SpecialEffect/EyeMine/tree/dynamicKeyboardsMinecraft/src/JuliusSweetland.OptiKey/Resources/Keyboards/EyeTracker); it was just undocumented and thus difficult for end users to understand. 
+Recently [Anna Kirkpatrick](https://github.com/annakirkpatrick/Optikey/) and [myself](https://github.com/maxieds) collaborated on modifying Custom and Dynamic keyboards for use with Optikey. These customizable keyboards are specified in specially coded XML files and can be loaded dynamically (or on-the-fly). It turned out that for the most part the functionality to load custom keyboard files dynamically at runtime was already present through the work of K. McNaught on her excellent [EyeMine software](https://github.com/SpecialEffect/EyeMine/tree/dynamicKeyboardsMinecraft/src/JuliusSweetland.Optikey/Resources/Keyboards/EyeTracker); it was just undocumented and thus difficult for end users to understand. 
 
-Our motivations were slightly different than with the *EyeMine* software, which used these custom keyboards to create an eye gaze interface for MineCraft. Instead we noticed how difficult it was to write computer programming language source code with the default alphabetical and numeric keyboards in OptiKey (e.g., imagine how many key presses are necessary to type "**if(!flag) {**" using this scheme!). While Anna has contributed some additions to the OptiKey source code related to improving support for XML keyboard layouts, our primary contribution has been in documenting these features.
+Our motivations were slightly different than with the *EyeMine* software, which used these custom keyboards to create an eye gaze interface for MineCraft. Instead we noticed how difficult it was to write computer programming language source code with the default alphabetical and numeric keyboards in Optikey (e.g., imagine how many key presses are necessary to type "**if(!flag) {**" using this scheme!). While Anna has contributed some additions to the Optikey source code related to improving support for XML keyboard layouts, our primary contribution has been in documenting these features.
 
 Anna's BigHackerKeyboard layout makes use of tabulations of character frequencies in the [Sage](http://www.sagemath.org/) source code to find the optimal placements for the individual characters within the big keyboard. Notably, since it is easiest to hit the centermost keys with eye tracking software, she has carefully and methodically assembled a keyboard layout which optimizes the user's experience by placing the most common keys near the center of the screen. In addition to making many symbols more accessible, this layout may provide a speed or ease-of-use advantage when compared to QWERTY-based layouts.
 
@@ -57,8 +57,8 @@ In this section we will explore the necessary components of the dynamic XML keyb
    <Height>32</Height>
    <SymbolMargin>10</SymbolMargin>
    <BorderThickness>1,1,1,1</BorderThickness>
-   <BorderColor>DarkGrey</BorderColor> <!--This is optional, otherwise the OptiKey theme will be used-->
-   <BackgroundColor>Black</BackgroundColor> <!--This is optional, otherwise the OptiKey theme will be used-->
+   <BorderColor>DarkGrey</BorderColor> <!--This is optional, otherwise the Optikey theme will be used-->
+   <BackgroundColor>Black</BackgroundColor> <!--This is optional, otherwise the Optikey theme will be used-->
    <PersistNewState>True</PersistNewState> <!--PersistNewState: if true this keyboard's state, size, and position settings will become the default values to carry forward when changing keyboards if element is not included or not true this keyboard's settings are only applicable once, and will not carry forward-->
    <WindowState>Floating</WindowState> <!--WindowState: Floating, Docked - if element is not included or does not contain a value from the list then use the saved default value-->
    <DockSize>Full</DockSize> <!--DockSize: Full, Collapsed - if element is not included or does not contain a value from the list then use the saved default value. If window is floating this will be ignored-->
@@ -98,11 +98,11 @@ Next, we come to the key entries. Generally speaking there are three distinct ty
 
 ## TextKeys
 
-A *TextKey* is a key that is associated with a text character or *string of text* which is generated when the OptiKey application signals that the key has been pressed. The fields for the *TextKey* entries in the *Keys* section of the keyboard are mostly straightforward to parse by their descriptive names. Note that both *Row* and *Col* counts start from 0.
+A *TextKey* is a key that is associated with a text character or *string of text* which is generated when the Optikey application signals that the key has been pressed. The fields for the *TextKey* entries in the *Keys* section of the keyboard are mostly straightforward to parse by their descriptive names. Note that both *Row* and *Col* counts start from 0.
 
-Notice that the *Text* field, which signifies the text generated by OptiKey on key press, can be a string or a special reserved HTML entity such as ``&gt;`` or ``&#xx;`` where ``xx`` is the ascii code of the character. The *Label* contains the text to be displayed on the key. If different text should be displayed when the shift key is held down, then *ShiftUpLabel* and *ShiftDownLabel* should be specified instead. If all three of *Label*, *ShiftUpLabel*, and *ShiftDownLabel* are set, then only *ShiftUpLabel* and *ShiftDownLabel* will be used.  
+Notice that the *Text* field, which signifies the text generated by Optikey on key press, can be a string or a special reserved HTML entity such as ``&gt;`` or ``&#xx;`` where ``xx`` is the ascii code of the character. The *Label* contains the text to be displayed on the key. If different text should be displayed when the shift key is held down, then *ShiftUpLabel* and *ShiftDownLabel* should be specified instead. If all three of *Label*, *ShiftUpLabel*, and *ShiftDownLabel* are set, then only *ShiftUpLabel* and *ShiftDownLabel* will be used.  
 
-In place of a *Label*, you may instead specify a *Symbol* to be displayed on the key.  If both a *Symbol* and a *Label* are specified for the same key, then the default behavior is to display the symbol until the user looks at the key.  While the gaze remains on the key, the label will be displayed instead.  A list of keywords that can be used to specify the *Symbol* icons are found in [this source file](https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey.Core/Resources/Icons/KeySymbols.xaml). Common other icon keywords used in constructing the *BigHackerKeyboard* from above include: *TabIcon*, *EnterIcon*, *BackOneIcon*, *LeftArrowKeyIcon*, *RightArrowKeyIcon*, *DownArrowKeyIcon*, *UpArrowKeyIcon*, and *MenuIcon*, among others found in the default OptiKey keyboards. 
+In place of a *Label*, you may instead specify a *Symbol* to be displayed on the key.  If both a *Symbol* and a *Label* are specified for the same key, then the default behavior is to display the symbol until the user looks at the key.  While the gaze remains on the key, the label will be displayed instead.  A list of keywords that can be used to specify the *Symbol* icons are found in [this source file](https://github.com/Optikey/Optikey/blob/master/src/JuliusSweetland.Optikey.Core/Resources/Icons/KeySymbols.xaml). Common other icon keywords used in constructing the *BigHackerKeyboard* from above include: *TabIcon*, *EnterIcon*, *BackOneIcon*, *LeftArrowKeyIcon*, *RightArrowKeyIcon*, *DownArrowKeyIcon*, *UpArrowKeyIcon*, and *MenuIcon*, among others found in the default Optikey keyboards. 
 ```
 <TextKey>
      <Text>a</Text>
@@ -128,7 +128,7 @@ In place of a *Label*, you may instead specify a *Symbol* to be displayed on the
 
 ## ActionKeys
 
-Much as in the *EyeMine* source this functionality was originally written to support, an *ActionKey* associates a specific *action* with a keypress. Valid actions are listed in [this source file](https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey.Core/Enums/FunctionKeys.cs). Common actions include: *ArrowUp/Down/Left/Right*, *Escape*, *LeftCtrl*, *LeftAlt*, *LeftShift*, *BackOne*, *MenuKeyboard*, and *LeftWin*. Some example *ActionKey* entries are given below:
+Much as in the *EyeMine* source this functionality was originally written to support, an *ActionKey* associates a specific *action* with a keypress. Valid actions are listed in [this source file](https://github.com/Optikey/Optikey/blob/master/src/JuliusSweetland.Optikey.Core/Enums/FunctionKeys.cs). Common actions include: *ArrowUp/Down/Left/Right*, *Escape*, *LeftCtrl*, *LeftAlt*, *LeftShift*, *BackOne*, *MenuKeyboard*, and *LeftWin*. Some example *ActionKey* entries are given below:
 ```
 <ActionKey>
      <Action>ArrowUp</Action>
@@ -152,13 +152,13 @@ To get to the built-in menu which provides a list of all *Dynamic* / *Custom Key
      <Col>0</Col>
 </ActionKey>
 ```
-When you press on this key, it brings up a keyboard menu resembling the following screenshot output of our installed OptiKey keyboard selections:
+When you press on this key, it brings up a keyboard menu resembling the following screenshot output of our installed Optikey keyboard selections:
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/DynamicKeyboardSelect.png" />
 
-Currently once you exit the *Dynamic* / *Custom Keyboard*s selection in favor of one of the built-in OptiKey keyboards, i.e., navigating via a custom key with the one of the *Action*s *Alpha1Keyboard*, *Alpha2Keyboard*, *CommuniKateKeyboard*, *ConversationAlpha1Keyboard*, *ConversationAlpha2Keyboard*, *ConversationCommuniKateKeyboard*, *ConversationNumericAndSymbolsKeyboard*, *Currencies1Keyboard*, *Currencies2Keyboard*, *Diacritic1Keyboard*, *Diacritic2Keyboard*, *Diacritic3Keyboard*, *LanguageKeyboard*, *MouseKeyboard*, *NumericAndSymbols1Keyboard*, *NumericAndSymbols2Keyboard*, *NumericAndSymbols3Keyboard*, *PhysicalKeysKeyboard*, *SizeAndPositionKeyboard*, or *WebBrowsingKeyboard*, be cautious in that you may not be able to get back to the selection of *Dynamic* / *Custom Keyboard* layouts without a restart of OptiKey. The core OptiKey developers are aware of this problem and are working on a sane way to fix it for all users -- including those who do not use the custom XML keyboard layouts at all during runtime of the application.
+Currently once you exit the *Dynamic* / *Custom Keyboard*s selection in favor of one of the built-in Optikey keyboards, i.e., navigating via a custom key with the one of the *Action*s *Alpha1Keyboard*, *Alpha2Keyboard*, *CommuniKateKeyboard*, *ConversationAlpha1Keyboard*, *ConversationAlpha2Keyboard*, *ConversationCommuniKateKeyboard*, *ConversationNumericAndSymbolsKeyboard*, *Currencies1Keyboard*, *Currencies2Keyboard*, *Diacritic1Keyboard*, *Diacritic2Keyboard*, *Diacritic3Keyboard*, *LanguageKeyboard*, *MouseKeyboard*, *NumericAndSymbols1Keyboard*, *NumericAndSymbols2Keyboard*, *NumericAndSymbols3Keyboard*, *PhysicalKeysKeyboard*, *SizeAndPositionKeyboard*, or *WebBrowsingKeyboard*, be cautious in that you may not be able to get back to the selection of *Dynamic* / *Custom Keyboard* layouts without a restart of Optikey. The core Optikey developers are aware of this problem and are working on a sane way to fix it for all users -- including those who do not use the custom XML keyboard layouts at all during runtime of the application.
 
-To get to the [main keyboard menu](https://github.com/OptiKey/OptiKey/wiki/Numbers,-symbols-and-diacritics), you can also include the following key specification in your custom keyboard:
+To get to the [main keyboard menu](https://github.com/Optikey/Optikey/wiki/Numbers,-symbols-and-diacritics), you can also include the following key specification in your custom keyboard:
 ```
 <ActionKey>
      <Action>MenuKeyboard</Action>
@@ -173,7 +173,7 @@ After pressing this key, a screen resembling the following keyboard will be disp
 
 ## ChangeKeyboardKeys
 
-These keys are navigational entries used within the OptiKey layout to change between different dynamically loaded keyboards. It happens that users can navigate to the stock, hardcoded OptiKey keyboards such as *Alpha1* or *Currency1* after loading a dynamic keyboard at startup by specifying an appropriate *ActionKey* from the *FunctionKeys* enum in the OptiKey source linked in the last section. On the other hand, *ChangeKeyboardKey*s are used to navigate directly to another XML keyboard in the directory setup in the configurations console (*Settings*). If we have another XML keyboard file named *HackerKeyboardSymbols2.xml* in our keyboards directory, then the following key specification will allow us to load it on-the-fly from our first keyboard:
+These keys are navigational entries used within the Optikey layout to change between different dynamically loaded keyboards. It happens that users can navigate to the stock, hardcoded Optikey keyboards such as *Alpha1* or *Currency1* after loading a dynamic keyboard at startup by specifying an appropriate *ActionKey* from the *FunctionKeys* enum in the Optikey source linked in the last section. On the other hand, *ChangeKeyboardKey*s are used to navigate directly to another XML keyboard in the directory setup in the configurations console (*Settings*). If we have another XML keyboard file named *HackerKeyboardSymbols2.xml* in our keyboards directory, then the following key specification will allow us to load it on-the-fly from our first keyboard:
 ```
 <ChangeKeyboardKey> 
      <Row>0</Row>
@@ -190,12 +190,12 @@ The *ReturnToThisKeyboard* determines the behavior of the back button (when the 
 
 ## Customising Key Styling
 
-In addition to the keyboard background and border colors, you may (optionally) also specify a BackgroundColor on any Key in your xml keyboard. If specified this will override the base OptiKey theme for that key only.
+In addition to the keyboard background and border colors, you may (optionally) also specify a BackgroundColor on any Key in your xml keyboard. If specified this will override the base Optikey theme for that key only.
 
 
 ## Customising Key Sizing
 
-OptiKey attempts to automatically size and render all keys in two ways:
+Optikey attempts to automatically size and render all keys in two ways:
 
 1. All keys in a dynamic keyboard with symbols are sized together (meaning the symbols across all keys are roughly the same size). This is also true for keys with a single letter/character on them (e.g. "F"). Lastly, this is true for keys with multiple characters on them (e.g. "ALT"). The impact of this is that if you have one or more keys with long text (e.g. "Some long text", and other keys with shorter text such as "F3", "F4") then all of these key text will be sized together, resulting in all of them showing smaller than expected text. You can instead define separate size groups on keys by specifying the *SharedSizeGroup* property explicitly. In this example you might set your "Some long text" key to have SharedSizeGroup of LongTextKey1, or anything unique. You can also group keys that you want sized together by using the same SharedSizeGroup on multiple keys.
 
@@ -206,7 +206,7 @@ OptiKey attempts to automatically size and render all keys in two ways:
 
 ## Key Text Fonts
 
-Some text requires specific fonts in order to render correctly. OptiKey supports a number of explicit fonts which you can specify on the key:
+Some text requires specific fonts in order to render correctly. Optikey supports a number of explicit fonts which you can specify on the key:
 
 *UsePersianCompatibilityFont* - set to true for Persian characters
 

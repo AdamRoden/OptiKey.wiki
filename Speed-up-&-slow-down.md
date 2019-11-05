@@ -1,6 +1,6 @@
 **Slowing everything down**
 
-If you are finding OptiKey difficult to control because it is reacting too quickly (e.g. selections are too sensitive) then the main settings to change are:
+If you are finding Optikey difficult to control because it is reacting too quickly (e.g. selections are too sensitive) then the main settings to change are:
 
 1. If you are using the selection source of 'Fixations' (also known as "dwell") then you can increase the time it takes to complete a fixation (e.g. to 1.5 to 2 seconds). You can also increase the "lock-on" time which will require you to direct your attention to each key more deliberately before the fixation starts. Lastly if you are finding that your in-progress fixations are being discarded too quickly as your attention briefly moves elsewhere then you can increase the incomplete key fixation time to live setting. *See [Pointing & Selecting settings](https://github.com/JuliusSweetland/OptiKey/wiki/Pointing-&-selecting-settings) for more on these settings.*
 
@@ -10,7 +10,7 @@ If you are finding OptiKey difficult to control because it is reacting too quick
 
 **Speeding everything up**
 
-If you are finding OptiKey too slow because it is reacting too slowly (e.g. selections are taking too long) then the main settings to change are:
+If you are finding Optikey too slow because it is reacting too slowly (e.g. selections are taking too long) then the main settings to change are:
 
 1. If you are using the selection source of 'Fixations' (also known as "dwell") then you can decrease the time it takes to complete a fixation (e.g. 0.8 seconds). You can also decrease the "lock-on" time which will require you to direct your attention to each key for less time before the fixation starts. Lastly if you are finding that in-progress fixations that you do not intend are hanging around for too long then you can decrease the incomplete key fixation time to live setting. *See [Pointing & Selecting settings](https://github.com/JuliusSweetland/OptiKey/wiki/Pointing-&-selecting-settings) for more on these settings.*
 

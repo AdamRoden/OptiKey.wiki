@@ -1,4 +1,4 @@
-You can put OptiKey to sleep while you take a rest or do something else by selecting the 'Sleep' key (available on most keyboards and from the menu):
+You can put Optikey to sleep while you take a rest or do something else by selecting the 'Sleep' key (available on most keyboards and from the menu):
 
 1. Select the 'Menu' key:
 

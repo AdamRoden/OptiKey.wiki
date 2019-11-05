@@ -1,4 +1,4 @@
-OptiKey has support for users who may not have the accuracy, or desire, to use full keyboard layouts. OptiKey offers a number of alternative keyboard layouts/styles:
+Optikey has support for users who may not have the accuracy, or desire, to use full keyboard layouts. Optikey offers a number of alternative keyboard layouts/styles:
 
 **Simplified Keyboard layout**
 
@@ -14,7 +14,7 @@ This makes the main alpha (letters) keyboard look as above. You can choose from 
 
 ![CommuniKate keyboard](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Keyboard_CommuniKate_Top_Page.png)
 
-OptiKey supports picture boards in the form of CommuniKate boards. Full details are here: https://github.com/OptiKey/OptiKey/wiki/Support-for-CommuniKate-boards
+Optikey supports picture boards in the form of CommuniKate boards. Full details are here: https://github.com/Optikey/Optikey/wiki/Support-for-CommuniKate-boards
 
 ---
 
