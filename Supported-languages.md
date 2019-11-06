@@ -12,6 +12,7 @@ Optikey currently includes support for the following languages:
 * German
 * Greek
 * Hebrew
+* Hungarian
 * Italian
 * Japanese
 * Korean
