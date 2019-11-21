@@ -9,4 +9,6 @@ You can download any (or all) of these versions from the new homepage ([www.opti
 
 These four new applications remain, and will always be, free.
 
+If you require an older (pre v3.0.0) release of OptiKey, they are all still available from here: [Releases](https://github.com/OptiKey/OptiKey/releases)
+
 Any questions or problems? Email [help@optikey.org](mailto:help@optikey.org)
