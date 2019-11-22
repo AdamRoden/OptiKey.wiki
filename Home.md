@@ -1,4 +1,4 @@
-![Optikey logo](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Optikey-logo-600x200.png)
+![Optikey logo](https://github.com/OptiKey/OptiKey/raw/gh-pages/images/OptiKey-logo-600x200.png)
 
 Optikey is an assistive on-screen keyboard which runs on Windows. It is designed to be used with a low cost eye-tracking device to bring keyboard control, mouse control and speech to people with motor and speech limitations, such as people living with Amyotrophic Lateral Sclerosis (ALS) / Motor Neuron Disease (MND).
 
