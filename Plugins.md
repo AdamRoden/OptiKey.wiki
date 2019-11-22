@@ -2,7 +2,7 @@
 
 * [About Plugins](#about-plugins)
 * [Configuration](#configuration)
-  * [Dynamic Keyboard PluginKey](#dynamic-keyboard-pluginkey)
+  * [Dynamic Keyboard Plugin](#dynamic-keyboard-plugin)
 * [Built-in Plugins](#built-in-plugins) 
   * [HTTP Call Plugin](#http-call-plugin)
   * [External Program Plugin](#external-program-plugin)
@@ -19,31 +19,27 @@ If you want to add new functionality to Optikey, integrate with an external syst
 
 There is not much regarding plugins configuration - they are pretty straightforward and everything that you need is configured using Dynamic Keyboards. Please check [Plugin Management](https://github.com/Optikey/Optikey/wiki/Plugin-Management) for more information.
 
-# Dynamic Keyboard PluginKey
+# Dynamic Keyboard Plugin
 
-The way to add your plugin into Optikey is to add it as a *Dynamic Keyboard PluginKey*. Here is a sample configuration for *External Program Plugin*:
+The way to add your plugin into Optikey is to add it as a *Dynamic Keyboard Plugin*. Here is a sample configuration for *External Program Plugin*:
 
 ```
-<PluginKey>
+<DynamicKey>
 	<Label>Notepad</Label>
-	<Row>6</Row>
-	<Col>2</Col>
-    <Height>1</Height>
-    <Width>2</Width>
-    <Plugin>ExternalProgram</Plugin>
-	<Method>RUN</Method>
-	<Arguments>
-	  <Argument>
-		<Name>command</Name>
-		<Value>notepad.exe</Value>
-	  </Argument>
-	</Arguments>
-</PluginKey>
+	<Plugin>
+		<Name>ExternalProgram</Name>
+		<Method>RUN</Method>
+		<Argument>
+			<Name>command</Name>
+			<Value>notepad.exe</Value>
+		</Argument>
+	</Plugin>
+</DynamicKey>
 ```
 
-A *PluginKey* will have the same basic attributes as other dynamic keyboard keys, like *Row*, *Col*, *Height*, *Width* and *Label*/*Symbol*. The properties that are exclusive to the *PluginKey* are:
+A *Plugin* will have the same basic attributes as other dynamic keyboard keys as well as some properties that are exclusive to the *Plugin*:
 
- * *Plugin*: This is the unique identifier of the plugin within Optikey. You can find it in plugin sample configuration in management screen.
+ * *Name*: This is the unique identifier of the plugin within Optikey. You can find it in plugin sample configuration in management screen.
  * *Method*: The plugin method that will be called when this key is pressed.
  * *Arguments*: Each method has a list of arguments that will be passed to the method when calling it. Each *Argument* node has two attributes:
    * *Name*: The name of the argument. You must use the same name as defined in plugin documentation, available at Plugin Management.
@@ -64,24 +60,20 @@ This plugin will launch/call a windows application. It runs the command that you
 Let's assume that you want to start *Skype* in order to chat with a friend. That would be look like this:
 
 ```
-<PluginKey>
+<DynamicKey>
 	<Label>Skype</Label>
-	<Row>6</Row>
-	<Col>2</Col>
-    <Height>1</Height>
-    <Width>2</Width>
-    <Plugin>ExternalProgram</Plugin>
-	<Method>RUN</Method>
-	<Arguments>
-	  <Argument>
-		<Name>command</Name>
-		<Value>"C:\Program Files (x86)\Microsoft\Skype for Desktop\Skype.exe"</Value>
-	  </Argument>
-	</Arguments>
-</PluginKey>
+	<Plugin>
+		<Name>ExternalProgram</Name>
+		<Method>RUN</Method>
+		<Argument>
+			<Name>command</Name>
+			<Value>"C:\Program Files (x86)\Microsoft\Skype for Desktop\Skype.exe"</Value>
+		</Argument>
+	</Plugin>
+</DynamicKey>
 ```
 
-Adding this *PluginKey* to a dynamic keyboard will run Skype when the user presses this key.
+Adding this *DynamicKey* to a dynamic keyboard will run Skype when the user presses this key.
 
 You can find detailed description of the method and its arguments in the Optikey Plugin Management screen.
 
@@ -92,23 +84,21 @@ This plugin will call a HTTP or HTTPS URI when the key is pressed. A common use 
 Let's assume that you have a home automation system that changes the channels of your TV through a HTTP call. A possible configuration for this plugin key would be:
 
 ```
-<PluginKey>
+<DynamicKey>
 	<Label>Football TV</Label>
-	<Row>2</Row>
-	<Col>2</Col>
-	<Plugin>HttpCall</Plugin>
-	<Method>GET</Method>
-	<Arguments>
-	  <Argument>
-		<Name>uri</Name>
-		<Value>http://myhomeautomationuri/channel/567</Value>
-	  </Argument>
-	  <Argument>
-		<Name>timeout</Name>
-		<Value>1000</Value>
-	  </Argument>
-	</Arguments>
-</PluginKey>
+	<Plugin>
+		<Name>HttpCall</Name>
+		<Method>GET</Method>
+		<Argument>
+			<Name>uri</Name>
+			<Value>http://myhomeautomationuri/channel/567</Value>
+		</Argument>
+		<Argument>
+			<Name>timeout</Name>
+			<Value>1000</Value>
+		</Argument>
+	</Plugin>
+</DynamicKey>
 ```
 
 When the user presses the key *Football TV*, the plugin will place a GET HTTP call to the address *http://myhomeautomationuri/channel/567* and wait up to 1000 ms for a response. Assuming that *http://myhomeautomationuri/channel* is your home automation system API address and *567* is the channel that you want to watch, when the key is pressed this command is sent to your home automation system and the channel will be switched to *567*.
@@ -116,31 +106,29 @@ When the user presses the key *Football TV*, the plugin will place a GET HTTP ca
 However, if your home automation is a little more complicated and requires an authentication token passed using a *POST* HTTP verb in order to get commands, another configuration would be:
 
 ```
-<PluginKey>
+<DynamicKey>
 	<Label>Footbal TV</Label>
-	<Row>2</Row>
-	<Col>2</Col>
-	<Plugin>HttpCall</Plugin>
-	<Method>POST</Method>
-	<Arguments>
-	  <Argument>
-		<Name>uri</Name>
-		<Value>http://myhomeautomationuri/bedroomTV</Value>
-	  </Argument>
-	  <Argument>
-		<Name>contentType</Name>
-		<Value>application/json; charset=utf-8</Value>
-	  </Argument>
-	  <Argument>
-		<Name>authorization</Name>
-		<Value>Bearer aa375135-a465-4437-a0e9-62775c7e708a</Value>
-	  </Argument>
-	  <Argument>
-		<Name>payload</Name>
-		<Value>{"channel":567}</Value>
-	  </Argument>
-    </Arguments>
-</PluginKey>
+	<Plugin>
+		<Name>HttpCall</Name>
+		<Method>POST</Method>
+		<Argument>
+			<Name>uri</Name>	
+			<Value>http://myhomeautomationuri/bedroomTV</Value>
+		</Argument>
+		<Argument>
+			<Name>contentType</Name>
+			<Value>application/json; charset=utf-8</Value>
+		</Argument>
+		<Argument>
+			<Name>authorization</Name>
+			<Value>Bearer aa375135-a465-4437-a0e9-62775c7e708a</Value>
+		</Argument>
+		<Argument>
+			<Name>payload</Name>
+			<Value>{"channel":567}</Value>
+		</Argument>
+	</Plugin>
+</DynamicKey>
 ```
 
 This will trigger a *POST* HTTP Call with the payload *{"channel":567}* and the header *Authorization: Bearer aa375135-a465-4437-a0e9-62775c7e708a* to your home automation system. 
@@ -209,19 +197,17 @@ Now write the metadata file describing the plugin. I recommend that you take the
           </Argument>
         </Arguments>
         <SampleConfig>
-          <![CDATA[<PluginKey>
+          <![CDATA[<DynamicKey>
 	<Label>Youtube</Label>
-	<Row>6</Row>
-	<Col>2</Col>
-	<Plugin>YoutubeSearch</Plugin>
-	<Method>SearchYoutube</Method>
-	<Arguments>
-	  <Argument>
-		<Name>search</Name>
-		<Value>$scratchpadText</Value>
-	  </Argument>
-	</Arguments>
-</PluginKey>]]>
+	<Plugin>
+		<Name>YoutubeSearch</Name>
+		<Method>SearchYoutube</Method>
+		<Argument>
+			<Name>search</Name>
+			<Value>$scratchpadText</Value>
+		</Argument>
+	</Plugin>
+</DynamicKey>]]>
         </SampleConfig>
       </Method>
     </Methods>
@@ -250,19 +236,17 @@ Whatever you choose to do, when you start Optikey and go to the Plugin Managemen
 Now, all you have to do is add this plugin to a Dynamic Keyboard and test it! You can try this by adding the following snippet to the *BigHackerKeyboard* (replace a previously existing key in the same column and line) or to any dynamic keyboard you want:
 
 ```
-<PluginKey>
+<DynamicKey>
 	<Label>Youtube</Label>
-	<Row>6</Row>
-	<Col>2</Col>
-	<Plugin>YoutubeSearch</Plugin>
-	<Method>SearchYoutube</Method>
-	<Arguments>
-	  <Argument>
-		<Name>search</Name>
-		<Value>$scratchpadText</Value>
-	  </Argument>
-	</Arguments>
-</PluginKey>
+	<Plugin>
+		<Name>YoutubeSearch</Name>
+		<Method>SearchYoutube</Method>
+		<Argument>
+			<Name>search</Name>
+			<Value>$scratchpadText</Value>
+		</Argument>
+	</Plugin>
+</DynamicKey>
 ```
 
 Start Optikey, type something in the keyboard, press *YOUTUBE* key and the browser should pop-up with a YouTube search result, just like this one:
