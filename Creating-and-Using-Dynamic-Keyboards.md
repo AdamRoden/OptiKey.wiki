@@ -1,38 +1,43 @@
 # Table of Contents
 
 * [About Dynamic Keyboards](#about-dynamic-keyboards)
-  * [Enabling custom keyboards at runtime](#enabling-custom-keyboards-at-runtime)
-  * [About BigHackerKeyboard and the purpose of this wiki page](#about-bighackerkeyboard-and-the-purpose-of-this-wiki-page)
-* [Writing your own Custom Keyboards](#writing-your-own-custom-keyboards)
+* [Enabling Dynamic Keyboards at runtime](#enabling-dynamic-keyboards-at-runtime)
+* [Writing your own Dynamic Keyboards](#writing-your-own-dynamic-keyboards)
   * [Skeleton of the XML Keyboard Files](#skeleton-of-the-xml-keyboard-files)
-  * [TextKeys](#textkeys)
-  * [ActionKeys](#actionkeys)
-  * [ChangeKeyboardKeys](#changekeyboardkeys)
-  * [Customising Key Styling](#customising-key-styling)
-  * [Customising Key Sizing](#customising-key-sizing)
+  * [Text Commands](#text-commands)
+  * [Action Commands](#action-commands)
+  * [ChangeKeyboard Commands](#changekeyboard-commands)
+  * [Wait Commands](#wait-commands)
+  * [Key Down/Toggle/Up Commands](#key-down-toggle-up-commands)
+  * [Loop Commands](#loop-commands)
+  * [Custom Key Styling](#custom-key-styling)
+  * [Custom Key Sizing](#custom-key-sizing)
   * [Key Text Fonts](#key-text-fonts)
 
 # About Dynamic Keyboards
 
-In addition to the many built-in keyboard layouts, Optikey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and support most, but not all, of the functionality available in the built-in keyboards.
+In addition to the many built-in keyboard layouts, OptiKey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and support most, but not all, of the functionality available in the built-in keyboards.
 
-The easiest way to get started is to modify one of the sample keyboard files found in your Optikey installation folder `Resources\DynamicKeyboards`. The full path may vary depending on your version of Windows and choices you made during installation, but will generally be something like `C:\Program Files (x86)\Optikey\Resources\DynamicKeyboards`. You can also view available keyboard files inside of the Optikey repository [here](https://github.com/Optikey/Optikey/tree/master/src/JuliusSweetland.Optikey/Resources/DynamicKeyboards). 
+The easiest way to get started is to modify one of the sample keyboard files found in your Optikey installation folder `Resources\DynamicKeyboards`. The full path may vary depending on your version of Windows and choices you made during installation, but will generally be something like `C:\Program Files (x86)\Optikey\Resources\DynamicKeyboards`. You can also view available keyboard files inside of the OptiKey repository [here](https://github.com/Optikey/Optikey/tree/master/src/JuliusSweetland.Optikey/Resources/DynamicKeyboards). 
 
-## Enabling custom keyboards at runtime
+## Enabling Dynamic Keyboards at runtime
 
-In order to enable this keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right clicking on the Optikey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these key startup keyboard settings in the console is shown below: 
+In order to enable a dynamic keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right clicking on the OptiKey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these startup keyboard settings in the console is shown below: 
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/ManagementConsoleDynamicKeyboards.png" />
 
 If you have followed these instructions and the keyboard is too large or too small for your screen, then you may need to adjust the *Height* value in the XML file (see section "Skeleton of the XML Keyboard Files" below). Since the meaning of *Height* varies depending on screen resolution, a value that works for one user may not work for another.
 
-We are now ready to write software and hack source code with Optikey! 
+We are now ready to write software and hack source code with OptiKey! 
 
-# Writing your own Custom Keyboards
+# Writing your own Dynamic Keyboard
 
 ## Skeleton of the XML Keyboard Files
 
-In this section we will explore the necessary components of the dynamic XML keyboard files so users can write and/or edit their own variations of the previous example. First, using the *Demo_Bottom* as our model, we have the following options in the preamble of the file:
+In this section we will explore the necessary components of the dynamic XML keyboard files so users can write and/or edit their own variations of the provided examples.
+
+###Keyboard Header
+First, using the *Demo_Bottom* as our model, we have the following options in the preamble of the file:
 ```
 <Keyboard>
     <Name>Demo_Bottom</Name>
@@ -68,83 +73,87 @@ In this section we will explore the necessary components of the dynamic XML keyb
    </Content>
 </Keyboard>
 ```
-*HideFromKeyboardMenu* controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
+*HideFromKeyboardMenu*: controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
 
-*PersistNewState* True, False - If true this keyboard's state, size, and position settings will be saved as the default values and be applied to built in keyboards. If not true this keyboard's settings will only persist until overwritten by another dynamic or built in keyboard.
+*PersistNewState*: True, False - If true this keyboard's state, size, and position settings will be saved as the default values and be applied to built in keyboards. If not true this keyboard's settings will only persist until overwritten by another dynamic or built in keyboard.
 
-*WindowState* Floating, Docked, Maximised - If not declared the previous value or saved default will be used
+*WindowState*: Floating, Docked, Maximised - If not declared the previous value or saved default will be used
 
-*DockSize* Full, Collapsed - If not declared the previous value or saved default will be used. If window is floating this will be ignored.
+*DockSize*: Full, Collapsed - If not declared the previous value or saved default will be used. If window is floating this will be ignored.
 
-*Position* TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight - If not declared the previous value or saved default will be used.
+*Position*: TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight - If not declared the previous value or saved default will be used.
 
-*Width* and *Height* -9999 to 9999 in pixels or include % to imply percent of screen. If negative then use the sum of the value and the screen's dimension - i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620)).
+*Width* and *Height*: -9999 to 9999 in pixels or include % to imply percent of screen. If negative then use the sum of the value and the screen's dimension - i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620)).
 
-*HorizontalOffset* and *VerticalOffset* -9999 to 9999 in pixels or include % to imply percent of screen. If negative then offset left or up  
-
-Note that the *Height* specifies the height of the keyboard as a function of your screen dimensions and resolution. Even when using an existing keyboard, you may need to adjust the *Height* value to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, *Height* may need to be manually adjusted.
-
-Next, we come to the content entries. There are four available content types: DynamicKey, Scratchpad, SuggestionRow, and SuggestionCol. The first type, DynamicKey, is host to a plethora of functionality to be explained in detail later, whereas the latter three are basic single purpose items. A Scratchpad is the visual display of whatever string of text has been typed, and can interact with other keys to be copied, spoken, or sent to a plugin. A suggestion row or column is a collection of word predictions.
-
-Content may have 0, 1 or many occurrences of each of the following elements:
-	DynamicKey
-	Scratchpad 
-	SuggestionCol
-	SuggestionRow
-			
-Content items may have the following optional attributes:
-	Row - if not declared it will be set by the positioning algorithm
-	Col - if not declared it will be set by the positioning algorithm
-	Width - if not declared it will default to 1
-	Height - if not declared it will default to 1
-	BackgroundColor - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
-	ForegroundColor
-	KeyDisabledBackground
-	KeyDownBackground
-	KeyDownOpacity - a numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
-	Opacity
-Example: 
+*HorizontalOffset* and *VerticalOffset*: -9999 to 9999 in pixels or include % to imply percent of screen. If negative then offset left or up  
 ```
+Note that the *Height* specifies the height of the keyboard as a function of your screen dimensions and resolution. Even when using an existing keyboard, you may need to adjust the *Height* value to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, *Height* may need to be manually adjusted.
+```
+
+###Keyboard Body
+*Content*: There are four available content types: *DynamicKey*, *Scratchpad*, *SuggestionRow*, and *SuggestionCol*. The first type, *DynamicKey*, is host to a plethora of functionality to be explained in detail later, whereas the latter three are basic single purpose items. A scratchpad is the visual display of whatever string of text has been typed, and can interact with other keys to be copied, spoken, or sent to a plugin. A suggestion row or column is a collection of word predictions. Content items may have the following optional attributes:
+```
+Row - if not declared it will be set by the positioning algorithm
+Col - if not declared it will be set by the positioning algorithm
+Width - if not declared it will default to 1
+Height - if not declared it will default to 1
+BackgroundColor - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
+ForegroundColor
+KeyDisabledBackground
+KeyDownBackground
+KeyDownOpacity - a numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
+Opacity
+
+Example: 
 <Scratchpad Row="0" Col="0" Width="8" Height="1" BackgroundColor="black" Opacity="1" KeyDownBackground="gray" KeyDownOpacity="1" />
 ```
 
-DynamicKey may have the following optional attributes:
-	AutoScaleToOneKeyWidth - only required to modify scaling behavior when key width is greater than 1. if not declared it will default to "true"
-	AutoScaleToOneKeyHeight - only required to modify scaling behavior when key height is greater than 1. if not declared it will default to "true"
-	SharedSizeGroup - only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically
-	UsePersianCompatibilityFont
-	UseUnicodeCompatibilityFont
-	UseUrduCompatibilityFont
-			
-DynamicKey may have 0 or 1 occurrence of the following visual elements:
-	Label - either set this, the Symbol, or both. This value become the text value on the created Key.
-	ShiftDownLabel - only required to display an alternate text value when the shift key is down.
-	Symbol - this is the image on the key
-			
-DynamicKey may have 0, 1 or many occurrences of the following command elements:
-	Action - an action key
-	ChangeKeyboard - a built in or dynamic keyboard
-	KeyDown - a character or action key to press and not release
-	KeyToggle - a character or action key change state
-	KeyUp - a character or action key to release
-	Loop - a wrapper used to enclose a set of commands which are to be performed repetitively
-	Text - a character or string of characters to type
-	Wait - time to wait in milliseconds before executing the next command
+Positioning Algorithm:
+	1. Position all content items that have both row and col defined 
+	2. Position all remaining items in listed order  
+	3. If an item has a row or column defined jump forward to that row or column and mark any/all skipped spaces as empty
 
-ChangeKeyboard command may have the following optional attribute:
-	BackReturnsHere - if "true" the back key on the destination keyboard will return here. default to "true" 
-			
-Loop command may have the following optional attribute:
-	Count - if a value greater than 0 is not declared the key will remain down and the commands will loop perpetually until the key is triggered to stop
-Loop command may have 0, 1 or many occurrences of the following command elements:
-	Action - 
-	ChangeKeyboard - 
-	KeyDown - 
-	KeyToggle - 
-	KeyUp - 
-	Loop - loops can be nested within other loops
-	Text - 
-	Wait - if a wait is not declared for the loop then a default delay will be applied to throttle the loop
+####*DynamicKey*
+*DynamicKey* may have the following optional attributes:
+```
+AutoScaleToOneKeyWidth - only required to modify scaling behavior when key width is greater than 1. if not declared it will default to "true"
+AutoScaleToOneKeyHeight - only required to modify scaling behavior when key height is greater than 1. if not declared it will default to "true"
+SharedSizeGroup - only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically
+UsePersianCompatibilityFont
+UseUnicodeCompatibilityFont
+UseUrduCompatibilityFont
+```
+*DynamicKey* may have 0 or 1 occurrence of the following visual elements:
+```
+Label - this value becomes the text value on the created Key.
+ShiftDownLabel - only required to display an alternate text value when the shift key is down
+Symbol - this is the image on the key
+```
+*DynamicKey* may have 0, 1 or many occurrences of the following command elements:
+```
+Action - an action key
+ChangeKeyboard - a built-in or dynamic keyboard
+KeyDown - a character or action key to press and not release
+KeyToggle - a character or action key change state
+KeyUp - a character or action key to release
+Loop - a wrapper used to enclose a set of commands which are to be performed repetitively
+Text - a character or string of characters to type
+Wait - time to wait in milliseconds before executing the next command
+```
+*ChangeKeyboard* commands may have the following optional attribute:
+```
+BackReturnsHere - if "true" the back key on the destination keyboard will return here. default to "true"
+```
+
+*Loop* commands may contain all the same command elements as a *DynamicKey*: 
+```
+Action, ChangeKeyboard, KeyDown, KeyToggle, KeyUp, Loop, Text and Wait
+```
+In addition to replicating the functionality of a *DynamicKey*, the following rules apply to *Loop* commands:
+```
+Count - if an attribute value greater than 0 is not declared the key will remain down and the commands will loop perpetually until the key is triggered to stop
+Wait - if the loop does not contain a wait element in its command list then a default delay will be applied to throttle the loop
+    ```
 Example:
 ```
 <Loop Count="0">
@@ -153,17 +162,11 @@ Example:
 </Loop>
 ```
 
-Positioning Algorithm:
-	1. Position all content items that have both row and col defined 
-	2. Position all remaining items in listed order  
-	3. If an item has a row or column defined jump forward to that row or column and mark any/all skipped spaces as empty
-
-
 ## Text Commands
 
 A *Text* command is a command that is associated with a text character or *string of text* which is generated when the Optikey application signals that the key has been pressed. Notice that the *Text* field, which signifies the text generated by Optikey on key press, can be a string or a special reserved HTML entity such as ``&gt;`` or ``&#xx;``where ``xx`` is the ascii code of the character. The *Label* contains the text to be displayed on the key. If different text should be displayed when the shift key is held down, then *ShiftDownLabel* should be specified as well.
 
-In place of a *Label*, you may instead specify a *Symbol* to be displayed on the key.  If both a *Symbol* and a *Label* are specified for the same key, then the default behavior is to display the symbol until the user looks at the key.  While the gaze remains on the key, the label will be displayed instead.  A list of keywords that can be used tospecify the *Symbol* icons are found in [this source file](https://github.com/Optikey/Optikey/blob/master/src/JuliusSweetland.Optikey.Core/Resources/Icons/KeySymbols.xaml). Common other icon keywords used in constructing the *BigHackerKeyboard* from above include: *TabIcon*, *EnterIcon*, *BackOneIcon*, *LeftArrowKeyIcon*, *RightArrowKeyIcon*, *DownArrowKeyIcon*, *UpArrowKeyIcon*, and *MenuIcon*, among others found in the default Optikey keyboards. 
+In place of a *Label*, you may instead specify a *Symbol* to be displayed on the key.  If both a *Symbol* and a *Label* are specified for the same key, then the default behavior is to display the symbol until the user looks at the key.  While the gaze remains on the key, the label will be displayed instead.  A list of keywords that can be used tospecify the *Symbol* icons are found in [this source file](https://github.com/Optikey/Optikey/blob/master/src/JuliusSweetland.Optikey.Core/Resources/Icons/KeySymbols.xaml). Common other icon keywords include: *TabIcon*, *EnterIcon*, *BackOneIcon*, *LeftArrowKeyIcon*, *RightArrowKeyIcon*, *DownArrowKeyIcon*, *UpArrowKeyIcon*, and *MenuIcon*, among others found in the default Optikey keyboards. 
 ```
 <DynamicKey Row="4" Col="0">
      <Text>a</Text>
@@ -229,7 +232,7 @@ These keys are navigational entries used within the Optikey layout to change bet
 The *BackReturnsHere* determines the behavior of the back button (when the destination keyboard contains a back key). If set to *True*, then pressing the back key on the destination keyboard will bring the user back to this keyboard. Otherwise, the current keyboard will be skipped, and the back button will return the user to the keyboard accessed before this one. The *False* option is useful when constructing multiple keyboards with large keys that are meant to function conceptually as a single keyboard. In this use case, arrows at the edges of the keyboard allow the user to "scroll" to the next block of keys.  This approach is used frequently in the [EyeMine](https://github.com/SpecialEffect/EyeMine) project.
 
 
-## Key Wait Commands
+## Wait Commands
 
 These key commands allow pauses between other commands to slow down execution and create custom timings.
 ```
@@ -261,7 +264,7 @@ These key commands are intended for special use cases where there may be a desir
 </DynamicKey>
 ```
 
-## Key Loop Commands
+## Loop Commands
 
 These key commands provide the ability to have OptiKey perform a set of commands for a defined count, or indefinitely until manually stopped by a secondary activation of the key. 
 
@@ -306,8 +309,9 @@ The first example is a simple three burst loop, and the second example shows loo
 
 ## Custom Key Styling
 
-In addition to the keyboard background and border colors, you may (optionally) also specify color and opacity for any Key in your xml keyboard. If specified this will override the base Optikey theme for that key only. For valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
-Custom values are allowed for: *BackgroundColor*, *ForegroundColor*, *KeyDisabledBackground*, *KeyDownBackground*, *KeyDownOpacity*, and *Opacity*
+In addition to the keyboard background and border colors, you may (optionally) also specify color and opacity for any Key in your xml keyboard. If specified this will override the base Optikey theme for that key only. Custom values are allowed for: *BackgroundColor*, *ForegroundColor*, *KeyDisabledBackground*, *KeyDownBackground*, *KeyDownOpacity*, and *Opacity*
+
+For valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
 
 ## Custom Key Sizing
 
