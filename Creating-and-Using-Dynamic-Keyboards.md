@@ -36,7 +36,7 @@ We are now ready to write software and hack source code with OptiKey!
 
 In this section we will explore the necessary components of the dynamic XML keyboard files so users can write and/or edit their own variations of the provided examples.
 
-###Keyboard Header
+### Keyboard Header
 First, using the *Demo_Bottom* as our model, we have the following options in the preamble of the file:
 ```
 <Keyboard>
@@ -73,95 +73,83 @@ First, using the *Demo_Bottom* as our model, we have the following options in th
    </Content>
 </Keyboard>
 ```
-*HideFromKeyboardMenu*: controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
+* *HideFromKeyboardMenu*: controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
+* *PersistNewState*: True, False - If true this keyboard's state, size, and position settings will be saved as the default values and be applied to built in keyboards. If not true this keyboard's settings will only persist until overwritten by another dynamic or built in keyboard.
+* *WindowState*: Floating, Docked, Maximised - If not declared the previous value or saved default will be used
+* *DockSize*: Full, Collapsed - If not declared the previous value or saved default will be used. If window is floating this will be ignored.
+* *Position*: TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight - If not declared the previous value or saved default will be used.
+* *Width* and *Height*: -9999 to 9999 in pixels or include % to imply percent of screen. If negative then use the sum of the value and the screen's dimension - i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620)).
+* *HorizontalOffset* and *VerticalOffset*: -9999 to 9999 in pixels or include % to imply percent of screen. If negative then offset left or up  
 
-*PersistNewState*: True, False - If true this keyboard's state, size, and position settings will be saved as the default values and be applied to built in keyboards. If not true this keyboard's settings will only persist until overwritten by another dynamic or built in keyboard.
+> Note that the *Height* specifies the height of the keyboard as a function of your screen dimensions and resolution. Even when using an existing keyboard, you may need to adjust the *Height* value to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, *Height* may need to be manually adjusted.
 
-*WindowState*: Floating, Docked, Maximised - If not declared the previous value or saved default will be used
+### Keyboard Body
+*Content*: 
 
-*DockSize*: Full, Collapsed - If not declared the previous value or saved default will be used. If window is floating this will be ignored.
-
-*Position*: TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight - If not declared the previous value or saved default will be used.
-
-*Width* and *Height*: -9999 to 9999 in pixels or include % to imply percent of screen. If negative then use the sum of the value and the screen's dimension - i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620)).
-
-*HorizontalOffset* and *VerticalOffset*: -9999 to 9999 in pixels or include % to imply percent of screen. If negative then offset left or up  
-```
-Note that the *Height* specifies the height of the keyboard as a function of your screen dimensions and resolution. Even when using an existing keyboard, you may need to adjust the *Height* value to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, *Height* may need to be manually adjusted.
-```
-
-###Keyboard Body
-*Content*: There are four available content types: *DynamicKey*, *Scratchpad*, *SuggestionRow*, and *SuggestionCol*. The first type, *DynamicKey*, is host to a plethora of functionality to be explained in detail later, whereas the latter three are basic single purpose items. A scratchpad is the visual display of whatever string of text has been typed, and can interact with other keys to be copied, spoken, or sent to a plugin. A suggestion row or column is a collection of word predictions. Content items may have the following optional attributes:
-```
-Row - if not declared it will be set by the positioning algorithm
-Col - if not declared it will be set by the positioning algorithm
-Width - if not declared it will default to 1
-Height - if not declared it will default to 1
-BackgroundColor - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
-ForegroundColor
-KeyDisabledBackground
-KeyDownBackground
-KeyDownOpacity - a numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
-Opacity
+There are four available content types: *DynamicKey*, *Scratchpad*, *SuggestionRow*, and *SuggestionCol*. The first type, *DynamicKey*, is host to a plethora of functionality to be explained in detail later, whereas the latter three are basic single purpose items. A scratchpad is the visual display of whatever string of text has been typed, and can interact with other keys to be copied, spoken, or sent to a plugin. A suggestion row or column is a collection of word predictions. Content items may have the following optional attributes:
+* Row - if not declared it will be set by the positioning algorithm
+* Col - if not declared it will be set by the positioning algorithm
+* Width - if not declared it will default to 1
+* Height - if not declared it will default to 1
+* BackgroundColor - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
+* ForegroundColor
+* KeyDisabledBackground
+* KeyDownBackground
+* KeyDownOpacity - a numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
+* Opacity
 
 Example: 
+```
 <Scratchpad Row="0" Col="0" Width="8" Height="1" BackgroundColor="black" Opacity="1" KeyDownBackground="gray" KeyDownOpacity="1" />
 ```
 
 Positioning Algorithm:
-	1. Position all content items that have both row and col defined 
-	2. Position all remaining items in listed order  
-	3. If an item has a row or column defined jump forward to that row or column and mark any/all skipped spaces as empty
+1. Position all content items that have both row and col defined 
+2. Position all remaining items in listed order  
+3. If an item has a row or column defined jump forward to that row or column and mark any/all skipped spaces as empty
 
-####*DynamicKey*
+### *DynamicKey*
 *DynamicKey* may have the following optional attributes:
-```
-AutoScaleToOneKeyWidth - only required to modify scaling behavior when key width is greater than 1. if not declared it will default to "true"
-AutoScaleToOneKeyHeight - only required to modify scaling behavior when key height is greater than 1. if not declared it will default to "true"
-SharedSizeGroup - only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically
-UsePersianCompatibilityFont
-UseUnicodeCompatibilityFont
-UseUrduCompatibilityFont
-```
-*DynamicKey* may have 0 or 1 occurrence of the following visual elements:
-```
-Label - this value becomes the text value on the created Key.
-ShiftDownLabel - only required to display an alternate text value when the shift key is down
-Symbol - this is the image on the key
-```
-*DynamicKey* may have 0, 1 or many occurrences of the following command elements:
-```
-Action - an action key
-ChangeKeyboard - a built-in or dynamic keyboard
-KeyDown - a character or action key to press and not release
-KeyToggle - a character or action key change state
-KeyUp - a character or action key to release
-Loop - a wrapper used to enclose a set of commands which are to be performed repetitively
-Text - a character or string of characters to type
-Wait - time to wait in milliseconds before executing the next command
-```
-*ChangeKeyboard* commands may have the following optional attribute:
-```
-BackReturnsHere - if "true" the back key on the destination keyboard will return here. default to "true"
-```
+* AutoScaleToOneKeyWidth - only required to modify scaling behavior when key width is greater than 1. if not declared it will default to "true"
+* AutoScaleToOneKeyHeight - only required to modify scaling behavior when key height is greater than 1. if not declared it will default to "true"
+* SharedSizeGroup - only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically
+* UsePersianCompatibilityFont
+* UseUnicodeCompatibilityFont
+* UseUrduCompatibilityFont
 
-*Loop* commands may contain all the same command elements as a *DynamicKey*: 
-```
-Action, ChangeKeyboard, KeyDown, KeyToggle, KeyUp, Loop, Text and Wait
-```
-In addition to replicating the functionality of a *DynamicKey*, the following rules apply to *Loop* commands:
-```
-Count - if an attribute value greater than 0 is not declared the key will remain down and the commands will loop perpetually until the key is triggered to stop
-Wait - if the loop does not contain a wait element in its command list then a default delay will be applied to throttle the loop
-    ```
+*DynamicKey* may have 0 or 1 occurrence of the following visual elements:
+* Label - this value becomes the text value on the created Key.
+* ShiftDownLabel - only required to display an alternate text value when the shift key is down
+* Symbol - this is the image on the key
+
+*DynamicKey* may have 0, 1 or many occurrences of the following command elements:
+* Action - an action key
+* ChangeKeyboard - a built-in or dynamic keyboard
+* KeyDown - a character or action key to press and not release
+* KeyToggle - a character or action key change state
+* KeyUp - a character or action key to release
+* Loop - a wrapper used to enclose a set of commands which are to be performed repetitively
+* Text - a character or string of characters to type
+* Wait - time to wait in milliseconds before executing the next command
+
+*ChangeKeyboard* commands may have the following optional attribute:
+* BackReturnsHere - if "true" the back key on the destination keyboard will return here. default to "true"
+
+*Loop* commands replicate *DynamicKey* functionality and may contain all the same command elements: _Action, ChangeKeyboard, KeyDown, KeyToggle, KeyUp, Loop, Text_ and _Wait_. In addition, the following rules apply to *Loop* commands:
+* Count - if an attribute value greater than 0 is not declared the key will remain down and the commands will loop perpetually until the key is triggered to stop
+* Wait - if the loop does not contain a wait element in its command list then a default delay will be applied to throttle the loop
+
 Example:
 ```
-<Loop Count="0">
-	<KeyToggle>x</KeyToggle>
-	<Wait>500</Wait>
-</Loop>
+<DynamicKey>
+	<Label>Space Loop</Label>
+	<Symbol>SpaceIcon</Symbol>
+	<Loop Count="0">
+		<Text>&#32;</Text>
+		<Wait>500</Wait>
+	</Loop>
+</DynamicKey>	
 ```
-
 ## Text Commands
 
 A *Text* command is a command that is associated with a text character or *string of text* which is generated when the Optikey application signals that the key has been pressed. Notice that the *Text* field, which signifies the text generated by Optikey on key press, can be a string or a special reserved HTML entity such as ``&gt;`` or ``&#xx;``where ``xx`` is the ascii code of the character. The *Label* contains the text to be displayed on the key. If different text should be displayed when the shift key is held down, then *ShiftDownLabel* should be specified as well.
