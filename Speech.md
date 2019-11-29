@@ -20,6 +20,14 @@ There is a free male English voice "Rich" which has been very kindly donated by 
 
 ---
 
+**Why are some Windows 10 languages not available in Optikey?**
+
+Have you installed a Windows 10 voice package that isn't appearing as an option in Optikey?
+
+Some languages (sometimes labelled as "portable languages") are not automatically made available by Windows for 3rd party applications like Optikey to use. There is a way around this though - follow this guide: https://www.ghacks.net/2018/08/11/unlock-all-windows-10-tts-voices-system-wide-to-get-more-of-them/
+
+---
+
 **Specific instructions for difficult to find languages:**
 
 *Slovak, Czeck and German*
@@ -76,7 +84,3 @@ N.B. some users have reported problems where Optikey cannot automatically start/
 MBROLA voices can be used via eSpeak by following these instructions: http://espeak.sourceforge.net/mbrola.html. The language code to specify during the eSpeak installation will be "mb-" followed by one of the country codes listed here: http://www.tcts.fpms.ac.be/synthesis/mbrola/mbrcopybin.html. The installed MBROLA voice should be available in Optikey's Management Console immediately after installation.
 
 ---
-
-**Why are some Windows 10 languages not available in Optikey?**
-
-Some languages (sometimes labelled as "portable languages") are not automatically made available by Windows for 3rd party applications like Optikey to use. There is a way around this though - follow this guide: https://www.ghacks.net/2018/08/11/unlock-all-windows-10-tts-voices-system-wide-to-get-more-of-them/
