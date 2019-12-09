@@ -11,6 +11,6 @@ During the install you will be asked which eye tracker (or mouse) you wish to us
 
 **Optikey, including the older v2 and four new v3 applications, remains free. Forever.**
 
-_If you require an older (pre v3.0.0) release of OptiKey, they are all still available from here: [Releases](https://github.com/OptiKey/OptiKey/releases)_
+If you require an older (pre v3.0.0) release of OptiKey, they are all still available from here: [Releases](https://github.com/OptiKey/OptiKey/releases)
 
-_Any questions or problems? Email [help@optikey.org](mailto:help@optikey.org)_
+Any questions or problems? Email [help@optikey.org](mailto:help@optikey.org)
