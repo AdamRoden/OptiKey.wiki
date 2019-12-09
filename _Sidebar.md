@@ -1,6 +1,6 @@
 **[HOME](https://github.com/Optikey/Optikey/wiki)**
 
-**[DOWNLOAD ⇩](https://github.com/OptiKey/OptiKey/releases/download/v2.32.0_v4/OptiKeySetup-2.32.0.exe)**
+**[DOWNLOAD ⇩](https://github.com/OptiKey/OptiKey/wiki/OptiKey-is-now-4-separate-applications!)**
 
 **[GET STARTED](https://github.com/Optikey/Optikey/wiki/Get-Started)**
 
