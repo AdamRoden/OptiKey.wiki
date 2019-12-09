@@ -5,7 +5,7 @@ As of version 3.0.0, OptiKey has a [new website](http://www.optikey.org) and a n
 * [Symbols](http://optikey.org/applications/optikey-symbol) - Full screen communication app - select symbols and speak out loud
 * [Mouse](http://optikey.org/applications/optikey-mouse) - Mouse control app - fully simulates a physical mouse
 
-YOU CAN DOWNLOAD ANY (OR ALL) OF THESE VERSIONS FROM THE DOWNLOAD SECTION OF THE [NEW WEBSITE](HTTP://WWW.OPTIKEY.ORG).
+**You can download any (or all) of these versions from the Download section of the [new website](http://www.optikey.org)**
 
 During the install you will be asked which eye tracker (or mouse) you wish to use, and which language you require. If you customised the settings of your previous version of Optikey, then the first time you run the new application(s) you will need to apply these settings changes again. The old version (v2) of Optikey will also be installed on your computer, so once you are happy with your new (v3) Optikey application(s) then you can uninstall the old version of OptiKey.
 
