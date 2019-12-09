@@ -1,4 +1,4 @@
-As of version 3.0.0, OptiKey has a new website ([www.optikey.org](www.optikey.org)) and a new look! In an effort to reduce the amount of customisation you need to do in order to meet your individual requirements, there are now four new separate OptiKey applications!
+As of version 3.0.0, OptiKey has a new website ([Test](www.optikey.org)) and a new look! In an effort to reduce the amount of customisation you need to do in order to meet your individual requirements, there are now four new separate OptiKey applications!
 
 * Pro - This is a continuation of Optikey version 2 and includes everything: full computer control and communication tools
 * Chat - Full screen communication app - type and speak out loud
