@@ -18,7 +18,7 @@
 
 In addition to the many built-in keyboard layouts, OptiKey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and support most, but not all, of the functionality available in the built-in keyboards.
 
-The easiest way to get started is to modify one of the sample keyboard files found in your Optikey installation folder `Resources\DynamicKeyboards`. The full path may vary depending on your version of Windows and choices you made during installation, but will generally be something like `C:\Program Files (x86)\Optikey\Resources\DynamicKeyboards`. You can also view available keyboard files inside of the OptiKey repository [here](https://github.com/Optikey/Optikey/tree/master/src/JuliusSweetland.Optikey/Resources/DynamicKeyboards). 
+The easiest way to get started is to modify one of the sample keyboard files found in your Optikey installation folder `Resources\DynamicKeyboards`. The full path may vary depending on your version of Windows and choices you made during installation, but will generally be something like `C:\Program Files (x86)\Optikey\Resources\DynamicKeyboards`. You can also view available keyboard files inside of the OptiKey repository: [Dynamic Keyboards on github](https://github.com/OptiKey/OptiKey/tree/master/src/JuliusSweetland.OptiKey.Core/Resources/DynamicKeyboards). 
 
 ## Enabling Dynamic Keyboards at runtime
 
