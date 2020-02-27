@@ -32,8 +32,13 @@ We are now ready to write software and hack source code with OptiKey!
 
 # Writing your own Dynamic Keyboard
 
-**A new tool is available which allows you to visually design a dynamic keyboard: https://hizoul.github.io/optikey-boardlayout/**
+
+**A new tool is available which allows you to visually design a dynamic keyboard!**
+
+[Click here to launch the dynamic keyboard design tool in your web browser!](https://hizoul.github.io/optikey-boardlayout/)
+
 Please note that this is currently under development and may not reflect the complete set of features available in Optikey's dynamic keyboards.
+
 
 ## Skeleton of the XML Keyboard Files
 
