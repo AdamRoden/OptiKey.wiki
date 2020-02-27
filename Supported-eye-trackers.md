@@ -1,6 +1,6 @@
 Optikey supports the following eye trackers...
 
-**Low cost:**
+**Low cost eye trackers:**
 
 * [**Tobii Eye Tracker 4C ¹**](https://tobiigaming.com/eye-tracker-4c/) - listed price (as at 17-Nov-2016) **€159**
 * [**Tobii EyeX ¹**](http://tobiigaming.com/product/tobii-eyex/) - listed price (as at 17-Nov-2016) **€109**
@@ -18,7 +18,9 @@ Optikey supports the following eye trackers...
 ⁴ The myGaze Client application must be running for Optikey to be able to use these trackers. This is NOT required for The Grid and other software. If you do not have this application please email me and I can share the installer with you (it is too large to host on GitHub).
 
 
-**Others:**
+***
+
+**Other eye trackers:**
 
 * [Alienware 17](http://www.tobii.com/group/news-media/press-releases/2016/9/alienware-creates-worlds-first-intelligent-notebook-with-tobii-eye-tracking/) - Includes an EyeX compatible eye tracker
 * [Tobii PCEyeMini](https://www.tobiidynavox.co.uk/devices/Eye-Gaze-Devices/PCEye-Mini-with-Windows-Control/) - listed price (as at 12-Sep-2016) £2,168.75
@@ -33,6 +35,9 @@ Optikey supports the following eye trackers...
 * [ITU GazeTracker](http://nuigroup.com/forums/viewthread/5022/) - cost varies as this is a DIY project
 
 
+***
+
+
 **Other input methods:**
 
 Optikey is designed to be used with an eye tracker, but you do not need one. 
@@ -43,7 +48,9 @@ You can also control Optikey with a standard mouse, or [use a webcam](https://gi
 
 Adding full support for new eye trackers may be possible - if you have an unsupported tracker then get in touch and I will see what I can do: [help@optikey.org](mailto:help@optikey.org)
 
----
+
+***
+
 
 **Videos:**
 
