@@ -4,9 +4,18 @@ Optikey supports the following eye trackers...
 
 * [**Tobii Eye Tracker 4C ¹**](https://tobiigaming.com/eye-tracker-4c/) - listed price (as at 17-Nov-2016) **€159**
 * [**Tobii EyeX ¹**](http://tobiigaming.com/product/tobii-eyex/) - listed price (as at 17-Nov-2016) **€109**
+* [**Steelseries Sentry Eye Tracker (actually a re-branded Tobii EyeX) ¹**](https://steelseries.com/gaming-controllers/sentry-gaming-eye-tracker) - listed price (as at 17-Nov-2016) **$139.99**
 * [**Irisbond Duo**](https://www.irisbond.com/products/irisbond-duo-2) - listed price (as at 17-Dec-2018) **€1590**
-* [**Steelseries Sentry Eye Tracker (this is actually a re-branded Tobii EyeX) ¹**](https://steelseries.com/gaming-controllers/sentry-gaming-eye-tracker) - listed price (as at 17-Nov-2016) **$139.99**
-* [**myGaze**](http://www.mygaze.com/products/mygaze-n/) - listed price (as at 03-Nov-2016) **€499/$499** Older and newer versions both supported.
+* [**myGaze ⁴**](http://www.mygaze.com/products/mygaze-n/) - listed price (as at 03-Nov-2016) **€499/$499** Older and newer versions both supported.
+
+
+¹ All Tobii eye trackers must be used with the Tobii Eye Tracking Core Software (previously the Tobii EyeX Engine) available for download [here](https://tobiigaming.com/getstarted/)
+
+² The PCEye Go must have firmware version 1.1.5 or later - see [Using the PCEye-Go-tracker](https://github.com/JuliusSweetland/OptiKey/wiki/Using-the-Tobii-PCEye-Go-tracker)
+
+³ The EyeTech TM5 is not currently supported, but instead it can be used to control the cursor position which can in turn can control Optikey, as shown in this video: https://www.youtube.com/watch?v=1M7FVBuMcec
+
+⁴ The myGaze Client application must be running for Optikey to be able to use these trackers. This is NOT required for The Grid and other software. If you do not have this application please email me and I can share the installer with you (it is too large to host on GitHub).
 
 
 **Others:**
@@ -22,12 +31,6 @@ Optikey supports the following eye trackers...
 * [EyeTech TM5 mini eye tracker ³](http://www.eyetechds.com/tm5-mini-assistive-tech.html) - listed price £3,600+ on reseller sites
 * [TheEyeTribe](https://theeyetribe.com/order/) - listed price (as at 15-Jul-2015) $99
 * [ITU GazeTracker](http://nuigroup.com/forums/viewthread/5022/) - cost varies as this is a DIY project
-
-¹ All Tobii eye trackers must be used with the Tobii Eye Tracking Core Software (previously the Tobii EyeX Engine) available for download [here](https://tobiigaming.com/getstarted/)
-
-² The PCEye Go must have firmware version 1.1.5 or later - see [Using the PCEye-Go-tracker](https://github.com/JuliusSweetland/OptiKey/wiki/Using-the-Tobii-PCEye-Go-tracker)
-
-³ The EyeTech TM5 is not currently supported, but instead it can be used to control the cursor position which can in turn can control Optikey, as shown in this video: https://www.youtube.com/watch?v=1M7FVBuMcec
 
 
 **Other input methods:**
