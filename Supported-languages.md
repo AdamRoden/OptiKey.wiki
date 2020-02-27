@@ -1,4 +1,4 @@
-Optikey currently includes support for the following languages:
+Optikey currently supports the following languages:
 
 * Catalan
 * Croatian
@@ -30,7 +30,12 @@ Optikey currently includes support for the following languages:
 
 Work is ongoing to translate and localise Optikey into as many languages as possible. If you would like to help please head over to the [localisation thread](https://github.com/JuliusSweetland/OptiKey/issues/148) and join us.
 
-**Please note:** Translated symbols (CommuniKate boards) are not available for all languages yet. Currently available are: 
+
+***
+
+
+Translated symbols (CommuniKate boards) are available for the following languages: 
+
 * [English](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_en-GB.obz)
 * [Russian](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_ru-RU.obz)
 * [Serbian (Cyrillic)](https://github.com/OptiKey/OptiKey/blob/gh-pages/Symbols/pageset_sr-Cyrl-RS.obz)
