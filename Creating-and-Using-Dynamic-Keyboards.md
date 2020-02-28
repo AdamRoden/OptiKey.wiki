@@ -106,17 +106,22 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     *  *CompletionTime* - milliseconds from the start of the progress animation to the key being triggered
     *  *RepeatDelay* - milleseconds between the initial keystroke and a second consecutive keystroke of the same key
     *  *RepeatRate* - milliseconds between additional consecutive keystrokes of the same key
+    Example: 
+```
+<KeyGroup Name="FastKeys" LockOnTime="100" CompletionTime="300" RepeatDelay="500" RepeatRate="200" />
+___ . ^ . . X . . . . X . X . X . X . X
+```
 
 
 ### Keyboard Body
 *Content*: 
 
 There are four available content types: *DynamicKey*, *Scratchpad*, *SuggestionRow*, and *SuggestionCol*. The first type, *DynamicKey*, is host to a plethora of functionality to be explained in detail later, whereas the latter three are basic single purpose items. A scratchpad is the visual display of whatever string of text has been typed, and can interact with other keys to be copied, spoken, or sent to a plugin. A suggestion row or column is a collection of word predictions. Content items may have the following optional attributes:
-* Row* - if not declared it will be set by the positioning algorithm
-* Col* - if not declared it will be set by the positioning algorithm
-* Width* - if not declared it will default to 1
-* Height* - if not declared it will default to 1
-* Any of the attributes of a KeyGroup may be decared here, but not all are actually applied. If declared here they will act as override values for this item. 
+* *Row* - if not declared it will be set by the positioning algorithm
+* *Col* - if not declared it will be set by the positioning algorithm
+* *Width* - if not declared it will default to 1
+* *Height* - if not declared it will default to 1
+* Any of the attributes of a *KeyGroup* may be decared here, but not all are actually applied. If declared here they will act as override values for this item. 
 
 Example: 
 ```
@@ -134,7 +139,7 @@ Positioning Algorithm:
 * *Col* - if not declared it will be set by the positioning algorithm
 * *Width* - if not declared it will default to 1
 * *Height* - if not declared it will default to 1
-* Any of the attributes of a KeyGroup may be decared here and will act as override values for this key. 
+* Any of the attributes of a *KeyGroup* may be decared here and will act as override values for this key. 
 
 *DynamicKey* may have 0 or 1 occurrence of the following visual elements:
 * *Label* - this value becomes the text value on the created Key.
@@ -143,8 +148,8 @@ Positioning Algorithm:
 
 *DynamicKey* may have 0, 1 or many occurrences of the KeyGroup element:
 * *KeyGroup* - in a DynamicKey this element serves two independent purposes: first, it allows key attributes to be specified and shared, and second, it allows keys to be referenced by KeyUp actions. 
-    *   When declared in the heading it will contribute to the appearance and behavior attributes of keys.
-    *   When only found within individual key definitions it will only serve as a token to identify the key, or keys when used by more than one.
+    *   When declared in the heading the attributes affect the appearance and behavior of keys.
+    *   When only found within individual key definitions it only serves as a token to identify the key, or keys when used by more than one.
 
 *DynamicKey* may have 0, 1 or many occurrences of the following command elements:
 * *Action* - an action key
