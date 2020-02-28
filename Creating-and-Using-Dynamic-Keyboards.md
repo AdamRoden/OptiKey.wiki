@@ -82,9 +82,9 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
 * *Position* - (TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight) if not declared the previous value or saved default will be used
 * *Width and Height* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. if negative then use the sum of the value and the screen's dimension
 	i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620))
-    > Note that the dimensions are specified as a function of your screen size and resolution. Even when using an existing keyboard, you may need to adjust the *Width*, *Height* and *offset* values to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, the values omay need to be manually adjusted.
+      > Note that the dimensions are specified as a function of your screen size and resolution. Even when using an existing keyboard, you may need to adjust the *Width*, *Height* and *offset* values to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, the values omay need to be manually adjusted.
 * *Horizontal and Vertical Offset* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. if negative then offset left or up
-* *BackgroundColor* - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
+* *BackgroundColor* and *BorderColor* - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
 * *KeyGroup* - a collection attributes that can contribute to the appearance and behavior of keys. Keys are not limited to any one group, rather they can belong to any combination of groups. KeyGroup may have the following optional attributes:
     *  *BackgroundColor*
     *  *KeyDisabledBackground*
