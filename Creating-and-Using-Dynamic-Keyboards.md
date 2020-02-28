@@ -85,36 +85,36 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     > Note that the dimensions are specified as a function of your screen size and resolution. Even when using an existing keyboard, you may need to adjust the *Width*, *Height* and *offset* values to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, the values omay need to be manually adjusted.
 * *Horizontal and Vertical Offset* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. if negative then offset left or up
 * *BackgroundColor* - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
-* *KeyGroup* - a collection attributes that can contribute to the appearance and behavior of keys. Keys are not limited to any one KeyGroup as they can belong to any combination of groups. KeyGroup may have the following optional attributes:
-    *  BackgroundColor
-    *  KeyDisabledBackground
-    *  KeyDownBackground
-    *  ForegroundColor
-    *  KeyDisabledForeground
-    *  KeyDownForeground
-    *  Opacity - a numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
-    *  KeyDisabledOpacity
-    *  KeyDownOpacity
-    *  AutoScaleToOneKeyWidth - only required to modify scaling behavior when key width is greater than 1. if not declared it will default to "true"
-    *  AutoScaleToOneKeyHeight - only required to modify scaling behavior when key height is greater than 1. if not declared it will default to "true"
-    *  SharedSizeGroup - only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically
-    *  UsePersianCompatibilityFont
-    *  UseUnicodeCompatibilityFont
-    *  UseUrduCompatibilityFont
-    *  LockOnTime - milliseconds from when gaze is detected on key to the start of the progress animation
-    *  CompletionTime - milliseconds from the start of the progress animation to the key being triggered
-    *  RepeatDelay - milleseconds between the initial keystroke and a second consecutive keystroke of the same key
-    *  RepeatRate - milliseconds between additional consecutive keystrokes of the same key
+* *KeyGroup* - a collection attributes that can contribute to the appearance and behavior of keys. Keys are not limited to any one group, rather they can belong to any combination of groups. KeyGroup may have the following optional attributes:
+    *  *BackgroundColor*
+    *  *KeyDisabledBackground*
+    *  *KeyDownBackground*
+    *  *ForegroundColor*
+    *  *KeyDisabledForeground*
+    *  *KeyDownForeground*
+    *  *Opacity* - a numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
+    *  *KeyDisabledOpacity*
+    *  *KeyDownOpacity*
+    *  *AutoScaleToOneKeyWidth* - only required to modify scaling behavior when key width is greater than 1. if not declared it will default to "true"
+    *  *AutoScaleToOneKeyHeight* - only required to modify scaling behavior when key height is greater than 1. if not declared it will default to "true"
+    *  *SharedSizeGroup* - only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically*
+    *  *UsePersianCompatibilityFont*
+    *  *UseUnicodeCompatibilityFont*
+    *  *UseUrduCompatibilityFont*
+    *  *LockOnTime* - milliseconds from when gaze is detected on key to the start of the progress animation
+    *  *CompletionTime* - milliseconds from the start of the progress animation to the key being triggered
+    *  *RepeatDelay* - milleseconds between the initial keystroke and a second consecutive keystroke of the same key
+    *  *RepeatRate* - milliseconds between additional consecutive keystrokes of the same key
 
 
 ### Keyboard Body
 *Content*: 
 
 There are four available content types: *DynamicKey*, *Scratchpad*, *SuggestionRow*, and *SuggestionCol*. The first type, *DynamicKey*, is host to a plethora of functionality to be explained in detail later, whereas the latter three are basic single purpose items. A scratchpad is the visual display of whatever string of text has been typed, and can interact with other keys to be copied, spoken, or sent to a plugin. A suggestion row or column is a collection of word predictions. Content items may have the following optional attributes:
-* Row - if not declared it will be set by the positioning algorithm
-* Col - if not declared it will be set by the positioning algorithm
-* Width - if not declared it will default to 1
-* Height - if not declared it will default to 1
+* Row* - if not declared it will be set by the positioning algorithm
+* Col* - if not declared it will be set by the positioning algorithm
+* Width* - if not declared it will default to 1
+* Height* - if not declared it will default to 1
 * Any of the attributes of a KeyGroup may be decared here, but not all are actually applied. If declared here they will act as override values for this item. 
 
 Example: 
@@ -129,38 +129,38 @@ Positioning Algorithm:
 
 ### *DynamicKey*
 *DynamicKey* may have any of  the following optional attributes:
-* Row - if not declared it will be set by the positioning algorithm
-* Col - if not declared it will be set by the positioning algorithm
-* Width - if not declared it will default to 1
-* Height - if not declared it will default to 1
+* *Row* - if not declared it will be set by the positioning algorithm
+* *Col* - if not declared it will be set by the positioning algorithm
+* *Width* - if not declared it will default to 1
+* *Height* - if not declared it will default to 1
 * Any of the attributes of a KeyGroup may be decared here and will act as override values for this key. 
 
 *DynamicKey* may have 0 or 1 occurrence of the following visual elements:
-* Label - this value becomes the text value on the created Key.
-* ShiftDownLabel - only required to display an alternate text value when the shift key is down
-* Symbol - this is the image on the key
+* *Label* - this value becomes the text value on the created Key.
+* *ShiftDownLabel* - only required to display an alternate text value when the shift key is down
+* *Symbol* - this is the image on the key
 
 *DynamicKey* may have 0, 1 or many occurrences of the KeyGroup element:
-* KeyGroup - in a DynamicKey this element serves two independent purposes: first, it allows key attributes to be specified and shared, and second, it allows keys to be referenced by KeyUp actions. 
-    *   A KeyGroup declared in the heading will contribute to the appearance and behavior attributes of keys.
-    *   A KeyGroup that is only found within individual key definitions will only serve as a token to identify the key, or keys when used by more than one.
+* *KeyGroup* - in a DynamicKey this element serves two independent purposes: first, it allows key attributes to be specified and shared, and second, it allows keys to be referenced by KeyUp actions. 
+    *   When declared in the heading it will contribute to the appearance and behavior attributes of keys.
+    *   When only found within individual key definitions it will only serve as a token to identify the key, or keys when used by more than one.
 
 *DynamicKey* may have 0, 1 or many occurrences of the following command elements:
-* Action - an action key
-* ChangeKeyboard - a built-in or dynamic keyboard
-* KeyDown - a character or action key to press and not release
-* KeyToggle - a character or action key change state
-* KeyUp - a character, action key, or KeyGroup to release. Any down keys having a matching KeyGroup will be released
-* Loop - a wrapper used to enclose a set of commands which are to be performed repetitively
-* Text - a character or string of characters to type
-* Wait - time to wait in milliseconds before executing the next command
+* *Action* - an action key
+* *ChangeKeyboard* - a built-in or dynamic keyboard
+* *KeyDown* - a character or action key to press and not release
+* *KeyToggle* - a character or action key change state
+* *KeyUp* - a character, action key, or KeyGroup to release. Any down keys having a matching KeyGroup will be released
+* *Loop* - a wrapper used to enclose a set of commands which are to be performed repetitively
+* *Text* - a character or string of characters to type
+* *Wait* - time to wait in milliseconds before executing the next command
 
 *ChangeKeyboard* commands may have the following optional attribute:
-* BackReturnsHere - if "true" the back key on the destination keyboard will return here. default to "true"
+* BackReturnsHere* - if "true" the back key on the destination keyboard will return here. default to "true"
 
 *Loop* commands replicate *DynamicKey* functionality and may contain all the same command elements: _Action, ChangeKeyboard, KeyDown, KeyToggle, KeyUp, Loop, Text_ and _Wait_. In addition, the following rules apply to *Loop* commands:
-* Count - the number of executions with 1 being the default and 0 acting as as signal to lock down the key and loop perpetually until the key is triggerred to release
-* Wait - if a wait is not declared somewhere within the loop then a default delay will be applied to throttle the loop
+* *Count* - the number of executions with 1 being the default and 0 acting as as signal to lock down the key and loop perpetually until the key is triggerred to release
+* *Wait* - if a wait is not declared somewhere within the loop then a default delay will be applied to throttle the loop
 
 Example:
 ```
