@@ -50,32 +50,32 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
 <Keyboard>
     <Name>Demo_Keyboard</Name>
     <HideFromKeyboardMenu>False</HideFromKeyboardMenu>
-	<PersistNewState></PersistNewState>  
-	<WindowState>Floating</WindowState>
-	<DockSize>Full</DockSize>
-	<Position>BottomLeft</Position> 
-	<Width>90%</Width>
-	<Height>40%</Height>  
-	<HorizontalOffset></HorizontalOffset>
-	<VerticalOffset>-80</VerticalOffset>
-	<BackgroundColor>Transparent</BackgroundColor>
-	<BorderColor>Transparent</BorderColor>
+    <PersistNewState></PersistNewState>  
+    <WindowState>Floating</WindowState>
+    <DockSize>Full</DockSize>
+    <Position>BottomLeft</Position> 
+    <Width>90%</Width>
+    <Height>40%</Height>  
+    <HorizontalOffset></HorizontalOffset>
+    <VerticalOffset>-80</VerticalOffset>
+    <BackgroundColor>Transparent</BackgroundColor>
+    <BorderColor>Transparent</BorderColor>
     <BorderThickness>1,1,1,1</BorderThickness>
     <SymbolMargin>4</SymbolMargin>
     <Grid>
         <Rows>6</Rows>
         <Cols>12</Cols>
     </Grid>
-	<KeyGroup Name="DefaultGroup" LockOnTime="100" CompletionTime="900" RepeatRate="300" KeyDisabledOpacity=".5" />
-	<KeyGroup Name="SlowKeys" LockOnTime="100" CompletionTime="1500" RepeatRate="750" KeyDisabledOpacity=".5" />
-	<KeyGroup Name="FastKeys" LockOnTime="100" CompletionTime="400" RepeatDelay="800" RepeatRate="200" KeyDisabledOpacity=".5" />
-	<KeyGroup Name="GrayKeys" BackgroundColor="gray" KeyDisabledBackground="gray" KeyDownBackground="blue" />
+    <KeyGroup Name="DefaultGroup" LockOnTime="100" CompletionTime="900" RepeatRate="300" KeyDisabledOpacity=".5" />
+    <KeyGroup Name="SlowKeys" LockOnTime="100" CompletionTime="1500" RepeatRate="750" KeyDisabledOpacity=".5" />
+    <KeyGroup Name="FastKeys" LockOnTime="100" CompletionTime="400" RepeatDelay="800" RepeatRate="200" KeyDisabledOpacity=".5" />
+    <KeyGroup Name="GrayKeys" BackgroundColor="gray" KeyDisabledBackground="gray" KeyDownBackground="blue" />
     <Content>
     <!-- ... Individual Key Definitions Go Here ... -->
     </Content>
 </Keyboard>
 ```
-* *HideFromKeyboardMenu* - controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
+* *<HideFromKeyboardMenu>* - controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
 * *PersistNewState* - (true or false) indiates whether the size and position of this keyboard will be saved
 * *WindowState* - (Floating, Docked, Maximised) if not declared the previous value or saved default will be used
 * *DockSize* - (Full or Collapsed) if not declared the previous value or saved default will be used
