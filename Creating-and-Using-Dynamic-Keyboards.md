@@ -75,7 +75,7 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     </Content>
 </Keyboard>
 ```
-* *<HideFromKeyboardMenu>* - controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
+* *"<HideFromKeyboardMenu>"* - controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
 * *PersistNewState* - (true or false) indiates whether the size and position of this keyboard will be saved
 * *WindowState* - (Floating, Docked, Maximised) if not declared the previous value or saved default will be used
 * *DockSize* - (Full or Collapsed) if not declared the previous value or saved default will be used
