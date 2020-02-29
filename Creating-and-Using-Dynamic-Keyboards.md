@@ -109,7 +109,7 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     Example: 
 ```
 <KeyGroup Name="FastKeys" LockOnTime="100" CompletionTime="300" RepeatDelay="500" RepeatRate="200" />
-___ . ^ . . X . . . . X . X . X . X . X
+LockOn . . X . . . . X . X . X . X . X
 ```
 
 
