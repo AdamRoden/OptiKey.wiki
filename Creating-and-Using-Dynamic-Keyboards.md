@@ -106,7 +106,8 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     *  *CompletionTime* - milliseconds from the start of the progress animation to the key being triggered
     *  *RepeatDelay* - milleseconds between the initial keystroke and a second consecutive keystroke of the same key
     *  *RepeatRate* - milliseconds between additional consecutive keystrokes of the same key
-Repetition Example: 
+
+Continuous Gaze Example: 
 ```
 <KeyGroup Name="FastKeys" LockOnTime="100" CompletionTime="300" RepeatDelay="500" RepeatRate="200" />
 L = LockOn
