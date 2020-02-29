@@ -106,10 +106,16 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     *  *CompletionTime* - milliseconds from the start of the progress animation to the key being triggered
     *  *RepeatDelay* - milleseconds between the initial keystroke and a second consecutive keystroke of the same key
     *  *RepeatRate* - milliseconds between additional consecutive keystrokes of the same key
-    Example: 
+Repetition Example: 
 ```
 <KeyGroup Name="FastKeys" LockOnTime="100" CompletionTime="300" RepeatDelay="500" RepeatRate="200" />
-LockOn . . X . . . . X . X . X . X . X
+L = LockOn
+C = Completion
+D = Repeat Delay
+R = Repeat Rate
+Time: -1  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15
+Period:  L0-L1.C1-C2-C3.D1-D2-D3-D4-D5.R1-R2.R1-R2.R1-R2
+Output:               X              X     X     X     X
 ```
 
 
