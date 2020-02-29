@@ -153,8 +153,8 @@ Positioning Algorithm:
 * *ShiftDownLabel* - only required to display an alternate text value when the shift key is down
 * *Symbol* - this is the image on the key
 
-*DynamicKey* may have 0, 1 or many occurrences of the KeyGroup element:
-* *KeyGroup* - in a DynamicKey this element serves two independent purposes: first, it allows key attributes to be specified and shared, and second, it allows keys to be referenced by KeyUp actions. 
+*DynamicKey* may have 0, 1 or many occurrences of the *KeyGroup* element:
+* In a *DynamicKey* the *KeyGroup* element serves two independent purposes: first, it allows key attributes to be specified and shared, and second, it allows keys to be referenced by *KeyUp* commands. 
     *   When declared in the heading the attributes affect the appearance and behavior of keys.
     *   When only found within individual key definitions it only serves as a token to identify the key, or keys when used by more than one.
 
@@ -163,13 +163,13 @@ Positioning Algorithm:
 * *ChangeKeyboard* - a built-in or dynamic keyboard
 * *KeyDown* - a character or action key to press and not release
 * *KeyToggle* - a character or action key change state
-* *KeyUp* - a character, action key, or KeyGroup to release. Any down keys having a matching KeyGroup will be released
+* *KeyUp* - a character, action key, or *KeyGroup* to release. Any down keys having a matching *KeyGroup* will be released
 * *Loop* - a wrapper used to enclose a set of commands which are to be performed repetitively
 * *Text* - a character or string of characters to type
 * *Wait* - time to wait in milliseconds before executing the next command
 
 *ChangeKeyboard* commands may have the following optional attribute:
-* BackReturnsHere* - if "true" the back key on the destination keyboard will return here. default to "true"
+* *BackReturnsHere* - if "true" the back key on the destination keyboard will return here. Default to "true"
 
 *Loop* commands replicate *DynamicKey* functionality and may contain all the same command elements: _Action, ChangeKeyboard, KeyDown, KeyToggle, KeyUp, Loop, Text_ and _Wait_. In addition, the following rules apply to *Loop* commands:
 * *Count* - the number of executions with 1 being the default and 0 acting as as signal to lock down the key and loop perpetually until the key is triggerred to release
@@ -195,7 +195,7 @@ In place of a *Label*, you may instead specify a *Symbol* to be displayed on the
 <DynamicKey Row="4" Col="0">
      <Text>a</Text>
      <ShiftDownLabel>A</ShiftDownLabel>
-     <Label>a</Label>
+     <Label>a</Label>a
 </DynamicKey>
 <DynamicKey Row="6" Col="5" Width="2">
      <Symbol>SpaceIcon</Symbol>
