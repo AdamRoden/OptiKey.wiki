@@ -37,7 +37,7 @@
 * [Alternative keyboard layouts](https://github.com/Optikey/Optikey/wiki/Alternative-keyboard-layouts)
 * [Support for CommuniKate boards](https://github.com/Optikey/Optikey/wiki/Support-for-CommuniKate-boards)
 * [Look to scroll](https://github.com/Optikey/Optikey/wiki/Look-to-scroll)
-* [Dynamic Keyboards](https://github.com/Optikey/Optikey/wiki/Creating-and-Using-Dynamic-Keyboards)
+* [Dynamic Keyboards](wiki/Creating-and-Using-Dynamic-Keyboards)
 * [Plugins](https://github.com/Optikey/Optikey/wiki/Plugins)
 * [Play Minecraft](https://github.com/Optikey/Optikey/wiki/Play-Minecraft-with-'EyeMine')
 
