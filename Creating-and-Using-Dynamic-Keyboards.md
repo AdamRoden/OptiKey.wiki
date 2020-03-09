@@ -107,17 +107,8 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     *  *RepeatDelay* - milleseconds between the initial keystroke and a second consecutive keystroke of the same key
     *  *RepeatRate* - milliseconds between additional consecutive keystrokes of the same key
 
-Example of Continuous Gaze on Key X: 
-```
-<KeyGroup Name="Example" LockOnTime="1" CompletionTime="3" RepeatDelay="5" RepeatRate="2" />
-L = LockOn
-C = Completion
-D = Repeat Delay
-R = Repeat Rate
-Time: -1  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15
-Period: |L0-L1|C1-C2-C3|D1-D2-D3-D4-D5|R1-R2|R1-R2|R1-R2
-Output:               X              X     X     X     X
-```
+
+<img src="blob/gh-pages/images/RepetitionExample.jpg" />
 
 
 ### Keyboard Body
