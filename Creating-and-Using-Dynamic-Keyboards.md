@@ -108,7 +108,7 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     *  *RepeatRate* - milliseconds between additional consecutive keystrokes of the same key
 
 
-<img src="blob/gh-pages/images/RepetitionExample.jpg" />
+<img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/RepetitionExample.jpg" />
 
 
 ### Keyboard Body
