@@ -145,7 +145,31 @@ There are four available content types: *DynamicKey*, *Scratchpad*, *SuggestionR
 
 Example: 
 ```
-<Scratchpad Row="0" Col="0" Width="8" Height="1" BackgroundColor="black" Opacity="1" KeyDownBackground="gray" KeyDownOpacity="1" />
+<DynamicKey Row="0" Col="2">
+	<Action>PreviousSuggestions</Action>
+	<Symbol>SuggestionLeftIcon</Symbol>
+</DynamicKey>
+<SuggestionRow Width="6" />
+<DynamicKey Row="0">
+	<Action>NextSuggestions</Action>
+	<Symbol>SuggestionRightIcon</Symbol>
+</DynamicKey>
+<DynamicKey Row="1" Col="2">
+	<Action>ClearScratchpad</Action>
+	<Label>Clear</Label>
+	<Symbol>ClearIcon</Symbol>
+</DynamicKey>
+<Scratchpad Width="6" />
+<DynamicKey>
+	<Action>CopyAllFromScratchpad</Action>
+	<Label>Copy</Label>
+	<Symbol>CopyAllIcon</Symbol>
+</DynamicKey>
+<DynamicKey Row="1" Col="11">
+	<Label>Back</Label>
+	<Symbol>BackIcon</Symbol>
+	<Action>BackFromKeyboard</Action>
+</DynamicKey>
 ```
 
 Positioning Algorithm:
@@ -291,14 +315,14 @@ These key commands allow pauses between other commands to slow down execution an
 
 These key commands are intended for special use cases where there may be a desire to lock down a key. In the first example below, OptiKey would press and hold the "a" key for one-half second and then release it. In the second example OptiKey would press and hold the "a" key indefinitely until the user performs a secondary activation to manually toggle the key back to up.
 ```
-<DynamicKey Row="1" Col="12" Width="2" Height="2" BackgroundColor="blue" KeyDownBackground="gray" Opacity=".6" KeyDownOpacity=".9">
+<DynamicKey>
 	<Label>A burst</Label>
 	<KeyDown>a</KeyDown>
 	<Wait>500</Wait>
 	<KeyUp>a</KeyUp>
 </DynamicKey>
 
-<DynamicKey Row="3" Col="11" Width="2" Height="2" BackgroundColor="green" KeyDownBackground="gray" Opacity=".6" KeyDownOpacity=".9">
+<DynamicKey>
 	<Label>A</Label>
 	<KeyToggle>a</KeyToggle>
 </DynamicKey>
@@ -311,7 +335,7 @@ These key commands provide the ability to have OptiKey perform a set of commands
 The first example is a simple three burst loop, and the second example shows loops nested within loops. In the third example, the loop *Count* is set to zero which means it will loop indefinitely. The spacebar will be pressed repeatedly until stopped by the user. Because there is no *Wait* defined the application will automatically impose a wait to throttle the loop.
 
 ```
-<DynamicKey Row="1" Col="12" Width="2" Height="2" BackgroundColor="blue" KeyDownBackground="gray" Opacity=".6" KeyDownOpacity=".9">
+<DynamicKey>
 	<Label>A burst</Label>
 	<Loop Count="3">
 		<KeyDown>a</KeyDown>
@@ -320,7 +344,7 @@ The first example is a simple three burst loop, and the second example shows loo
 	</Loop>
 </DynamicKey>
 
-<DynamicKey Row="3" Col="7" Width="2" Height="2" BackgroundColor="black" KeyDownBackground="gray" Opacity=".6" KeyDownOpacity=".9">
+<DynamicKey>
 	<Label>Nested Loops</Label>
 	<Text>beforeloop&#13;</Text>
 	<Loop Count="1">
@@ -338,7 +362,7 @@ The first example is a simple three burst loop, and the second example shows loo
 	<Text>afterloop</Text>
 </DynamicKey>
 
-<DynamicKey Row="1" Col="7" Width="2" Height="2" BackgroundColor="black" KeyDownBackground="gray" Opacity=".6" KeyDownOpacity=".9">
+<DynamicKey>
 	<Label>Space Loop</Label>
 	<Symbol>SpaceIcon</Symbol>
 	<Loop Count="0">
@@ -349,7 +373,7 @@ The first example is a simple three burst loop, and the second example shows loo
 
 ## Custom Key Styling
 
-In addition to the keyboard background and border colors, you may (optionally) also specify color and opacity for any Key in your XML keyboard. If specified this will override the base Optikey theme for that key only. Custom values are allowed for: *BackgroundColor*, *ForegroundColor*, *KeyDisabledBackground*, *KeyDownBackground*, *KeyDownOpacity*, and *Opacity*
+In addition to the keyboard background and border colors, you may (optionally) also specify color and opacity for any Key in your XML keyboard. If specified this will override the base Optikey theme for the applicable key or key group. Custom values are allowed for: *BackgroundColor*, *ForegroundColor*, *Opacity*, *KeyDisabledBackground*, *KeyDownBackground*, *KeyDisabledForeground*, *KeyDownForeground*, *KeyDisabledOpacity* and *KeyDownOpacity*.
 
 For valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
 
