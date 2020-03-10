@@ -66,9 +66,9 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
         <Rows>6</Rows>
         <Cols>12</Cols>
     </Grid>
-    <KeyGroup Name="DefaultGroup" LockOnTime="100" CompletionTime="900" RepeatRate="300" KeyDisabledOpacity=".5" />
-    <KeyGroup Name="SlowKeys" LockOnTime="100" CompletionTime="1500" RepeatRate="750" KeyDisabledOpacity=".5" />
-    <KeyGroup Name="FastKeys" LockOnTime="100" CompletionTime="400" RepeatDelay="800" RepeatRate="200" KeyDisabledOpacity=".5" />
+    <KeyGroup Name="DefaultGroup" LockOnTime="100" CompletionTimes="900,300" KeyDisabledOpacity=".5" />
+    <KeyGroup Name="SlowKeys" LockOnTime="100" CompletionTimes="1500,750" KeyDisabledOpacity=".5" />
+    <KeyGroup Name="FastKeys" LockOnTime="100" CompletionTimes="400,800,200" KeyDisabledOpacity=".5" />
     <KeyGroup Name="GrayKeys" BackgroundColor="gray" KeyDisabledBackground="gray" KeyDownBackground="blue" />
     <Content>
     <!-- ... Individual Key Definitions Go Here ... -->
@@ -83,7 +83,7 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
 * *Width and Height* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. if negative then use the sum of the value and the screen's dimension
 	i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620))
 
-    > Note that the dimensions are specified as a function of your screen size and resolution. Even when using an existing keyboard, you may need to adjust the *Width*, *Height* and *offset* values to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, the values omay need to be manually adjusted.
+    > Note that the dimensions are specified as a function of your screen size and resolution. Even when using an existing keyboard, you may need to adjust the *Width*, *Height* and *offset* values to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, the values may need to be manually adjusted.
 * *Horizontal and Vertical Offset* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. if negative then offset left or up
 * *BackgroundColor* and *BorderColor* - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
 * *KeyGroup* - a collection attributes that can contribute to the appearance and behavior of keys. Keys are not limited to any one group, rather they can belong to any combination of groups. KeyGroup may have the following optional attributes:
@@ -103,10 +103,9 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     *  *UseUnicodeCompatibilityFont*
     *  *UseUrduCompatibilityFont*
     *  *LockOnTime* - milliseconds from when gaze is detected on key to the start of the progress animation
-    *  *CompletionTime* - milliseconds from the start of the progress animation to the key being triggered
-    *  *RepeatDelay* - milleseconds between the initial keystroke and a second consecutive keystroke of the same key
-    *  *RepeatRate* - milliseconds between additional consecutive keystrokes of the same key
+    *  *CompletionTimes* - milliseconds from the start of the progress animation to the key being triggered. 
 
+Example of Continuous Gaze on Key "x"
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/RepetitionExample.jpg" />
 
