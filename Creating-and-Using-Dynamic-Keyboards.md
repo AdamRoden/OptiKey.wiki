@@ -13,6 +13,8 @@
   * [Custom Key Styling](#custom-key-styling)
   * [Custom Key Sizing](#custom-key-sizing)
   * [Key Text Fonts](#key-text-fonts)
+* [Dynamic Keyboard Examples](#dynamic-keyboard-examples)
+
 
 # About Dynamic Keyboards
 
@@ -357,9 +359,12 @@ Some text requires specific fonts in order to render correctly. Optikey supports
 
 *UseUrduCompatibilityFont* - set to true for Urdu characters
 
-*Dynamic Keyboard Examples*
+# Dynamic Keyboard Examples
+You can even use Dynamic Keyboards to create your own custom controls for games!
+
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Demo_Game.jpg" />
-<img src="https://github.com/adamroden=/OptiKey/blob/gh-pages/images/Demo_Game.jpg" />
+<img src="https://github.com/adamroden/OptiKey/blob/gh-pages/images/Demo_Game.jpg" />
+
 
 *More to come...*
