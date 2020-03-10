@@ -68,10 +68,27 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
         <Rows>6</Rows>
         <Cols>12</Cols>
     </Grid>
-    <KeyGroup Name="DefaultGroup" LockOnTime="100" CompletionTimes="900,300" KeyDisabledOpacity=".5" />
-    <KeyGroup Name="SlowKeys" LockOnTime="100" CompletionTimes="1500,750" KeyDisabledOpacity=".5" />
-    <KeyGroup Name="FastKeys" LockOnTime="100" CompletionTimes="400,800,200" KeyDisabledOpacity=".5" />
-    <KeyGroup Name="GrayKeys" BackgroundColor="gray" KeyDisabledBackground="gray" KeyDownBackground="blue" />
+    <KeyGroup Name="DefaultGroup" LockOnTime="100" CompletionTimes="900,300" KeyDisabledOpacity=".5" /></Grid>	
+    <KeyGroup 
+	Name="AllCustom" 
+	BackgroundColor="black" 
+	KeyDisabledBackground="black" 
+	KeyDownBackground="gray" 
+	ForegroundColor="white" 
+	KeyDisabledForeground="gray" 
+	KeyDownForeground="white" 
+	Opacity="1" 
+	KeyDisabledOpacity="1" 
+	KeyDownOpacity="1" 
+	AutoScaleToOneKeyWidth="false" 
+	AutoScaleToOneKeyHeight="false" 
+	SharedSizeGroup="Custom1" 
+	UsePersianCompatibilityFont="false"
+	UseUnicodeCompatibilityFont="false"
+	UseUrduCompatibilityFont="false"
+	LockOnTime="100"
+	CompletionTimes="1000,1000,500,100" />
+
     <Content>
     <!-- ... Individual Key Definitions Go Here ... -->
     </Content>
@@ -170,14 +187,17 @@ Positioning Algorithm:
 
 Example:
 ```
-<DynamicKey>
-	<Label>Space Loop</Label>
-	<Symbol>SpaceIcon</Symbol>
-	<Loop Count="0">
-		<Text>&#32;</Text>
-		<Wait>500</Wait>
-	</Loop>
-</DynamicKey>	
+<Content>
+	<DynamicKey Row="42" Col="0" Width="3" Height="4">
+		<Symbol>UpArrowKeyIcon</Symbol>
+		<Label>up</Label>
+		<ShiftDownLabel>UP</ShiftDownLabel>
+		<Action>ArrowUp</Action>			
+		<KeyGroup>Custom</KeyGroup> <!--This is an attribute group-->
+		<KeyGroup>Arrows</KeyGroup> <!--This is reference group with no attributes-->
+	</DynamicKey>
+</Content>
+
 ```
 ## Text Commands
 
