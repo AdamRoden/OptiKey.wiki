@@ -108,6 +108,7 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
 Example of Continuous Gaze on Key "x"
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/RepetitionExample.jpg" />
+<img src="https://github.com/adamroden/OptiKey/blob/gh-pages/images/RepetitionExample.jpg" />
 
 
 ### Keyboard Body
@@ -355,3 +356,10 @@ Some text requires specific fonts in order to render correctly. Optikey supports
 *UseUnicodeCompatibilityFont* - set to true when you wish to display a diacritic character around a placeholding circle, e.g. an accent hovering over a dotted circle to show how it would display on a character. An example of a key label where this would be required is ```<Label>&#x25CC;&#x0301;</Label>```
 
 *UseUrduCompatibilityFont* - set to true for Urdu characters
+
+*Dynamic Keyboard Examples*
+
+<img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Demo_Game.jpg" />
+<img src="https://github.com/adamroden=/OptiKey/blob/gh-pages/images/Demo_Game.jpg" />
+
+*More to come...*
