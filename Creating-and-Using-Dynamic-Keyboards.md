@@ -68,9 +68,12 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
         <Rows>6</Rows>
         <Cols>12</Cols>
     </Grid>
-    <KeyGroup Name="DefaultGroup" LockOnTime="100" CompletionTimes="900,300" KeyDisabledOpacity=".5" /></Grid>	
     <KeyGroup 
-	Name="AllCustom" 
+        Name="DefaultGroup" 
+        LockOnTime="100" 
+        CompletionTimes="900,300" />	
+    <KeyGroup 
+	Name="AllCustomOptions" 
 	BackgroundColor="black" 
 	KeyDisabledBackground="black" 
 	KeyDownBackground="gray" 
@@ -193,8 +196,8 @@ Example:
 		<Label>up</Label>
 		<ShiftDownLabel>UP</ShiftDownLabel>
 		<Action>ArrowUp</Action>			
-		<KeyGroup>Custom</KeyGroup> <!--This is an attribute group-->
-		<KeyGroup>Arrows</KeyGroup> <!--This is reference group with no attributes-->
+		<KeyGroup>Custom</KeyGroup>
+		<KeyGroup>Arrows</KeyGroup>
 	</DynamicKey>
 </Content>
 
