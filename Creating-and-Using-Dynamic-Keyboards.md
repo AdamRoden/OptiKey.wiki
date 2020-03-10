@@ -22,7 +22,7 @@ The easiest way to get started is to modify one of the sample keyboard files fou
 
 ## Enabling Dynamic Keyboards at runtime
 
-In order to enable a dynamic keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right clicking on the OptiKey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these startup keyboard settings in the console is shown below: 
+In order to enable a dynamic keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right-clicking on the OptiKey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these startup keyboard settings in the console is shown below: 
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/ManagementConsoleDynamicKeyboards.png" />
 
@@ -42,7 +42,7 @@ _Please note that this is currently under development and may not reflect the co
 
 ## Skeleton of the XML Keyboard Files
 
-In this section we will explore the necessary components of the dynamic XML keyboard files so u2sers can write and/or edit their own variations of the provided examples.
+In this section we will explore the necessary components of the dynamic keyboard XML file so users can write and/or edit their own variations of the provided examples.
 
 ### Keyboard Header
 First, using the *Demo_Keyboard* as our model, we have the following options in the preamble of the file:
@@ -75,35 +75,35 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     </Content>
 </Keyboard>
 ```
-* *HideFromKeyboardMenu* - controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
+* *HideFromKeyboardMenu* - Controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this to *False* for smaller utility-type keyboards.  
 * *PersistNewState* - (true or false) indiates whether the size and position of this keyboard will be saved
 * *WindowState* - (Floating, Docked, Maximised) if not declared the previous value or saved default will be used
 * *DockSize* - (Full or Collapsed) if not declared the previous value or saved default will be used
 * *Position* - (TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight) if not declared the previous value or saved default will be used
-* *Width and Height* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. if negative then use the sum of the value and the screen's dimension
+* *Width and Height* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. If negative then use the sum of the value and the screen's dimension
 	i.e. if a Width of -300 is sent and the screen is 1920 wide then the keyboard width will be set to 1620 by way of ((-300) + (1920) = (1620))
 
     > Note that the dimensions are specified as a function of your screen size and resolution. Even when using an existing keyboard, you may need to adjust the *Width*, *Height* and *offset* values to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, the values may need to be manually adjusted.
-* *Horizontal and Vertical Offset* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of screen. if negative then offset left or up
+* *Horizontal and Vertical Offset* - (-9999 to 9999) value is in pixels unless % is used in which case the value is a percent of the screen. If negative then offset left or up
 * *BackgroundColor* and *BorderColor* - for valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
-* *KeyGroup* - a collection attributes that can contribute to the appearance and behavior of keys. Keys are not limited to any one group, rather they can belong to any combination of groups. KeyGroup may have the following optional attributes:
+* *KeyGroup* - A collection of attributes that can contribute to the appearance and behavior of keys. Keys are not limited to any one group, rather they can belong to any combination of groups. Every key is automatically included as a member in the *ALL* group. Each KeyGroup may have the following optional attributes:
     *  *BackgroundColor*
     *  *KeyDisabledBackground*
     *  *KeyDownBackground*
     *  *ForegroundColor*
     *  *KeyDisabledForeground*
     *  *KeyDownForeground*
-    *  *Opacity* - a numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
+    *  *Opacity* - A numeric value between 0 and 1 where 0 is transparent and 1 is fully opaque
     *  *KeyDisabledOpacity*
     *  *KeyDownOpacity*
-    *  *AutoScaleToOneKeyWidth* - only required to modify scaling behavior when key width is greater than 1. if not declared it will default to "true"
-    *  *AutoScaleToOneKeyHeight* - only required to modify scaling behavior when key height is greater than 1. if not declared it will default to "true"
-    *  *SharedSizeGroup* - only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically*
+    *  *AutoScaleToOneKeyWidth* - Only required to modify scaling behavior when key width is greater than 1, otherwise it will default to "true"
+    *  *AutoScaleToOneKeyHeight* - Only required to modify scaling behavior when key height is greater than 1, otherwise it will default to "true"
+    *  *SharedSizeGroup* - Only required to break out a key, or set of keys, to size separately, otherwise size grouping is determined automatically
     *  *UsePersianCompatibilityFont*
     *  *UseUnicodeCompatibilityFont*
     *  *UseUrduCompatibilityFont*
-    *  *LockOnTime* - milliseconds from when gaze is detected on key to the start of the progress animation
-    *  *CompletionTimes* - milliseconds from the start of the progress animation to the key being triggered. 
+    *  *LockOnTime* - Milliseconds from when the gaze is detected on a key to the start of the progress animation
+    *  *CompletionTimes* - Milliseconds from the start of the progress animation to the moment the key is triggered. It is possible to set different timespans for each consecutive press of the same key by using a comma-delimited list. (i.e. CompletionTimes="1000,100,200")
 
 Example of Continuous Gaze on Key "x"
 
@@ -113,12 +113,12 @@ Example of Continuous Gaze on Key "x"
 ### Keyboard Body
 *Content*: 
 
-There are four available content types: *DynamicKey*, *Scratchpad*, *SuggestionRow*, and *SuggestionCol*. The first type, *DynamicKey*, is host to a plethora of functionality to be explained in detail later, whereas the latter three are basic single purpose items. A scratchpad is the visual display of whatever string of text has been typed, and can interact with other keys to be copied, spoken, or sent to a plugin. A suggestion row or column is a collection of word predictions. Content items may have the following optional attributes:
+There are four available content types: *DynamicKey*, *Scratchpad*, *SuggestionRow*, and *SuggestionCol*. The first type, *DynamicKey*, is host to a plethora of functionality to be explained in detail later, whereas the latter three are basic single-purpose items. A scratchpad is the visual display of whatever string of text has been typed and can interact with other keys to be copied, spoken, or sent to a plugin. A suggestion row or column is a collection of word predictions. Content items may have the following optional attributes:
 * *Row* - if not declared it will be set by the positioning algorithm
 * *Col* - if not declared it will be set by the positioning algorithm
 * *Width* - if not declared it will default to 1
 * *Height* - if not declared it will default to 1
-* Any of the attributes of a *KeyGroup* may be decared here, but not all are actually applied. If declared here they will act as override values for this item. 
+* Any of the attributes of a *KeyGroup* may be declared here, but not all are actually applied. If declared here they will act as override values for this item. 
 
 Example: 
 ```
@@ -136,7 +136,7 @@ Positioning Algorithm:
 * *Col* - if not declared it will be set by the positioning algorithm
 * *Width* - if not declared it will default to 1
 * *Height* - if not declared it will default to 1
-* Any of the attributes of a *KeyGroup* may be decared here and will act as override values for this key. 
+* Any of the attributes of a *KeyGroup* may be declared here and will act as override values for this key. 
 
 *DynamicKey* may have 0 or 1 occurrence of the following visual elements:
 * *Label* - this value becomes the text value on the created Key.
@@ -162,7 +162,7 @@ Positioning Algorithm:
 * *BackReturnsHere* - if "true" the back key on the destination keyboard will return here. Default to "true"
 
 *Loop* commands replicate *DynamicKey* functionality and may contain all the same command elements: _Action, ChangeKeyboard, KeyDown, KeyToggle, KeyUp, Loop, Text_ and _Wait_. In addition, the following rules apply to *Loop* commands:
-* *Count* - the number of executions with 1 being the default and 0 acting as as signal to lock down the key and loop perpetually until the key is triggerred to release
+* *Count* - the number of executions with 1 being the default and 0 acting as a signal to lock down the key and loop perpetually until the key is triggered to release
 * *Wait* - if a wait is not declared somewhere within the loop then a default delay will be applied to throttle the loop
 
 Example:
@@ -178,9 +178,9 @@ Example:
 ```
 ## Text Commands
 
-A *Text* command is a command that is associated with a text character or *string of text* which is generated when the Optikey application signals that the key has been pressed. Notice that the *Text* field, which signifies the text generated by Optikey on key press, can be a string or a special reserved HTML entity such as ``&gt;`` or ``&#xx;``where ``xx`` is the ascii code of the character. The *Label* contains the text to be displayed on the key. If different text should be displayed when the shift key is held down, then *ShiftDownLabel* should be specified as well.
+A *Text* command is a command that is associated with a text character or *string of text* which is generated when the Optikey application signals that the key has been pressed. Notice that the *Text* field, which signifies the text generated by Optikey on keypress, can be a string or a specially reserved HTML entity such as ``&gt;`` or ``&#xx;``where ``xx`` is the ASCII code of the character. The *Label* contains the text to be displayed on the key. If different text should be displayed when the shift key is held down, then *ShiftDownLabel* should be specified as well.
 
-In place of a *Label*, you may instead specify a *Symbol* to be displayed on the key.  If both a *Symbol* and a *Label* are specified for the same key, then the default behavior is to display the symbol until the user looks at the key.  While the gaze remains on the key, the label will be displayed instead.  A list of keywords that can be used tospecify the *Symbol* icons are found in [this source file](https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey.Core/Resources/Icons/KeySymbols.xaml). Common other icon keywords include: *TabIcon*, *EnterIcon*, *BackOneIcon*, *LeftArrowKeyIcon*, *RightArrowKeyIcon*, *DownArrowKeyIcon*, *UpArrowKeyIcon*, and *MenuIcon*, among others found in the default Optikey keyboards. 
+In place of a *Label*, you may instead specify a *Symbol* to be displayed on the key.  If both a *Symbol* and a *Label* are specified for the same key, then the default behavior is to display the symbol until the user looks at the key.  While the gaze remains on the key, the label will be displayed instead.  A list of keywords that can be used to specify the *Symbol* icons are found in [this source file](https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey.Core/Resources/Icons/KeySymbols.xaml). Common other icon keywords include: *TabIcon*, *EnterIcon*, *BackOneIcon*, *LeftArrowKeyIcon*, *RightArrowKeyIcon*, *DownArrowKeyIcon*, *UpArrowKeyIcon*, and *MenuIcon*, among others found in the default Optikey keyboards. 
 ```
 <DynamicKey Row="4" Col="0">
      <Text>a</Text>
@@ -263,7 +263,7 @@ These key commands allow pauses between other commands to slow down execution an
 
 ## Key Down/Toggle/Up Commands
 
-These key commands are intended for special use cases where there may be a desire to lock down a key. In the first example below, OptiKey would press and hold the "a" key for one half second and then release it. In the second example OptiKey would press and hold the "a" key indefinitely until the user performs a secondary activation to manually toggle the key back to up.
+These key commands are intended for special use cases where there may be a desire to lock down a key. In the first example below, OptiKey would press and hold the "a" key for one-half second and then release it. In the second example OptiKey would press and hold the "a" key indefinitely until the user performs a secondary activation to manually toggle the key back to up.
 ```
 <DynamicKey Row="1" Col="12" Width="2" Height="2" BackgroundColor="blue" KeyDownBackground="gray" Opacity=".6" KeyDownOpacity=".9">
 	<Label>A burst</Label>
@@ -323,13 +323,13 @@ The first example is a simple three burst loop, and the second example shows loo
 
 ## Custom Key Styling
 
-In addition to the keyboard background and border colors, you may (optionally) also specify color and opacity for any Key in your xml keyboard. If specified this will override the base Optikey theme for that key only. Custom values are allowed for: *BackgroundColor*, *ForegroundColor*, *KeyDisabledBackground*, *KeyDownBackground*, *KeyDownOpacity*, and *Opacity*
+In addition to the keyboard background and border colors, you may (optionally) also specify color and opacity for any Key in your XML keyboard. If specified this will override the base Optikey theme for that key only. Custom values are allowed for: *BackgroundColor*, *ForegroundColor*, *KeyDisabledBackground*, *KeyDownBackground*, *KeyDownOpacity*, and *Opacity*
 
 For valid colors refer to https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color
 
 ## Custom Key Sizing
 
-Optikey attempts to automatically size and render the font and symols of all keys in multiple ways:
+Optikey attempts to automatically size and render the font and symbols of all keys in multiple ways:
 
 1. All keys with symbols are sized together (meaning the symbols across all keys are roughly the same size). 
 
@@ -341,7 +341,7 @@ Optikey attempts to automatically size and render the font and symols of all key
 
 5. If the default groups are insufficient, you can define separate size groups on keys by specifying the *SharedSizeGroup* property explicitly. With this property you can group keys that you want sized together by using the same SharedSizeGroup on multiple keys.
 
-6. By default, the text and symbols of all keys are scaled to the key width and height of the smallest key on the keyboard so that the text and symbols sizes match. This may not be appropriate, for example, if you have a wide key with long text that is being rendered too small. You can disable this behaviour by setting two other properties:
+6. By default, the text and symbols of all keys are scaled to the key width and height of the smallest key on the keyboard so that the text and symbols sizes match. This may not be appropriate, for example, if you have a wide key with long text that is being rendered too small. You can disable this behavior by setting two other properties:
 *AutoScaleToOneKeyWidth* to false
 *AutoScaleToOneKeyHeight* to false
 
