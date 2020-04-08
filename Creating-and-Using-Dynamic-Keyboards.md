@@ -125,12 +125,19 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     *  *UseUnicodeCompatibilityFont*
     *  *UseUrduCompatibilityFont*
     *  *LockOnTime* - Milliseconds from when the gaze is detected on a key to the start of the progress animation
-    *  *CompletionTimes* - Milliseconds from the start of the progress animation to the moment the key is triggered. It is possible to set different timespans for each consecutive press of the same key by using a comma-delimited list. (i.e. CompletionTimes="1000,100,200")
+    *  *CompletionTimes* - Milliseconds from the start of the progress animation to the moment the key is triggered. It is possible to set different timespans for each consecutive press of the same key by using a comma-delimited list. (i.e. CompletionTimes="1000,500,200")
+    *  *TimeRequiredToLockDown* - Milliseconds from the moment gaze is detected on a key to the moment the key is locked down. When used the key will be pressed down after the first completion. If gaze is broken before TimeRequiredToLockDown has elapsed the key will be released immediately. Otherwise, if the key is locked down it will stay down when gaze is broken and not release until the key is triggered again.
+    *  *LockDownAttemptTimeout* - Milliseconds gaze can be broken before the TimeRequiredToLockDown timer is reset. 
 
 Example of Continuous Gaze on Key "x"
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/RepetitionExample.jpg" />
 <img src="https://github.com/adamroden/OptiKey/blob/gh-pages/images/RepetitionExample.jpg" />
+
+Example of Continuous Gaze on Key "x" With Lock Down Enabled
+
+<img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/LockDown.jpg" />
+<img src="https://github.com/adamroden/OptiKey/blob/gh-pages/images/LockDown.jpg" />
 
 
 ### Keyboard Body
