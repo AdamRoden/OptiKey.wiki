@@ -129,15 +129,19 @@ First, using the *Demo_Keyboard* as our model, we have the following options in 
     *  *TimeRequiredToLockDown* - Milliseconds from the moment gaze is detected on a key to the moment the key is locked down. When used the key will be pressed down after the first completion. If gaze is broken before TimeRequiredToLockDown has elapsed the key will be released immediately. Otherwise, if the key is locked down it will stay down when gaze is broken and not release until the key is triggered again.
     *  *LockDownAttemptTimeout* - Milliseconds gaze can be broken before the TimeRequiredToLockDown timer is reset. 
 
+***
+
 Example of Continuous Gaze on Key "x"
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/RepetitionExample.jpg" />
-<img src="https://github.com/adamroden/OptiKey/blob/gh-pages/images/RepetitionExample.jpg" />
+
+***
 
 Example of Continuous Gaze on Key "x" With Lock Down Enabled
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/LockDown.jpg" />
-<img src="https://github.com/adamroden/OptiKey/blob/gh-pages/images/LockDown.jpg" />
+
+***
 
 
 ### Keyboard Body
@@ -418,7 +422,6 @@ You can even use Dynamic Keyboards to create your own custom controls for games!
 
 
 <img src="https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Demo_Game.jpg" />
-<img src="https://github.com/adamroden/OptiKey/blob/gh-pages/images/Demo_Game.jpg" />
 
 
 *More to come...*
